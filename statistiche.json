@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-21T08:18:41.451Z",
+ "aggiornato": "2026-11-21T19:14:28.597Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
@@ -12,12 +12,22 @@
    },
    "video": [
     {
+     "id": "4Jq37m7oacE",
+     "titolo": "Archivio segreto #5: l'Eco Senza Nome #Shorts",
+     "data": "2026-11-21T17:22:51Z",
+     "link": "https://youtube.com/shorts/4Jq37m7oacE",
+     "privato": true,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
+    {
      "id": "5ydrABMT-bI",
      "titolo": "3 cose sulla Trinità del Velo #Shorts",
      "data": "2026-11-21T00:00:06Z",
      "link": "https://youtube.com/shorts/5ydrABMT-bI",
      "privato": false,
-     "views": 1,
+     "views": 3,
      "likes": 1,
      "commenti": 0
     },
@@ -27,7 +37,7 @@
      "data": "2026-11-19T17:23:47Z",
      "link": "https://youtube.com/shorts/GfO3gebVo9Y",
      "privato": false,
-     "views": 88,
+     "views": 87,
      "likes": 1,
      "commenti": 0
     },
@@ -117,7 +127,7 @@
      "data": "2026-11-10T01:30:26Z",
      "link": "https://youtube.com/shorts/VUv6e3yQHEE",
      "privato": false,
-     "views": 1162,
+     "views": 1163,
      "likes": 15,
      "commenti": 0
     },
@@ -163,7 +173,7 @@
     }
    ],
    "totali": {
-    "views": 3481,
+    "views": 3483,
     "likes": 60,
     "commenti": 0,
     "condivisioni": 0
@@ -174,18 +184,28 @@
    "account": {
     "nome": "Monomythos",
     "follower": 4,
-    "likes": 75,
-    "video": 12,
-    "link": "https://vm.tiktok.com/ZN8mSgX42/"
+    "likes": 76,
+    "video": 13,
+    "link": "https://vm.tiktok.com/ZN8mmn5SE/"
    },
    "video": [
+    {
+     "id": "7710703201363741985",
+     "titolo": "Ieri i droni di Ataca erano mille. Oggi mille e uno. Chi ha costruito l'ultimo? 🐝 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
+     "data": "2026-11-21T19:06:35.000Z",
+     "link": "https://www.tiktok.com/@monomythosgame/video/7710703201363741985?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
+     "views": 1,
+     "likes": 0,
+     "commenti": 0,
+     "condivisioni": 0
+    },
     {
      "id": "7710314798604389664",
      "titolo": "La Trinità del Velo è in tre. Il terzo vive in mezzo a noi. Lo riconosceresti? 🔺 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.  Trinità del Velo è in tre. Il terzo vive in mezzo a noi. Lo riconosceresti? 🔺 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.     #monomythos #cardgame #indiegame #giochidicarte #gamedevLa ",
      "data": "2026-11-20T17:59:21.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7710314798604389664?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 112,
-     "likes": 3,
+     "views": 228,
+     "likes": 4,
      "commenti": 0,
      "condivisioni": 0
     },
@@ -301,8 +321,8 @@
     }
    ],
    "totali": {
-    "views": 4694,
-    "likes": 75,
+    "views": 4811,
+    "likes": 76,
     "commenti": 1,
     "condivisioni": 1
    }
@@ -316,10 +336,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 1,
-    "video": 15,
+    "video": 16,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n2tmilab2d2a",
+     "titolo": "Archivio segreto #5 — l'Eco Senza Nome. Ripete le ultime parole degli eroi caduti. 🌫️",
+     "data": "2026-11-21T17:23:06.249Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2tmilab2d2a",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n2r44gg7pb2i",
      "titolo": "3 cose sulla Trinità del Velo, i tre che servono il Velo ad Ataca. 🔺",
@@ -483,9 +513,9 @@
    ],
    "totali": {
     "views": 0,
-    "likes": 37,
+    "likes": 38,
     "commenti": 0,
-    "condivisioni": 18
+    "condivisioni": 19
    }
   },
   "telegram": {
