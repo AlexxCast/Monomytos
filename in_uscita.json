@@ -9,8 +9,24 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-22_yt_alveare.mp4",
   "creato": "2026-11-22T17:22:44.581Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-11-22T17:22:44.581Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-11-22T17:22:44.581Z",
+  "esito": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/gliJqAATZZw",
+    "stato": "private",
+    "esce_alle": "2026-11-22T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2w4xcrbls2s"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 21
+   }
+  }
  },
  {
   "id": "video:44929582740-instagram",
