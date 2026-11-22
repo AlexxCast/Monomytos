@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:45048964226-youtube",
+  "titolo": "yt_alveare",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-22_yt_alveare.mp4",
+  "creato": "2026-11-22T17:22:44.581Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-11-22T17:22:44.581Z"
+ },
+ {
   "id": "video:44929582740-instagram",
   "titolo": "ig_tromba",
   "piattaforme": [
