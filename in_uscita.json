@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:45048964226-tiktok",
+  "titolo": "tt_eroe_villain",
+  "piattaforme": [
+   "tiktok"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-22_tt_eroe_villain.mp4",
+  "creato": "2026-11-22T17:24:30.297Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-11-22T17:24:30.296Z"
+ },
+ {
   "id": "video:45048964226-youtube",
   "titolo": "yt_alveare",
   "piattaforme": [
