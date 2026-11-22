@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-22_ig_campione_solo.mp4",
   "creato": "2026-11-22T17:25:58.146Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-11-22T17:25:58.145Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-11-22T17:25:58.145Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:45048964226-tiktok",
