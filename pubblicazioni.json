@@ -1,5 +1,21 @@
 [
  {
+  "id": "tt_eroe_villain",
+  "lingua": "it",
+  "data": "2026-11-22T17:24:31.719Z",
+  "prova": false,
+  "didascalia_instagram": "Ad Ataca prima o poi tutti scelgono. Salvi la città o salvi te stesso? Eroe o Villain? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "tiktok": {
+    "esito": "ok",
+    "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-22_tt_eroe_villain.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/45048964226"
+ },
+ {
   "id": "yt_alveare",
   "lingua": "it",
   "data": "2026-11-22T17:22:46.018Z",
