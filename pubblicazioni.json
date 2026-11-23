@@ -1,5 +1,21 @@
 [
  {
+  "id": "tt_salveresti",
+  "lingua": "it",
+  "data": "2026-11-23T17:24:24.817Z",
+  "prova": false,
+  "didascalia_instagram": "Uno solo resta eroe. Il Campione o il Custode? Scrivilo nei commenti 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "tiktok": {
+    "esito": "ok",
+    "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-23_tt_salveresti.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/45226696311"
+ },
+ {
   "id": "yt_archivio_6",
   "lingua": "it",
   "data": "2026-11-23T17:22:34.233Z",
