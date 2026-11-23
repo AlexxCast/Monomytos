@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_archivio_6",
+  "lingua": "it",
+  "data": "2026-11-23T17:22:34.233Z",
+  "prova": false,
+  "didascalia_instagram": "Archivio segreto #6 — la Cisterna di Ataca. Chi beve la sua acqua nera non dorme più. 💧\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/OJVoc1Z5D9c",
+    "stato": "private",
+    "esce_alle": "2026-11-24T00:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2ynftsiuu22"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 22
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-23_yt_archivio_6.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/45226696311"
+ },
+ {
   "id": "ig_campione_solo",
   "lingua": "it",
   "data": "2026-11-22T17:25:59.222Z",
