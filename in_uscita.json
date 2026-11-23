@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:45226696311-youtube",
+  "titolo": "yt_archivio_6",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-23_yt_archivio_6.mp4",
+  "creato": "2026-11-23T17:22:32.928Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-11-23T17:22:32.928Z"
+ },
+ {
   "id": "video:45048964226-instagram",
   "titolo": "ig_campione_solo",
   "piattaforme": [
