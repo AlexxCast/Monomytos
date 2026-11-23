@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-23_ig_cisterna.mp4",
   "creato": "2026-11-23T17:29:34.260Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-11-23T17:29:34.259Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-11-23T17:29:34.259Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:45226696311-tiktok",
