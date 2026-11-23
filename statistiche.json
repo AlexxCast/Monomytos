@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-23T07:36:06.161Z",
+ "aggiornato": "2026-11-23T23:52:23.977Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
@@ -11,6 +11,16 @@
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "OJVoc1Z5D9c",
+     "titolo": "Archivio segreto #6: la Cisterna #Shorts",
+     "data": "2026-11-23T17:22:34Z",
+     "link": "https://youtube.com/shorts/OJVoc1Z5D9c",
+     "privato": true,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "gliJqAATZZw",
      "titolo": "Cosa c'è nell'Alveare? #Shorts",
@@ -194,9 +204,9 @@
    "account": {
     "nome": "Monomythos",
     "follower": 4,
-    "likes": 87,
+    "likes": 88,
     "video": 15,
-    "link": "https://vm.tiktok.com/ZN8mpLWF6/"
+    "link": "https://vm.tiktok.com/ZN8uJgofG/"
    },
    "video": [
     {
@@ -204,8 +214,8 @@
      "titolo": "Ad Ataca prima o poi tutti scelgono. Salvi la città o salvi te stesso? Eroe o Villain? 👇 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-22T18:43:41.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7711068387966864673?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 740,
-     "likes": 7,
+     "views": 742,
+     "likes": 8,
      "commenti": 0,
      "condivisioni": 0
     },
@@ -341,8 +351,8 @@
     }
    ],
    "totali": {
-    "views": 5936,
-    "likes": 87,
+    "views": 5938,
+    "likes": 88,
     "commenti": 1,
     "condivisioni": 1
    }
@@ -356,10 +366,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 1,
-    "video": 17,
+    "video": 18,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n2ynftsiuu22",
+     "titolo": "Archivio segreto #6 — la Cisterna di Ataca. Chi beve la sua acqua nera non dorme più. 💧",
+     "data": "2026-11-23T17:22:46.648Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2ynftsiuu22",
+     "views": 0,
+     "likes": 3,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n2w4xcrbls2s",
      "titolo": "L'Alveare di ARGO costruisce droni. Ogni notte ne esce uno in più del previsto. 🐝",
@@ -543,9 +563,9 @@
    ],
    "totali": {
     "views": 0,
-    "likes": 39,
+    "likes": 42,
     "commenti": 0,
-    "condivisioni": 20
+    "condivisioni": 21
    }
   },
   "telegram": {
