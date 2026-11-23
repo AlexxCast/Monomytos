@@ -165,8 +165,8 @@
    "formato": "per piattaforma",
    "per_piattaforma": {
     "youtube": "yt_carta_scudo",
-    "tiktok": "tt_carta_gancio",
-    "instagram": "ig_chi_villain"
+    "tiktok": "pg_aegis",
+    "instagram": "pg_aegis"
    }
   },
   {
@@ -175,8 +175,8 @@
    "formato": "per piattaforma",
    "per_piattaforma": {
     "youtube": "yt_archivio_7",
-    "tiktok": "tt_statua",
-    "instagram": "ig_carta_scudo"
+    "tiktok": "pg_guardia",
+    "instagram": "pg_guardia"
    }
   },
   {

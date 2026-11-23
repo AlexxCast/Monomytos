@@ -7638,6 +7638,180 @@
       ],
       "aggancio": "colpo",
       "durata_min": 1.2
+    },
+    {
+      "id": "pg_aegis",
+      "formato": "Personaggio: presentazione",
+      "tema": "eroi",
+      "titolo": {
+        "it": "Aegis d'Acciaio",
+        "en": "Aegis d'Acciaio"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "immagine",
+          "file": "assets/cards/gen/h_aegisdacciaio.webp",
+          "zoom": 0.25,
+          "centro_y": 0.4
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.5,
+          "testo": {
+            "it": "NESSUN COLPO *PASSA*",
+            "en": "NESSUN COLPO *PASSA*"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "a",
+          "da": 1.5,
+          "durata": 1.6,
+          "testo": {
+            "it": "Aegis d'Acciaio",
+            "en": "Aegis d'Acciaio"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "a",
+          "da": 3.1,
+          "durata": 1.8,
+          "testo": {
+            "it": "Il primo eroe *disegnato a mano*",
+            "en": "Il primo eroe *disegnato a mano*"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "a",
+          "da": 4.9,
+          "durata": 1.5,
+          "testo": {
+            "it": "Eroe… o futuro *Villain*?",
+            "en": "Eroe… o futuro *Villain*?"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Personaggio disegnato a mano da Alessio · rifinitura con AI (fase iniziale)",
+          "en": "Character hand-drawn by Alessio · AI-refined (early stage)"
+        },
+        "invito": {
+          "it": "SEGUI LA PAGINA",
+          "en": "FOLLOW THE PAGE"
+        }
+      },
+      "durata_fine": 2.2,
+      "didascalia": {
+        "it": "Vi presento Aegis d'Acciaio: il primo eroe di Monomythos disegnato a mano da me (rifinito con AI in questa fase). Resterà eroe o diventerà Villain? 👉 Segui la pagina per il prossimo personaggio",
+        "en": "Vi presento Aegis d'Acciaio: il primo eroe di Monomythos disegnato a mano da me (rifinito con AI in questa fase). Resterà eroe o diventerà Villain? 👉 Segui la pagina per il prossimo personaggio"
+      },
+      "hashtag": [
+        "cardgame",
+        "characterdesign",
+        "monomythos",
+        "eroi"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.2
+    },
+    {
+      "id": "pg_guardia",
+      "formato": "Personaggio: presentazione",
+      "tema": "eroi",
+      "titolo": {
+        "it": "Guardia di Confine",
+        "en": "Guardia di Confine"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "immagine",
+          "file": "assets/cards/gen/h_guardiadiconfine.webp",
+          "zoom": 0.25,
+          "centro_y": 0.4
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.5,
+          "testo": {
+            "it": "ULTIMA LINEA *DI ATACA*",
+            "en": "ULTIMA LINEA *DI ATACA*"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "a",
+          "da": 1.5,
+          "durata": 1.6,
+          "testo": {
+            "it": "Guardia di Confine",
+            "en": "Guardia di Confine"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "a",
+          "da": 3.1,
+          "durata": 1.8,
+          "testo": {
+            "it": "Disegnata *a mano*, pezzo per pezzo",
+            "en": "Disegnata *a mano*, pezzo per pezzo"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "a",
+          "da": 4.9,
+          "durata": 1.4,
+          "testo": {
+            "it": "La fermeresti tu?",
+            "en": "La fermeresti tu?"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Personaggio disegnato a mano da Alessio · rifinitura con AI (fase iniziale)",
+          "en": "Character hand-drawn by Alessio · AI-refined (early stage)"
+        },
+        "invito": {
+          "it": "SEGUI LA PAGINA",
+          "en": "FOLLOW THE PAGE"
+        }
+      },
+      "durata_fine": 2.2,
+      "didascalia": {
+        "it": "Guardia di Confine: l'ultima linea prima che la città cada. Disegnata a mano da me, rifinita con AI in questa fase. La fermeresti tu? 👉 Segui la pagina per il prossimo personaggio",
+        "en": "Guardia di Confine: l'ultima linea prima che la città cada. Disegnata a mano da me, rifinita con AI in questa fase. La fermeresti tu? 👉 Segui la pagina per il prossimo personaggio"
+      },
+      "hashtag": [
+        "cardgame",
+        "characterdesign",
+        "monomythos",
+        "eroi"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.2
     }
   ]
 }
