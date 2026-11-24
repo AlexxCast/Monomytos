@@ -1,23 +1,23 @@
 {
- "aggiornato": "2026-11-23T23:52:23.977Z",
+ "aggiornato": "2026-11-24T09:52:50.797Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 4,
-    "views": 3489,
-    "video": 17,
+    "views": 3557,
+    "video": 18,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
     {
      "id": "OJVoc1Z5D9c",
      "titolo": "Archivio segreto #6: la Cisterna #Shorts",
-     "data": "2026-11-23T17:22:34Z",
+     "data": "2026-11-24T00:00:25Z",
      "link": "https://youtube.com/shorts/OJVoc1Z5D9c",
-     "privato": true,
-     "views": 0,
+     "privato": false,
+     "views": 8,
      "likes": 0,
      "commenti": 0
     },
@@ -193,7 +193,7 @@
     }
    ],
    "totali": {
-    "views": 3557,
+    "views": 3565,
     "likes": 60,
     "commenti": 0,
     "condivisioni": 0
@@ -206,7 +206,7 @@
     "follower": 4,
     "likes": 88,
     "video": 15,
-    "link": "https://vm.tiktok.com/ZN8uJgofG/"
+    "link": "https://vm.tiktok.com/ZN8uLR7vB/"
    },
    "video": [
     {
