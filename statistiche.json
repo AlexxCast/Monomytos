@@ -1,23 +1,33 @@
 {
- "aggiornato": "2026-11-24T09:52:50.797Z",
+ "aggiornato": "2026-11-24T22:26:04.154Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 4,
-    "views": 3557,
+    "views": 3565,
     "video": 18,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "7jYtAypMoyw",
+     "titolo": "La carta che cambia faccia #Shorts",
+     "data": "2026-11-24T17:23:06Z",
+     "link": "https://youtube.com/shorts/7jYtAypMoyw",
+     "privato": true,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "OJVoc1Z5D9c",
      "titolo": "Archivio segreto #6: la Cisterna #Shorts",
      "data": "2026-11-24T00:00:25Z",
      "link": "https://youtube.com/shorts/OJVoc1Z5D9c",
      "privato": false,
-     "views": 8,
+     "views": 9,
      "likes": 0,
      "commenti": 0
     },
@@ -193,7 +203,7 @@
     }
    ],
    "totali": {
-    "views": 3565,
+    "views": 3566,
     "likes": 60,
     "commenti": 0,
     "condivisioni": 0
@@ -206,7 +216,7 @@
     "follower": 4,
     "likes": 88,
     "video": 15,
-    "link": "https://vm.tiktok.com/ZN8uLR7vB/"
+    "link": "https://vm.tiktok.com/ZN8uSJWxP/"
    },
    "video": [
     {
@@ -366,10 +376,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 1,
-    "video": 18,
+    "video": 19,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n335vphhx42k",
+     "titolo": "Scudo Infrangibile: da Eroe proteggi un alleato, da Villain lo usi come scudo. In Monomyth",
+     "data": "2026-11-24T17:23:18.552Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n335vphhx42k",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n2ynftsiuu22",
      "titolo": "Archivio segreto #6 — la Cisterna di Ataca. Chi beve la sua acqua nera non dorme più. 💧",
@@ -563,9 +583,9 @@
    ],
    "totali": {
     "views": 0,
-    "likes": 42,
+    "likes": 43,
     "commenti": 0,
-    "condivisioni": 21
+    "condivisioni": 22
    }
   },
   "telegram": {
