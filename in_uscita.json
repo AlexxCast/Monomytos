@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:45447709704-tiktok",
+  "titolo": "pg_aegis",
+  "piattaforme": [
+   "tiktok"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-24_pg_aegis.mp4",
+  "creato": "2026-11-24T17:25:15.213Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-11-24T17:25:15.213Z"
+ },
+ {
   "id": "video:45447709704-youtube",
   "titolo": "yt_carta_scudo",
   "piattaforme": [
