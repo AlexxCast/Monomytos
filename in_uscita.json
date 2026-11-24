@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:45447709704-youtube",
+  "titolo": "yt_carta_scudo",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-24_yt_carta_scudo.mp4",
+  "creato": "2026-11-24T17:23:04.528Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-11-24T17:23:04.527Z"
+ },
+ {
   "id": "video:45226696311-instagram",
   "titolo": "ig_cisterna",
   "piattaforme": [
