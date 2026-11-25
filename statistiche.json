@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-11-24T22:26:04.154Z",
+ "aggiornato": "2026-11-25T08:30:57.996Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 4,
-    "views": 3565,
-    "video": 18,
+    "views": 3567,
+    "video": 17,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
@@ -47,7 +47,7 @@
      "data": "2026-11-22T12:00:06Z",
      "link": "https://youtube.com/shorts/4Jq37m7oacE",
      "privato": false,
-     "views": 39,
+     "views": 40,
      "likes": 0,
      "commenti": 0
     },
@@ -203,7 +203,7 @@
     }
    ],
    "totali": {
-    "views": 3566,
+    "views": 3567,
     "likes": 60,
     "commenti": 0,
     "condivisioni": 0
@@ -213,12 +213,22 @@
    "stato": "ok",
    "account": {
     "nome": "Monomythos",
-    "follower": 4,
-    "likes": 88,
-    "video": 15,
-    "link": "https://vm.tiktok.com/ZN8uSJWxP/"
+    "follower": 5,
+    "likes": 94,
+    "video": 16,
+    "link": "https://vm.tiktok.com/ZN8uUkwVu/"
    },
    "video": [
+    {
+     "id": "7711871726354730279",
+     "titolo": "Vi presento Aegis d'Acciaio: il primo eroe di Monomythos disegnato a mano da me (rifinito con AI in questa fase). Resterà eroe o diventerà Villain? 👉 Segui la pagina per il prossimo personaggio 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
+     "data": "2026-11-24T22:41:07.000Z",
+     "link": "https://www.tiktok.com/@monomythosgame/video/7711871726354730279?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
+     "views": 674,
+     "likes": 6,
+     "commenti": 0,
+     "condivisioni": 0
+    },
     {
      "id": "7711068387966864673",
      "titolo": "Ad Ataca prima o poi tutti scelgono. Salvi la città o salvi te stesso? Eroe o Villain? 👇 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
@@ -361,8 +371,8 @@
     }
    ],
    "totali": {
-    "views": 5938,
-    "likes": 88,
+    "views": 6612,
+    "likes": 94,
     "commenti": 1,
     "condivisioni": 1
    }
