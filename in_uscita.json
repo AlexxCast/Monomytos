@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:45663929442-youtube",
+  "titolo": "yt_archivio_7",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-25_yt_archivio_7.mp4",
+  "creato": "2026-11-25T17:25:26.813Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-11-25T17:25:26.813Z"
+ },
+ {
   "id": "video:45663929442-tiktok",
   "titolo": "pg_guardia",
   "piattaforme": [
