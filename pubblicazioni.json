@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_archivio_7",
+  "lingua": "it",
+  "data": "2026-11-25T17:25:28.368Z",
+  "prova": false,
+  "didascalia_instagram": "Archivio segreto #7 — la statua senza nome di Ataca. Ogni notte guarda chi sta per tradire. 🗿\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/O_gNvcGaJyc",
+    "stato": "private",
+    "esce_alle": "2026-11-25T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n35oiurny52b"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 24
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-25_yt_archivio_7.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/45663929442"
+ },
+ {
   "id": "pg_guardia",
   "lingua": "it",
   "data": "2026-11-25T17:24:22.395Z",
