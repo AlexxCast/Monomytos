@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:45866960398-instagram",
+  "titolo": "ig_statua",
+  "piattaforme": [
+   "instagram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-26_ig_statua.mp4",
+  "creato": "2026-11-26T17:25:48.692Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-11-26T17:25:48.692Z"
+ },
+ {
   "id": "video:45866960398-tiktok",
   "titolo": "tt_votate",
   "piattaforme": [
