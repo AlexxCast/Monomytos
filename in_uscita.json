@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:45866960398-youtube",
+  "titolo": "yt_viadotto",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-26_yt_viadotto.mp4",
+  "creato": "2026-11-26T17:22:13.357Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-11-26T17:22:13.357Z"
+ },
+ {
   "id": "video:45663929442-instagram",
   "titolo": "pg_guardia",
   "piattaforme": [
