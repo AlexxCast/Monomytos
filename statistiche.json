@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-11-25T21:40:43.288Z",
+ "aggiornato": "2026-11-26T08:15:06.634Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 4,
-    "views": 3567,
-    "video": 19,
+    "views": 4359,
+    "video": 20,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
@@ -17,8 +17,8 @@
      "data": "2026-11-25T18:00:19Z",
      "link": "https://youtube.com/shorts/O_gNvcGaJyc",
      "privato": false,
-     "views": 63,
-     "likes": 4,
+     "views": 102,
+     "likes": 5,
      "commenti": 0
     },
     {
@@ -47,7 +47,7 @@
      "data": "2026-11-22T18:00:29Z",
      "link": "https://youtube.com/shorts/gliJqAATZZw",
      "privato": false,
-     "views": 29,
+     "views": 28,
      "likes": 0,
      "commenti": 0
     },
@@ -57,7 +57,7 @@
      "data": "2026-11-22T12:00:06Z",
      "link": "https://youtube.com/shorts/4Jq37m7oacE",
      "privato": false,
-     "views": 40,
+     "views": 39,
      "likes": 0,
      "commenti": 0
     },
@@ -213,8 +213,8 @@
     }
    ],
    "totali": {
-    "views": 4342,
-    "likes": 68,
+    "views": 4379,
+    "likes": 69,
     "commenti": 0,
     "condivisioni": 0
    }
@@ -226,7 +226,7 @@
     "follower": 5,
     "likes": 95,
     "video": 16,
-    "link": "https://vm.tiktok.com/ZN8uq1ykR/"
+    "link": "https://vm.tiktok.com/ZN8upCYH7/"
    },
    "video": [
     {
@@ -234,7 +234,7 @@
      "titolo": "Vi presento Aegis d'Acciaio: il primo eroe di Monomythos disegnato a mano da me (rifinito con AI in questa fase). Resterà eroe o diventerà Villain? 👉 Segui la pagina per il prossimo personaggio 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-24T22:41:07.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7711871726354730279?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 681,
+     "views": 682,
      "likes": 7,
      "commenti": 0,
      "condivisioni": 0
@@ -381,7 +381,7 @@
     }
    ],
    "totali": {
-    "views": 6621,
+    "views": 6622,
     "likes": 95,
     "commenti": 1,
     "condivisioni": 1
