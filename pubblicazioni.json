@@ -1,5 +1,21 @@
 [
  {
+  "id": "tt_votate",
+  "lingua": "it",
+  "data": "2026-11-26T17:24:00.968Z",
+  "prova": false,
+  "didascalia_instagram": "Uno di loro diventerà Villain. Decidete voi: 1, 2 o 3? Commenta 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "tiktok": {
+    "esito": "ok",
+    "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-26_tt_votate.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/45866960398"
+ },
+ {
   "id": "yt_viadotto",
   "lingua": "it",
   "data": "2026-11-26T17:22:15.383Z",
