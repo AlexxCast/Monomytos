@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:45866960398-tiktok",
+  "titolo": "tt_votate",
+  "piattaforme": [
+   "tiktok"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-26_tt_votate.mp4",
+  "creato": "2026-11-26T17:23:59.586Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-11-26T17:23:59.585Z"
+ },
+ {
   "id": "video:45866960398-youtube",
   "titolo": "yt_viadotto",
   "piattaforme": [
