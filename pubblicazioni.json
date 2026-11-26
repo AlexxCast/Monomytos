@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_viadotto",
+  "lingua": "it",
+  "data": "2026-11-26T17:22:15.383Z",
+  "prova": false,
+  "didascalia_instagram": "Il Viadotto di Ataca: a metà ponte le luci muoiono e il tempo si strappa. Chi torna è più vecchio. 🌉\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/YKXHe_0JyaY",
+    "stato": "private",
+    "esce_alle": "2026-11-27T00:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3a6s2cz4y2b"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 25
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-26_yt_viadotto.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/45866960398"
+ },
+ {
   "id": "pg_guardia",
   "lingua": "it",
   "data": "2026-11-25T17:26:50.757Z",
