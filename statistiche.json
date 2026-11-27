@@ -1,23 +1,33 @@
 {
- "aggiornato": "2026-11-27T08:29:42.723Z",
+ "aggiornato": "2026-11-27T21:16:35.894Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 4,
-    "views": 4410,
+    "views": 4422,
     "video": 21,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "Dlj3hhVpels",
+     "titolo": "Paghi tu o paga lui? #Shorts",
+     "data": "2026-11-27T17:22:42Z",
+     "link": "https://youtube.com/shorts/Dlj3hhVpels",
+     "privato": true,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "YKXHe_0JyaY",
      "titolo": "Perché nessuno attraversa il Viadotto #Shorts",
      "data": "2026-11-27T00:00:38Z",
      "link": "https://youtube.com/shorts/YKXHe_0JyaY",
      "privato": false,
-     "views": 7,
+     "views": 57,
      "likes": 0,
      "commenti": 0
     },
@@ -27,7 +37,7 @@
      "data": "2026-11-25T18:00:19Z",
      "link": "https://youtube.com/shorts/O_gNvcGaJyc",
      "privato": false,
-     "views": 135,
+     "views": 151,
      "likes": 6,
      "commenti": 0
     },
@@ -223,7 +233,7 @@
     }
    ],
    "totali": {
-    "views": 4419,
+    "views": 4485,
     "likes": 70,
     "commenti": 0,
     "condivisioni": 0
@@ -233,12 +243,22 @@
    "stato": "ok",
    "account": {
     "nome": "Monomythos",
-    "follower": 5,
-    "likes": 101,
-    "video": 17,
-    "link": "https://vm.tiktok.com/ZN8HdtFxG/"
+    "follower": 6,
+    "likes": 102,
+    "video": 18,
+    "link": "https://vm.tiktok.com/ZN8HSC31W/"
    },
    "video": [
+    {
+     "id": "7712906046943137057",
+     "titolo": "Il Viadotto di Ataca: chi lo attraversa torna più vecchio. Tu lo faresti? 🌉 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
+     "data": "2026-11-27T17:34:46.000Z",
+     "link": "https://www.tiktok.com/@monomythosgame/video/7712906046943137057?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
+     "views": 175,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 0
+    },
     {
      "id": "7712461143393963303",
      "titolo": "Guardia di Confine: l'ultima linea prima che la città cada. Disegnata a mano da me, rifinita con AI in questa fase. La fermeresti tu? 👉 Segui la pagina per il prossimo personaggio 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte  #gamedev",
@@ -254,7 +274,7 @@
      "titolo": "Vi presento Aegis d'Acciaio: il primo eroe di Monomythos disegnato a mano da me (rifinito con AI in questa fase). Resterà eroe o diventerà Villain? 👉 Segui la pagina per il prossimo personaggio 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-24T22:41:07.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7711871726354730279?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 683,
+     "views": 685,
      "likes": 7,
      "commenti": 0,
      "condivisioni": 0
@@ -401,8 +421,8 @@
     }
    ],
    "totali": {
-    "views": 7291,
-    "likes": 101,
+    "views": 7468,
+    "likes": 102,
     "commenti": 1,
     "condivisioni": 1
    }
@@ -416,10 +436,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 1,
-    "video": 21,
+    "video": 22,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n3cpbqjuis2v",
+     "titolo": "Scatto Rubato: da Eroe paghi con la tua vita, da Villain con quella di un alleato. In Mono",
+     "data": "2026-11-27T17:22:53.951Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3cpbqjuis2v",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n3a6s2cz4y2b",
      "titolo": "Il Viadotto di Ataca: a metà ponte le luci muoiono e il tempo si strappa. Chi torna è più ",
@@ -643,9 +673,9 @@
    ],
    "totali": {
     "views": 0,
-    "likes": 47,
+    "likes": 48,
     "commenti": 0,
-    "condivisioni": 24
+    "condivisioni": 25
    }
   },
   "telegram": {
