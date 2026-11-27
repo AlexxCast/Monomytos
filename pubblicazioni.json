@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_carta_scatto",
+  "lingua": "it",
+  "data": "2026-11-27T17:22:42.182Z",
+  "prova": false,
+  "didascalia_instagram": "Scatto Rubato: da Eroe paghi con la tua vita, da Villain con quella di un alleato. In Monomythos il tradimento è una scelta. 🗡️\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/Dlj3hhVpels",
+    "stato": "private",
+    "esce_alle": "2026-11-28T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3cpbqjuis2v"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 26
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-27_yt_carta_scatto.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/46041189729"
+ },
+ {
   "id": "ig_statua",
   "lingua": "it",
   "data": "2026-11-26T17:25:50.055Z",
