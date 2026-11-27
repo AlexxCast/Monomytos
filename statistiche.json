@@ -1,23 +1,23 @@
 {
- "aggiornato": "2026-11-26T21:29:54.927Z",
+ "aggiornato": "2026-11-27T08:29:42.723Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 4,
-    "views": 4382,
-    "video": 20,
+    "views": 4410,
+    "video": 21,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
     {
      "id": "YKXHe_0JyaY",
      "titolo": "Perché nessuno attraversa il Viadotto #Shorts",
-     "data": "2026-11-26T17:22:15Z",
+     "data": "2026-11-27T00:00:38Z",
      "link": "https://youtube.com/shorts/YKXHe_0JyaY",
-     "privato": true,
-     "views": 0,
+     "privato": false,
+     "views": 7,
      "likes": 0,
      "commenti": 0
     },
@@ -27,7 +27,7 @@
      "data": "2026-11-25T18:00:19Z",
      "link": "https://youtube.com/shorts/O_gNvcGaJyc",
      "privato": false,
-     "views": 119,
+     "views": 135,
      "likes": 6,
      "commenti": 0
     },
@@ -223,7 +223,7 @@
     }
    ],
    "totali": {
-    "views": 4396,
+    "views": 4419,
     "likes": 70,
     "commenti": 0,
     "condivisioni": 0
@@ -236,7 +236,7 @@
     "follower": 5,
     "likes": 101,
     "video": 17,
-    "link": "https://vm.tiktok.com/ZN8uoyBXm/"
+    "link": "https://vm.tiktok.com/ZN8HdtFxG/"
    },
    "video": [
     {
@@ -244,7 +244,7 @@
      "titolo": "Guardia di Confine: l'ultima linea prima che la città cada. Disegnata a mano da me, rifinita con AI in questa fase. La fermeresti tu? 👉 Segui la pagina per il prossimo personaggio 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte  #gamedev",
      "data": "2026-11-26T12:48:17.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7712461143393963303?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 667,
+     "views": 668,
      "likes": 6,
      "commenti": 0,
      "condivisioni": 0
@@ -401,7 +401,7 @@
     }
    ],
    "totali": {
-    "views": 7290,
+    "views": 7291,
     "likes": 101,
     "commenti": 1,
     "condivisioni": 1
