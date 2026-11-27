@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:46041189729-instagram",
+  "titolo": "ig_salveresti",
+  "piattaforme": [
+   "instagram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-27_ig_salveresti.mp4",
+  "creato": "2026-11-27T17:26:02.865Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-11-27T17:26:02.865Z"
+ },
+ {
   "id": "video:46041189729-tiktok",
   "titolo": "tt_viadotto",
   "piattaforme": [
