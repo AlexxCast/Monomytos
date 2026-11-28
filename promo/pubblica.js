@@ -55,11 +55,11 @@ const serve = (...chiavi) => chiavi.filter(k => !E[k]);
 // ---------------- YouTube Shorts (YouTube Data API v3) ----------------
 // Un video verticale sotto i 3 minuti diventa automaticamente uno Short.
 // Test dell'orario migliore su YouTube (Alessio 20/11): ogni giorno un'ora diversa a rotazione
-// (variabile YT_ORE, ora di Roma, es. "13,19,1"; "no" = subito). Il video si carica privato
+// (variabile YT_ORE, ora di Roma, es. "13,19"; "no" = subito). Il video si carica privato
 // e YouTube lo rende pubblico da solo all'ora scelta (publishAt).
 function ytStato() {
   const base = { privacyStatus: E.YT_PRIVACY || 'public', selfDeclaredMadeForKids: false };
-  const ore = (E.YT_ORE || '13,19,1').split(',').map(Number).filter(n => n >= 0 && n < 24);
+  const ore = (E.YT_ORE || '13,19').split(',').map(Number).filter(n => n >= 0 && n < 24);
   if (E.YT_ORE === 'no' || !ore.length || base.privacyStatus !== 'public') return base;
   const giorno = Math.floor(Date.now() / 864e5);
   const ora = ore[giorno % ore.length];

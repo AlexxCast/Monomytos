@@ -218,6 +218,76 @@
     "tiktok": "tt_tradiresti",
     "instagram": "ig_viadotto"
    }
+  },
+  {
+   "data": "2026-11-30",
+   "copione": "yt_carta_defibrillatore",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_defibrillatore",
+    "tiktok": "tt_chi_sopravvive",
+    "instagram": "ig_carta_distorsione"
+   }
+  },
+  {
+   "data": "2026-12-01",
+   "copione": "yt_archivio_9",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_archivio_9",
+    "tiktok": "tt_carta_presa",
+    "instagram": "ig_chi_tradisce"
+   }
+  },
+  {
+   "data": "2026-12-02",
+   "copione": "yt_carta_scudo_vivente",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_scudo_vivente",
+    "tiktok": "tt_fonderia",
+    "instagram": "ig_carta_visione"
+   }
+  },
+  {
+   "data": "2026-12-03",
+   "copione": "yt_archivio_10",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_archivio_10",
+    "tiktok": "tt_tre_porte",
+    "instagram": "ig_porta"
+   }
+  },
+  {
+   "data": "2026-12-04",
+   "copione": "yt_carta_visione",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_visione",
+    "tiktok": "tt_carta_passo",
+    "instagram": "ig_carta_passo"
+   }
+  },
+  {
+   "data": "2026-12-05",
+   "copione": "yt_archivio_11",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_archivio_11",
+    "tiktok": "tt_cripte",
+    "instagram": "ig_falesia"
+   }
+  },
+  {
+   "data": "2026-12-06",
+   "copione": "yt_carta_provocazione",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_provocazione",
+    "tiktok": "tt_ultimo_voto",
+    "instagram": "ig_carta_defibrillatore"
+   }
   }
  ],
  "vecchia_scaletta_gameplay": [
