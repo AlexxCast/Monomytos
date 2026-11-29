@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:46289104102-tiktok",
+  "titolo": "tt_tradiresti",
+  "piattaforme": [
+   "tiktok"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-29_tt_tradiresti.mp4",
+  "creato": "2026-11-29T17:24:17.662Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-11-29T17:24:17.662Z"
+ },
+ {
   "id": "video:46289104102-youtube",
   "titolo": "yt_alba",
   "piattaforme": [
