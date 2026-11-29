@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-29_ig_viadotto.mp4",
   "creato": "2026-11-29T17:25:34.474Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-11-29T17:25:34.474Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-11-29T17:25:34.474Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:46289104102-tiktok",
