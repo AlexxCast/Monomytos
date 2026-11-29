@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:46289104102-youtube",
+  "titolo": "yt_alba",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-29_yt_alba.mp4",
+  "creato": "2026-11-29T17:22:37.258Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-11-29T17:22:37.258Z"
+ },
+ {
   "id": "video:46041189729-instagram",
   "titolo": "ig_salveresti",
   "piattaforme": [
