@@ -35,13 +35,45 @@ const TRANS = {
   dissolvenza: { xf: 'fade', d: 0.45, suono: null }
 };
 
+// Playbook vivo di Kestra (hub-dati/playbook.json scaricato dal workflow): adatta durata, ritmo e suono iniziale.
+let kestraPlaybook = null;
+try {
+  const pbPath = path.join(__dirname, 'playbook_kestra.json');
+  if (fs.existsSync(pbPath)) kestraPlaybook = JSON.parse(fs.readFileSync(pbPath, 'utf8'));
+} catch (e) { kestraPlaybook = null; }
+
+const pbRules = [
+  ...(Array.isArray(kestraPlaybook?.regoleAttive) ? kestraPlaybook.regoleAttive : []),
+  ...(Array.isArray(kestraPlaybook?.esperimentoInCorso?.variabili) ? kestraPlaybook.esperimentoInCorso.variabili : []),
+].map(String);
+const pbText = pbRules.join(' | ');
+let pbDurataTarget = 0;
+const mDur = /(?:durata(?:\s+media|\s+finale)?|sotto\s+i|massimo|max|a)\s*(\d{1,2})\s*(?:s\b|sec)/i.exec(pbText);
+if (mDur) pbDurataTarget = Math.max(4, Math.min(45, Number(mDur[1])));
+const pbRitmoSerrato = /ritmo\s+(?:più\s+)?serrato|riduci\s+la\s+durata|più\s+breve/i.test(pbText);
+const pbSuonoSubito = /suono|audio|effetto\s+sonoro/i.test(pbText) && /primo\s+secondo|inizio|subito|apertura/i.test(pbText);
+
 // Ritmo: ogni inquadratura resta almeno 2 s (il gancio 2,2 s), così lo spettatore legge
 // il testo e capisce l'azione prima dello stacco. Niente scosse dello schermo.
-const DURATA_MIN = +(process.env.DURATA_MIN || copione.durata_min || 2); // copione.durata_min: ritmo più serrato per i video di aggancio
+const defaultMin = pbDurataTarget > 0 && pbDurataTarget <= 10 ? 1.1 : (pbRitmoSerrato ? 1.5 : 2);
+const DURATA_MIN = +(process.env.DURATA_MIN || copione.durata_min || defaultMin); // copione.durata_min: ritmo più serrato per i video di aggancio
 copione.inquadrature.forEach((q, i) => {
   q.durata = Math.max(q.durata, i === 0 ? DURATA_MIN + 0.2 : DURATA_MIN);
   delete q.scossa;
 });
+if (pbSuonoSubito && copione.inquadrature[0] && !copione.inquadrature[0].suono) {
+  copione.inquadrature[0].suono = 'whoosh';
+}
+if (pbDurataTarget > 0 && copione.inquadrature.length) {
+  const sumCur = copione.inquadrature.reduce((a, q) => a + q.durata, 0);
+  if (sumCur > pbDurataTarget) {
+    const k = pbDurataTarget / sumCur;
+    copione.inquadrature.forEach(q => { q.durata = Math.max(1.0, Math.round(q.durata * k * 10) / 10); });
+  }
+}
+if (kestraPlaybook) {
+  console.log(`[Kestra Playbook v${kestraPlaybook.versione || 1}] Applicato: durataTarget=${pbDurataTarget || 'auto'}s, ritmoSerrato=${pbRitmoSerrato}, suonoSubito=${pbSuonoSubito}`);
+}
 
 // "da" può essere un numero (secondi della ripresa) o un evento del gioco:
 // "game_over-1.2" = 1,2 s prima della vittoria; "card_played#2+0.3" = 0,3 s dopo la seconda carta giocata

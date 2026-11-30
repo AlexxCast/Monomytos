@@ -130,7 +130,10 @@ jobs:
         if: steps.oggi.outputs.copione != '' && inputs.video_caricato == ''
         env:
           LINGUA_TESTI: ${{ steps.oggi.outputs.lingua }}
-        run: node promo/monta.js "${{ steps.oggi.outputs.copione }}" promo/uscita
+        run: |
+          # Playbook vivo scritto da Kestra (24/7): se esiste in hub-dati viene applicato dal montatore.
+          curl -fsSL "https://raw.githubusercontent.com/${{ github.repository }}/hub-dati/playbook.json" -o promo/playbook_kestra.json 2>/dev/null || rm -f promo/playbook_kestra.json
+          node promo/monta.js "${{ steps.oggi.outputs.copione }}" promo/uscita
 
       - name: Carica il video nella release promo-video
         if: steps.oggi.outputs.copione != ''
