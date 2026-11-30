@@ -1,23 +1,33 @@
 {
- "aggiornato": "2026-11-28T07:46:17.975Z",
+ "aggiornato": "2026-11-30T12:51:10.740Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 4,
-    "views": 4494,
-    "video": 21,
+    "views": 4601,
+    "video": 23,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
     {
+     "id": "4qBRKQ-X3Jc",
+     "titolo": "L'ultima alba di Ataca #Shorts",
+     "data": "2026-11-30T12:00:35Z",
+     "link": "https://youtube.com/shorts/4qBRKQ-X3Jc",
+     "privato": false,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
+    {
      "id": "Dlj3hhVpels",
      "titolo": "Paghi tu o paga lui? #Shorts",
-     "data": "2026-11-27T17:22:42Z",
+     "data": "2026-11-28T12:00:17Z",
      "link": "https://youtube.com/shorts/Dlj3hhVpels",
-     "privato": true,
-     "views": 0,
+     "privato": false,
+     "views": 85,
      "likes": 0,
      "commenti": 0
     },
@@ -27,7 +37,7 @@
      "data": "2026-11-27T00:00:38Z",
      "link": "https://youtube.com/shorts/YKXHe_0JyaY",
      "privato": false,
-     "views": 68,
+     "views": 83,
      "likes": 0,
      "commenti": 0
     },
@@ -37,7 +47,7 @@
      "data": "2026-11-25T18:00:19Z",
      "link": "https://youtube.com/shorts/O_gNvcGaJyc",
      "privato": false,
-     "views": 151,
+     "views": 150,
      "likes": 6,
      "commenti": 0
     },
@@ -47,7 +57,7 @@
      "data": "2026-11-25T12:00:08Z",
      "link": "https://youtube.com/shorts/7jYtAypMoyw",
      "privato": false,
-     "views": 710,
+     "views": 714,
      "likes": 4,
      "commenti": 0
     },
@@ -87,7 +97,7 @@
      "data": "2026-11-21T00:00:06Z",
      "link": "https://youtube.com/shorts/5ydrABMT-bI",
      "privato": false,
-     "views": 8,
+     "views": 9,
      "likes": 1,
      "commenti": 0
     },
@@ -157,7 +167,7 @@
      "data": "2026-11-13T17:23:51Z",
      "link": "https://youtube.com/shorts/n_zKYfyaokg",
      "privato": false,
-     "views": 112,
+     "views": 113,
      "likes": 2,
      "commenti": 0
     },
@@ -233,7 +243,7 @@
     }
    ],
    "totali": {
-    "views": 4496,
+    "views": 4601,
     "likes": 70,
     "commenti": 0,
     "condivisioni": 0
@@ -244,9 +254,9 @@
    "account": {
     "nome": "Monomythos",
     "follower": 6,
-    "likes": 104,
+    "likes": 105,
     "video": 18,
-    "link": "https://vm.tiktok.com/ZN8Hyq1VM/"
+    "link": "https://vm.tiktok.com/ZN89eQD2L/"
    },
    "video": [
     {
@@ -254,8 +264,8 @@
      "titolo": "Il Viadotto di Ataca: chi lo attraversa torna più vecchio. Tu lo faresti? 🌉 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-27T17:34:46.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7712906046943137057?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 427,
-     "likes": 3,
+     "views": 675,
+     "likes": 4,
      "commenti": 0,
      "condivisioni": 0
     },
@@ -421,8 +431,8 @@
     }
    ],
    "totali": {
-    "views": 7720,
-    "likes": 104,
+    "views": 7968,
+    "likes": 105,
     "commenti": 1,
     "condivisioni": 1
    }
@@ -436,10 +446,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 1,
-    "video": 22,
+    "video": 23,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n3hq7k2sop2z",
+     "titolo": "L'ultima alba di Ataca: la Stella non tramonta più e il Velo copre il sole. Restano solo g",
+     "data": "2026-11-29T17:22:52.540Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3hq7k2sop2z",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n3cpbqjuis2v",
      "titolo": "Scatto Rubato: da Eroe paghi con la tua vita, da Villain con quella di un alleato. In Mono",
@@ -673,9 +693,9 @@
    ],
    "totali": {
     "views": 0,
-    "likes": 48,
+    "likes": 49,
     "commenti": 0,
-    "condivisioni": 25
+    "condivisioni": 26
    }
   },
   "telegram": {
