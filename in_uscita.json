@@ -9,8 +9,24 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-02_yt_carta_scudo_vivente.mp4",
   "creato": "2026-12-02T19:07:34.326Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-02T19:07:34.326Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-02T19:07:34.326Z",
+  "esito": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/pJ5vbEBPpuw",
+    "stato": "private",
+    "esce_alle": "2026-12-03T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3phhxqam22p"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 28
+   }
+  }
  },
  {
   "id": "video:46289104102-instagram",

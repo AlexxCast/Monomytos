@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_carta_scudo_vivente",
+  "lingua": "it",
+  "data": "2026-12-02T19:07:36.375Z",
+  "prova": false,
+  "didascalia_instagram": "Scudo Vivente: da Eroe ti metti davanti a un alleato, da Villain lo spingi davanti a te. Stessa carta, due scelte. Tu cosa faresti? 🛡️\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/pJ5vbEBPpuw",
+    "stato": "private",
+    "esce_alle": "2026-12-03T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3phhxqam22p"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 28
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-02_yt_carta_scudo_vivente.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/46947284117"
+ },
+ {
   "id": "ig_viadotto",
   "lingua": "it",
   "data": "2026-11-29T17:25:35.657Z",
