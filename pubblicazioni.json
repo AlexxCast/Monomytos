@@ -1,5 +1,21 @@
 [
  {
+  "id": "ig_carta_visione",
+  "lingua": "it",
+  "data": "2026-12-02T19:10:32.735Z",
+  "prova": false,
+  "didascalia_instagram": "Visione Proibita: un alleato guarda la tua mano. Da Eroe ti aiuta, da Villain sceglie lui cosa scarti. Ti fideresti? 👁️\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-02_ig_carta_visione.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/46947284117"
+ },
+ {
   "id": "yt_carta_scudo_vivente",
   "lingua": "it",
   "data": "2026-12-02T19:07:36.375Z",
