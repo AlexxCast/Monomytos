@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:46947284117-youtube",
+  "titolo": "yt_carta_scudo_vivente",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-02_yt_carta_scudo_vivente.mp4",
+  "creato": "2026-12-02T19:07:34.326Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-12-02T19:07:34.326Z"
+ },
+ {
   "id": "video:46289104102-instagram",
   "titolo": "ig_viadotto",
   "piattaforme": [
