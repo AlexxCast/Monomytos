@@ -1,5 +1,21 @@
 [
  {
+  "id": "tt_fonderia",
+  "lingua": "it",
+  "data": "2026-12-02T19:09:51.100Z",
+  "prova": false,
+  "didascalia_instagram": "La Fonderia di Ataca è chiusa da anni. Ma i forni sono caldi. Chi li accende? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "tiktok": {
+    "esito": "ok",
+    "stato": "PROCESSING_UPLOAD (apri TikTok: il video è nella posta, pubblicalo da lì)"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-02_tt_fonderia.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/46947284117"
+ },
+ {
   "id": "ig_carta_visione",
   "lingua": "it",
   "data": "2026-12-02T19:10:32.735Z",

@@ -24,8 +24,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-02_tt_fonderia.mp4",
   "creato": "2026-12-02T19:09:48.766Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-02T19:09:48.765Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-02T19:09:48.765Z",
+  "esito": {
+   "tiktok": {
+    "esito": "ok",
+    "stato": "PROCESSING_UPLOAD (apri TikTok: il video è nella posta, pubblicalo da lì)"
+   }
+  }
  },
  {
   "id": "video:46947284117-youtube",
