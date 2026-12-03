@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-03_tt_tre_porte.mp4",
   "creato": "2026-12-03T17:29:31.361Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-03T17:29:31.360Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-03T17:29:31.360Z",
+  "esito": {
+   "tiktok": {
+    "esito": "ok",
+    "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
+   }
+  }
  },
  {
   "id": "video:47161344682-instagram",
