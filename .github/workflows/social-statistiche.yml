@@ -4,7 +4,7 @@ name: Statistiche social
 # e li salva nel ramo "hub-dati", da cui li legge il Centro social (hub/index.html).
 on:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '19 */6 * * *'
   workflow_dispatch:
 
 permissions:

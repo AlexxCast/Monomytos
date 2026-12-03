@@ -5,7 +5,7 @@ name: Risposte ai commenti
 # dopo RITARDO_RISPOSTE_ORE (3); quelle approvate dall'app partono al giro dopo, o subito con "Run workflow".
 on:
   schedule:
-    - cron: '47 */2 * * *'
+    - cron: '43 */2 * * *'
   workflow_dispatch:
     inputs:
       prova:

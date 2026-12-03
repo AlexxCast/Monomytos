@@ -8,7 +8,7 @@ name: Video promozionali
 on:
   # Settimana di prova dal 6/11 (Alessio): un video di lore al giorno dalla scaletta.
   schedule:
-    - cron: '50 16 * * *'   # prepara alle 17:50 ora italiana d'inverno; esce un'ora dopo (~19:00, RITARDO_VIDEO_MIN)
+    - cron: '23 6 * * *'   # GitHub arriva con 6-9 ore di ritardo: cosi' parte di solito tra le 13 e le 16 (fuori 12-22 non pubblica; la riserva delle 18:20 copre)
   workflow_dispatch:
     inputs:
       copione:
