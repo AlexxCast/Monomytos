@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_archivio_10",
+  "lingua": "it",
+  "data": "2026-12-03T17:22:47.176Z",
+  "prova": false,
+  "didascalia_instagram": "Archivio segreto #10 — le Cripte sotto Ataca. Il Culto del Velo ci scende ogni luna nuova e torna sempre uno in meno. 🕯️\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/ntmUhZeeV94",
+    "stato": "private",
+    "esce_alle": "2026-12-04T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3rs3fth3m2k"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 29
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-03_yt_archivio_10.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/47161344682"
+ },
+ {
   "id": "tt_fonderia",
   "lingua": "it",
   "data": "2026-12-02T19:09:51.100Z",
