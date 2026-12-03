@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:47161344682-youtube",
+  "titolo": "yt_archivio_10",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-03_yt_archivio_10.mp4",
+  "creato": "2026-12-03T17:22:45.820Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-12-03T17:22:45.819Z"
+ },
+ {
   "id": "video:46947284117-instagram",
   "titolo": "ig_carta_visione",
   "piattaforme": [
@@ -1287,39 +1300,6 @@
    "telegram": {
     "esito": "ok",
     "id": 5
-   }
-  }
- },
- {
-  "id": "video:42266702179",
-  "titolo": "aggancio_stella",
-  "piattaforme": [
-   "youtube",
-   "tiktok",
-   "bluesky",
-   "telegram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-06_aggancio_stella.mp4",
-  "creato": "2026-11-06T18:02:41.113Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-06T18:02:41.112Z",
-  "esito": {
-   "youtube": {
-    "esito": "ok",
-    "link": "https://youtube.com/shorts/eLC5EshF6PA",
-    "stato": "public"
-   },
-   "tiktok": {
-    "esito": "ok",
-    "stato": "PROCESSING_UPLOAD (apri TikTok: il video è nella posta, pubblicalo da lì)"
-   },
-   "bluesky": {
-    "esito": "ok",
-    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3mznxtqwa6x24"
-   },
-   "telegram": {
-    "esito": "ok",
-    "id": 4
    }
   }
  }
