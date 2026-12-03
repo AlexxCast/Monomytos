@@ -1,5 +1,21 @@
 [
  {
+  "id": "ig_porta",
+  "lingua": "it",
+  "data": "2026-12-03T17:25:43.437Z",
+  "prova": false,
+  "didascalia_instagram": "Tre porte ad Ataca. Una ti rende Villain. Cripte, Torre o Cisterna? Scrivi 1, 2 o 3 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-03_ig_porta.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/47161344682"
+ },
+ {
   "id": "yt_archivio_10",
   "lingua": "it",
   "data": "2026-12-03T17:22:47.176Z",

@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-03_ig_porta.mp4",
   "creato": "2026-12-03T17:25:42.090Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-03T17:25:42.090Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-03T17:25:42.090Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:47161344682-youtube",
