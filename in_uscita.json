@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:47161344682-tiktok",
+  "titolo": "tt_tre_porte",
+  "piattaforme": [
+   "tiktok"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-03_tt_tre_porte.mp4",
+  "creato": "2026-12-03T17:29:31.361Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-12-03T17:29:31.360Z"
+ },
+ {
   "id": "video:47161344682-instagram",
   "titolo": "ig_porta",
   "piattaforme": [
@@ -1267,39 +1278,6 @@
    "telegram": {
     "esito": "ok",
     "id": 7
-   }
-  }
- },
- {
-  "id": "video:42395879389",
-  "titolo": "mistero_prometeo",
-  "piattaforme": [
-   "youtube",
-   "tiktok",
-   "bluesky",
-   "telegram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-07_mistero_prometeo.mp4",
-  "creato": "2026-11-07T17:22:36.698Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-07T17:22:36.698Z",
-  "esito": {
-   "youtube": {
-    "esito": "ok",
-    "link": "https://youtube.com/shorts/mi8RE3wDoHo",
-    "stato": "public"
-   },
-   "tiktok": {
-    "esito": "ok",
-    "stato": "PROCESSING_UPLOAD (apri TikTok: il video è nella posta, pubblicalo da lì)"
-   },
-   "bluesky": {
-    "esito": "ok",
-    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3mzqg33bhen2n"
-   },
-   "telegram": {
-    "esito": "ok",
-    "id": 6
    }
   }
  }
