@@ -1,5 +1,21 @@
 [
  {
+  "id": "ig_carta_passo",
+  "lingua": "it",
+  "data": "2026-12-04T16:09:04.674Z",
+  "prova": false,
+  "didascalia_instagram": "Passo Rubato: da Eroe ti prendi lo Stordito al posto di un alleato, da Villain glielo passi. Tu cosa faresti? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-04_ig_carta_passo.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/47360630284"
+ },
+ {
   "id": "yt_carta_visione",
   "lingua": "it",
   "data": "2026-12-04T16:05:17.489Z",
