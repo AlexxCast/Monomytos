@@ -1,33 +1,43 @@
 {
- "aggiornato": "2026-12-04T09:44:04.496Z",
+ "aggiornato": "2026-12-04T20:56:15.978Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 4,
-    "views": 4701,
-    "video": 24,
+    "views": 4714,
+    "video": 26,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
     {
-     "id": "pJ5vbEBPpuw",
-     "titolo": "Ti metti davanti o dietro? #Shorts",
-     "data": "2026-12-03T18:00:29Z",
-     "link": "https://youtube.com/shorts/pJ5vbEBPpuw",
+     "id": "gn-d5ShLOL4",
+     "titolo": "Leggi la sua mano #Shorts",
+     "data": "2026-12-04T18:00:01Z",
+     "link": "https://youtube.com/shorts/gn-d5ShLOL4",
      "privato": false,
-     "views": 63,
+     "views": 48,
      "likes": 0,
      "commenti": 0
     },
     {
      "id": "ntmUhZeeV94",
      "titolo": "Archivio segreto #10: le Cripte #Shorts",
-     "data": "2026-12-03T17:22:47Z",
+     "data": "2026-12-04T12:00:27Z",
      "link": "https://youtube.com/shorts/ntmUhZeeV94",
-     "privato": true,
-     "views": 0,
+     "privato": false,
+     "views": 21,
+     "likes": 0,
+     "commenti": 0
+    },
+    {
+     "id": "pJ5vbEBPpuw",
+     "titolo": "Ti metti davanti o dietro? #Shorts",
+     "data": "2026-12-03T18:00:29Z",
+     "link": "https://youtube.com/shorts/pJ5vbEBPpuw",
+     "privato": false,
+     "views": 57,
      "likes": 0,
      "commenti": 0
     },
@@ -250,21 +260,11 @@
      "views": 5,
      "likes": 1,
      "commenti": 0
-    },
-    {
-     "id": "N71Wh4FGnts",
-     "titolo": "L'Eclissi Sintetica #Shorts",
-     "data": "2026-11-05T19:41:32Z",
-     "link": "https://youtube.com/shorts/N71Wh4FGnts",
-     "privato": false,
-     "views": 21,
-     "likes": 2,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 4714,
-    "likes": 70,
+    "views": 4756,
+    "likes": 68,
     "commenti": 0,
     "condivisioni": 0
    }
@@ -274,9 +274,9 @@
    "account": {
     "nome": "Monomythos",
     "follower": 6,
-    "likes": 112,
+    "likes": 106,
     "video": 18,
-    "link": "https://vm.tiktok.com/ZN8xy4s34/"
+    "link": "https://vm.tiktok.com/ZN8x4umqr/"
    },
    "video": [
     {
@@ -284,8 +284,8 @@
      "titolo": "Il Viadotto di Ataca: chi lo attraversa torna più vecchio. Tu lo faresti? 🌉 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-27T17:34:46.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7712906046943137057?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 703,
-     "likes": 5,
+     "views": 705,
+     "likes": 4,
      "commenti": 0,
      "condivisioni": 0
     },
@@ -294,8 +294,8 @@
      "titolo": "Guardia di Confine: l'ultima linea prima che la città cada. Disegnata a mano da me, rifinita con AI in questa fase. La fermeresti tu? 👉 Segui la pagina per il prossimo personaggio 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte  #gamedev",
      "data": "2026-11-26T12:48:17.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7712461143393963303?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 696,
-     "likes": 7,
+     "views": 698,
+     "likes": 6,
      "commenti": 0,
      "condivisioni": 0
     },
@@ -304,8 +304,8 @@
      "titolo": "Vi presento Aegis d'Acciaio: il primo eroe di Monomythos disegnato a mano da me (rifinito con AI in questa fase). Resterà eroe o diventerà Villain? 👉 Segui la pagina per il prossimo personaggio 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-24T22:41:07.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7711871726354730279?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 704,
-     "likes": 8,
+     "views": 706,
+     "likes": 7,
      "commenti": 0,
      "condivisioni": 0
     },
@@ -314,8 +314,8 @@
      "titolo": "Ad Ataca prima o poi tutti scelgono. Salvi la città o salvi te stesso? Eroe o Villain? 👇 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-22T18:43:41.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7711068387966864673?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 751,
-     "likes": 9,
+     "views": 753,
+     "likes": 8,
      "commenti": 0,
      "condivisioni": 0
     },
@@ -324,8 +324,8 @@
      "titolo": "Ieri i droni di Ataca erano mille. Oggi mille e uno. Chi ha costruito l'ultimo? 🐝 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-21T19:06:35.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7710703201363741985?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 382,
-     "likes": 3,
+     "views": 384,
+     "likes": 2,
      "commenti": 0,
      "condivisioni": 0
     },
@@ -334,8 +334,8 @@
      "titolo": "La Trinità del Velo è in tre. Il terzo vive in mezzo a noi. Lo riconosceresti? 🔺 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.  Trinità del Velo è in tre. Il terzo vive in mezzo a noi. Lo riconosceresti? 🔺 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.     #monomythos #cardgame #indiegame #giochidicarte #gamedevLa ",
      "data": "2026-11-20T17:59:21.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7710314798604389664?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 233,
-     "likes": 5,
+     "views": 235,
+     "likes": 4,
      "commenti": 0,
      "condivisioni": 0
     },
@@ -414,8 +414,8 @@
      "titolo": "Ad Ataca è comparsa la Stella della Follia. Chi la fissa troppo a lungo passa dalla parte del Velo. Tu ce la faresti a non guardarla? 👁️ 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-08T17:27:38.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7705853589348044065?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 243,
-     "likes": 9,
+     "views": 244,
+     "likes": 10,
      "commenti": 0,
      "condivisioni": 0
     },
@@ -424,8 +424,8 @@
      "titolo": "I droni di Prometeo dovevano proteggere Ataca. Stanotte hanno puntato sulla folla. Perché? 🤖 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-07T17:45:16.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7705487064615193889?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 939,
-     "likes": 20,
+     "views": 941,
+     "likes": 19,
      "commenti": 0,
      "condivisioni": 0
     },
@@ -451,8 +451,8 @@
     }
    ],
    "totali": {
-    "views": 8070,
-    "likes": 112,
+    "views": 8085,
+    "likes": 106,
     "commenti": 1,
     "condivisioni": 1
    }
@@ -466,10 +466,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 1,
-    "video": 25,
+    "video": 26,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n3u67rwb452x",
+     "titolo": "Visione Proibita: guardi la mano di un alleato. Da Eroe lo aiuti, da Villain scegli tu cos",
+     "data": "2026-12-04T16:05:30.142Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3u67rwb452x",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n3rs3fth3m2k",
      "titolo": "Archivio segreto #10 — le Cripte sotto Ataca. Il Culto del Velo ci scende ogni luna nuova ",
@@ -733,9 +743,9 @@
    ],
    "totali": {
     "views": 0,
-    "likes": 50,
+    "likes": 51,
     "commenti": 0,
-    "condivisioni": 27
+    "condivisioni": 28
    }
   },
   "telegram": {
