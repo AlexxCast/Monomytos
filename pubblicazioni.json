@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_carta_visione",
+  "lingua": "it",
+  "data": "2026-12-04T16:05:17.489Z",
+  "prova": false,
+  "didascalia_instagram": "Visione Proibita: guardi la mano di un alleato. Da Eroe lo aiuti, da Villain scegli tu cosa deve scartare. Ti fideresti di chi ti guarda le carte? 👁️\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/gn-d5ShLOL4",
+    "stato": "private",
+    "esce_alle": "2026-12-04T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3u67rwb452x"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 30
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-04_yt_carta_visione.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/47360630284"
+ },
+ {
   "id": "tt_tre_porte",
   "lingua": "it",
   "data": "2026-12-03T17:29:33.459Z",
