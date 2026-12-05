@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:47538196063-instagram",
+  "titolo": "ig_falesia",
+  "piattaforme": [
+   "instagram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-05_ig_falesia.mp4",
+  "creato": "2026-12-05T15:51:36.821Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-05T16:51:36.821Z"
+ },
+ {
   "id": "video:47538196063-tiktok",
   "titolo": "tt_cripte",
   "piattaforme": [
@@ -1204,23 +1215,6 @@
    "telegram": {
     "esito": "ok",
     "id": 11
-   }
-  }
- },
- {
-  "id": "video:43117428184-instagram",
-  "titolo": "ig_ultimo_eroe_1",
-  "piattaforme": [
-   "instagram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-12_ig_ultimo_eroe_1.mp4",
-  "creato": "2026-11-11T23:13:09.975Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-12T00:13:09.974Z",
-  "esito": {
-   "instagram": {
-    "esito": "saltata",
-    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
    }
   }
  }
