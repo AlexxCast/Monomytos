@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_archivio_11",
+  "lingua": "it",
+  "data": "2026-12-05T16:49:09.158Z",
+  "prova": false,
+  "didascalia_instagram": "Archivio segreto #11 — la Falesia. Chi ci sale di notte vede lo strappo nel cielo di Ataca. Nessuno lo racconta due volte. 🌌\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/Joka6tlNMqM",
+    "stato": "private",
+    "esce_alle": "2026-12-06T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3wr55gntv2x"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 31
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-05_yt_archivio_11.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/47538196063"
+ },
+ {
   "id": "ig_carta_passo",
   "lingua": "it",
   "data": "2026-12-04T16:09:04.674Z",
