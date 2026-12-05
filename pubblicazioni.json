@@ -1,5 +1,21 @@
 [
  {
+  "id": "tt_cripte",
+  "lingua": "it",
+  "data": "2026-12-05T16:50:12.828Z",
+  "prova": false,
+  "didascalia_instagram": "Sotto Ataca ci sono le Cripte. Il Culto ci scende ogni luna nuova e torna sempre uno in meno. Chi resta giù? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "tiktok": {
+    "esito": "ok",
+    "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-05_tt_cripte.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/47538196063"
+ },
+ {
   "id": "yt_archivio_11",
   "lingua": "it",
   "data": "2026-12-05T16:49:09.158Z",
