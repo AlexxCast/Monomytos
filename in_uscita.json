@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:47538196063-youtube",
+  "titolo": "yt_archivio_11",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-05_yt_archivio_11.mp4",
+  "creato": "2026-12-05T15:48:47.791Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-05T16:48:47.790Z"
+ },
+ {
   "id": "video:47360630284-instagram",
   "titolo": "ig_carta_passo",
   "piattaforme": [
@@ -1214,34 +1227,6 @@
    "tiktok": {
     "esito": "ok",
     "stato": "PROCESSING_UPLOAD (apri TikTok: il video è nella posta, pubblicalo da lì)"
-   }
-  }
- },
- {
-  "id": "video:43117428184-youtube",
-  "titolo": "tre_segreti",
-  "piattaforme": [
-   "youtube",
-   "bluesky",
-   "telegram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-12_tre_segreti.mp4",
-  "creato": "2026-11-11T23:10:29.978Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-12T00:10:29.978Z",
-  "esito": {
-   "youtube": {
-    "esito": "ok",
-    "link": "https://youtube.com/shorts/fwoUK-2xqao",
-    "stato": "public"
-   },
-   "bluesky": {
-    "esito": "ok",
-    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n236mtwi6p2a"
-   },
-   "telegram": {
-    "esito": "ok",
-    "id": 10
    }
   }
  }
