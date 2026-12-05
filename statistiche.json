@@ -1,16 +1,26 @@
 {
- "aggiornato": "2026-12-05T07:55:43.024Z",
+ "aggiornato": "2026-12-05T20:36:01.051Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 4,
-    "views": 4736,
+    "views": 4833,
     "video": 26,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "Joka6tlNMqM",
+     "titolo": "Archivio segreto #11: la Falesia #Shorts",
+     "data": "2026-12-05T16:49:09Z",
+     "link": "https://youtube.com/shorts/Joka6tlNMqM",
+     "privato": true,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "gn-d5ShLOL4",
      "titolo": "Leggi la sua mano #Shorts",
@@ -27,8 +37,8 @@
      "data": "2026-12-04T12:00:27Z",
      "link": "https://youtube.com/shorts/ntmUhZeeV94",
      "privato": false,
-     "views": 37,
-     "likes": 1,
+     "views": 53,
+     "likes": 2,
      "commenti": 0
     },
     {
@@ -37,7 +47,7 @@
      "data": "2026-12-03T18:00:29Z",
      "link": "https://youtube.com/shorts/pJ5vbEBPpuw",
      "privato": false,
-     "views": 57,
+     "views": 58,
      "likes": 0,
      "commenti": 0
     },
@@ -250,20 +260,10 @@
      "views": 10,
      "likes": 0,
      "commenti": 0
-    },
-    {
-     "id": "eLC5EshF6PA",
-     "titolo": "Se la guardi, diventi il Villain #Shorts",
-     "data": "2026-11-06T18:03:00Z",
-     "link": "https://youtube.com/shorts/eLC5EshF6PA",
-     "privato": false,
-     "views": 5,
-     "likes": 1,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 4808,
+    "views": 4820,
     "likes": 69,
     "commenti": 0,
     "condivisioni": 0
@@ -274,9 +274,9 @@
    "account": {
     "nome": "Monomythos",
     "follower": 6,
-    "likes": 106,
+    "likes": 107,
     "video": 18,
-    "link": "https://vm.tiktok.com/ZN8xguPFA/"
+    "link": "https://vm.tiktok.com/ZN8xw5d5m/"
    },
    "video": [
     {
@@ -284,8 +284,8 @@
      "titolo": "Il Viadotto di Ataca: chi lo attraversa torna più vecchio. Tu lo faresti? 🌉 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-27T17:34:46.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7712906046943137057?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 705,
-     "likes": 4,
+     "views": 706,
+     "likes": 5,
      "commenti": 0,
      "condivisioni": 0
     },
@@ -451,8 +451,8 @@
     }
    ],
    "totali": {
-    "views": 8085,
-    "likes": 106,
+    "views": 8086,
+    "likes": 107,
     "commenti": 1,
     "condivisioni": 1
    }
@@ -466,10 +466,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 1,
-    "video": 26,
+    "video": 27,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n3wr55gntv2x",
+     "titolo": "Archivio segreto #11 — la Falesia. Chi ci sale di notte vede lo strappo nel cielo di Ataca",
+     "data": "2026-12-05T16:49:22.049Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3wr55gntv2x",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n3u67rwb452x",
      "titolo": "Visione Proibita: guardi la mano di un alleato. Da Eroe lo aiuti, da Villain scegli tu cos",
@@ -743,9 +753,9 @@
    ],
    "totali": {
     "views": 0,
-    "likes": 51,
+    "likes": 52,
     "commenti": 0,
-    "condivisioni": 28
+    "condivisioni": 29
    }
   },
   "telegram": {
