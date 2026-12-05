@@ -1,5 +1,21 @@
 [
  {
+  "id": "ig_falesia",
+  "lingua": "it",
+  "data": "2026-12-05T16:51:59.749Z",
+  "prova": false,
+  "didascalia_instagram": "Dalla Falesia di Ataca si vede lo strappo nel cielo. Chi lo guarda troppo a lungo non torna uguale. 🌌\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-05_ig_falesia.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/47538196063"
+ },
+ {
   "id": "tt_cripte",
   "lingua": "it",
   "data": "2026-12-05T16:50:12.828Z",

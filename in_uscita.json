@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-05_ig_falesia.mp4",
   "creato": "2026-12-05T15:51:36.821Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-05T16:51:36.821Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-05T16:51:36.821Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:47538196063-tiktok",
