@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_carta_provocazione",
+  "lingua": "it",
+  "data": "2026-12-06T16:49:58.822Z",
+  "prova": false,
+  "didascalia_instagram": "Provocazione: da Eroe attiri il nemico su di te, da Villain lo mandi contro un alleato. Tu chi saresti? ⚔️\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/xTIIAjSBPew",
+    "stato": "private",
+    "esce_alle": "2026-12-06T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3zbnk55gp24"
+   },
+   "telegram": {
+    "esito": "errore",
+    "nota": "fetch failed"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-06_yt_carta_provocazione.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/47669156062"
+ },
+ {
   "id": "ig_falesia",
   "lingua": "it",
   "data": "2026-12-05T16:51:59.749Z",
