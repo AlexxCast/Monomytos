@@ -1,23 +1,33 @@
 {
- "aggiornato": "2026-12-06T07:41:27.913Z",
+ "aggiornato": "2026-12-06T20:37:08.511Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
-    "follower": 4,
-    "views": 4833,
-    "video": 26,
+    "follower": 5,
+    "views": 4865,
+    "video": 28,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
     {
+     "id": "xTIIAjSBPew",
+     "titolo": "Chi attirano i nemici? #Shorts",
+     "data": "2026-12-06T18:00:17Z",
+     "link": "https://youtube.com/shorts/xTIIAjSBPew",
+     "privato": false,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
+    {
      "id": "Joka6tlNMqM",
      "titolo": "Archivio segreto #11: la Falesia #Shorts",
-     "data": "2026-12-05T16:49:09Z",
+     "data": "2026-12-06T12:00:14Z",
      "link": "https://youtube.com/shorts/Joka6tlNMqM",
-     "privato": true,
-     "views": 0,
+     "privato": false,
+     "views": 90,
      "likes": 0,
      "commenti": 0
     },
@@ -37,7 +47,7 @@
      "data": "2026-12-04T12:00:27Z",
      "link": "https://youtube.com/shorts/ntmUhZeeV94",
      "privato": false,
-     "views": 69,
+     "views": 75,
      "likes": 2,
      "commenti": 0
     },
@@ -250,20 +260,10 @@
      "views": 38,
      "likes": 1,
      "commenti": 0
-    },
-    {
-     "id": "mi8RE3wDoHo",
-     "titolo": "Cosa è successo in piazza? #Shorts",
-     "data": "2026-11-07T17:23:08Z",
-     "link": "https://youtube.com/shorts/mi8RE3wDoHo",
-     "privato": false,
-     "views": 10,
-     "likes": 0,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 4836,
+    "views": 4922,
     "likes": 69,
     "commenti": 0,
     "condivisioni": 0
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 107,
     "video": 18,
-    "link": "https://vm.tiktok.com/ZN8xojkX6/"
+    "link": "https://vm.tiktok.com/ZN8QLYgT1/"
    },
    "video": [
     {
@@ -466,10 +466,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 1,
-    "video": 27,
+    "video": 28,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n3zbnk55gp24",
+     "titolo": "Provocazione: da Eroe attiri il nemico su di te, da Villain lo mandi contro un alleato. Tu",
+     "data": "2026-12-06T16:50:11.545Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3zbnk55gp24",
+     "views": 0,
+     "likes": 2,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n3wr55gntv2x",
      "titolo": "Archivio segreto #11 — la Falesia. Chi ci sale di notte vede lo strappo nel cielo di Ataca",
@@ -753,9 +763,9 @@
    ],
    "totali": {
     "views": 0,
-    "likes": 52,
+    "likes": 54,
     "commenti": 0,
-    "condivisioni": 29
+    "condivisioni": 30
    }
   },
   "telegram": {
