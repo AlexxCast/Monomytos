@@ -9713,6 +9713,1716 @@
       ],
       "aggancio": "colpo",
       "durata_min": 1.2
+    },
+    {
+      "id": "yt_carta_rete",
+      "formato": "YouTube: rivelazione carta",
+      "tema": "villain",
+      "titolo": {
+        "it": "Metà a te, metà a lui",
+        "en": "Metà a te, metà a lui"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "carta",
+          "carta": "guardianadiconfine_3"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.7,
+          "testo": {
+            "it": "Dividi il colpo… o *lo passi*?",
+            "en": "Dividi il colpo… o *lo passi*?"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "a",
+          "da": 1.7,
+          "durata": 1.8,
+          "testo": {
+            "it": "Da Eroe: metà danno a te, metà a lui",
+            "en": "Da Eroe: metà danno a te, metà a lui"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        },
+        {
+          "ripresa": "a",
+          "da": 3.5,
+          "durata": 1.7,
+          "testo": {
+            "it": "Da Villain: lo prende *tutto lui*",
+            "en": "Da Villain: lo prende *tutto lui*"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        },
+        {
+          "ripresa": "a",
+          "da": 5.2,
+          "durata": 1.3,
+          "testo": {
+            "it": "Tu chi saresti?",
+            "en": "Tu chi saresti?"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "CHI DIVENTERÀ VILLAIN?",
+          "en": "CHI DIVENTERÀ VILLAIN?"
+        }
+      },
+      "durata_fine": 1.8,
+      "didascalia": {
+        "it": "Rete di Sicurezza: da Eroe dividi il danno con un alleato, da Villain glielo passi tutto. In Monomythos ogni carta ha due facce. Tu quale useresti? 🕸️",
+        "en": "Rete di Sicurezza: da Eroe dividi il danno con un alleato, da Villain glielo passi tutto. In Monomythos ogni carta ha due facce. Tu quale useresti? 🕸️"
+      },
+      "hashtag": [
+        "cardgame",
+        "carte",
+        "villain"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.4,
+      "voce": {
+        "nome": "it-IT-DiegoNeural",
+        "stile": "epica"
+      }
+    },
+    {
+      "id": "yt_archivio_12",
+      "formato": "YouTube: lore autonomo",
+      "tema": "villain",
+      "titolo": {
+        "it": "Archivio segreto #12: gli schermi",
+        "en": "Archivio segreto #12: gli schermi"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "vignetta",
+          "id": "s_schermi"
+        },
+        "b": {
+          "tipo": "vignetta",
+          "id": "s_metropoli"
+        },
+        "c": {
+          "tipo": "vignetta",
+          "id": "s_droni_cinetici"
+        },
+        "d": {
+          "tipo": "vignetta",
+          "id": "s_strappo"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.5,
+          "testo": {
+            "it": "Archivio segreto *#12*",
+            "en": "Archivio segreto *#12*"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "b",
+          "da": 0,
+          "durata": 1.7,
+          "testo": {
+            "it": "Ad Ataca gli schermi non si spengono mai",
+            "en": "Ad Ataca gli schermi non si spengono mai"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        },
+        {
+          "ripresa": "c",
+          "da": 0,
+          "durata": 1.5,
+          "testo": {
+            "it": "Di notte mostrano una data",
+            "en": "Di notte mostrano una data"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        },
+        {
+          "ripresa": "d",
+          "da": 0,
+          "durata": 1.6,
+          "testo": {
+            "it": "Nessuno sa *cosa succederà*",
+            "en": "Nessuno sa *cosa succederà*"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Ogni sera un nuovo segreto di Ataca",
+          "en": "Ogni sera un nuovo segreto di Ataca"
+        },
+        "invito": {
+          "it": "SEGUI LA PAGINA",
+          "en": "SEGUI LA PAGINA"
+        }
+      },
+      "durata_fine": 2,
+      "didascalia": {
+        "it": "Archivio segreto #12 — gli schermi di Ataca. Di notte mostrano tutti la stessa data. Nessuno sa cosa succederà quel giorno. 📺",
+        "en": "Archivio segreto #12 — gli schermi di Ataca. Di notte mostrano tutti la stessa data. Nessuno sa cosa succederà quel giorno. 📺"
+      },
+      "hashtag": [
+        "lore",
+        "mistero",
+        "pov"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.4,
+      "voce": {
+        "nome": "it-IT-DiegoNeural",
+        "stile": "epica"
+      }
+    },
+    {
+      "id": "yt_carta_voltafaccia",
+      "formato": "YouTube: rivelazione carta",
+      "tema": "villain",
+      "titolo": {
+        "it": "Prendi la sua parte?",
+        "en": "Prendi la sua parte?"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "carta",
+          "carta": "duellantespezzato_9"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.6,
+          "testo": {
+            "it": "Ti prendi *la sua* parte?",
+            "en": "Ti prendi *la sua* parte?"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "a",
+          "da": 1.6,
+          "durata": 1.7,
+          "testo": {
+            "it": "Da Eroe: assorbi anche il suo colpo",
+            "en": "Da Eroe: assorbi anche il suo colpo"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        },
+        {
+          "ripresa": "a",
+          "da": 3.3,
+          "durata": 1.8,
+          "testo": {
+            "it": "Da Villain: la tua parte va *a lui*",
+            "en": "Da Villain: la tua parte va *a lui*"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        },
+        {
+          "ripresa": "a",
+          "da": 5.1,
+          "durata": 1.3,
+          "testo": {
+            "it": "Tu cosa faresti?",
+            "en": "Tu cosa faresti?"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "CHI DIVENTERÀ VILLAIN?",
+          "en": "CHI DIVENTERÀ VILLAIN?"
+        }
+      },
+      "durata_fine": 1.8,
+      "didascalia": {
+        "it": "Voltafaccia: da Eroe ti prendi anche la parte di un alleato, da Villain gli giri la tua. Stessa carta, due scelte. Tu cosa faresti? 🔄",
+        "en": "Voltafaccia: da Eroe ti prendi anche la parte di un alleato, da Villain gli giri la tua. Stessa carta, due scelte. Tu cosa faresti? 🔄"
+      },
+      "hashtag": [
+        "cardgame",
+        "carte",
+        "villain"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.4,
+      "voce": {
+        "nome": "it-IT-DiegoNeural",
+        "stile": "epica"
+      }
+    },
+    {
+      "id": "yt_archivio_13",
+      "formato": "YouTube: lore autonomo",
+      "tema": "villain",
+      "titolo": {
+        "it": "Archivio segreto #13: il Custode",
+        "en": "Archivio segreto #13: il Custode"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "vignetta",
+          "id": "s_custode"
+        },
+        "b": {
+          "tipo": "vignetta",
+          "id": "s_cripte"
+        },
+        "c": {
+          "tipo": "vignetta",
+          "id": "s_rituale"
+        },
+        "d": {
+          "tipo": "vignetta",
+          "id": "s_velo_finale"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.5,
+          "testo": {
+            "it": "Archivio segreto *#13*",
+            "en": "Archivio segreto *#13*"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "b",
+          "da": 0,
+          "durata": 1.6,
+          "testo": {
+            "it": "Il Custode delle Cripte non dorme",
+            "en": "Il Custode delle Cripte non dorme"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        },
+        {
+          "ripresa": "c",
+          "da": 0,
+          "durata": 1.6,
+          "testo": {
+            "it": "Conta chi scende e chi risale",
+            "en": "Conta chi scende e chi risale"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        },
+        {
+          "ripresa": "d",
+          "da": 0,
+          "durata": 1.6,
+          "testo": {
+            "it": "Il conto *non torna mai*",
+            "en": "Il conto *non torna mai*"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Ogni sera un nuovo segreto di Ataca",
+          "en": "Ogni sera un nuovo segreto di Ataca"
+        },
+        "invito": {
+          "it": "SEGUI LA PAGINA",
+          "en": "SEGUI LA PAGINA"
+        }
+      },
+      "durata_fine": 2,
+      "didascalia": {
+        "it": "Archivio segreto #13 — il Custode delle Cripte. Conta chi scende e chi risale. Il conto non torna mai. 🗝️",
+        "en": "Archivio segreto #13 — il Custode delle Cripte. Conta chi scende e chi risale. Il conto non torna mai. 🗝️"
+      },
+      "hashtag": [
+        "lore",
+        "mistero",
+        "pov"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.4,
+      "voce": {
+        "nome": "it-IT-DiegoNeural",
+        "stile": "epica"
+      }
+    },
+    {
+      "id": "yt_carta_cinica",
+      "formato": "YouTube: rivelazione carta",
+      "tema": "villain",
+      "titolo": {
+        "it": "Resisti da solo?",
+        "en": "Resisti da solo?"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "carta",
+          "carta": "duellantespezzato_12"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.6,
+          "testo": {
+            "it": "Resisti insieme… o *da solo*?",
+            "en": "Resisti insieme… o *da solo*?"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "a",
+          "da": 1.6,
+          "durata": 1.8,
+          "testo": {
+            "it": "Da Eroe: +1 resistenza anche a un alleato",
+            "en": "Da Eroe: +1 resistenza anche a un alleato"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        },
+        {
+          "ripresa": "a",
+          "da": 3.4,
+          "durata": 1.8,
+          "testo": {
+            "it": "Da Villain: +2 a te, *lui la perde*",
+            "en": "Da Villain: +2 a te, *lui la perde*"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        },
+        {
+          "ripresa": "a",
+          "da": 5.2,
+          "durata": 1.3,
+          "testo": {
+            "it": "Tu chi saresti?",
+            "en": "Tu chi saresti?"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "CHI DIVENTERÀ VILLAIN?",
+          "en": "CHI DIVENTERÀ VILLAIN?"
+        }
+      },
+      "durata_fine": 1.8,
+      "didascalia": {
+        "it": "Guardia Cinica: da Eroe proteggi anche un alleato, da Villain ti rafforzi togliendo forza a lui. Tu chi saresti? 🛡️",
+        "en": "Guardia Cinica: da Eroe proteggi anche un alleato, da Villain ti rafforzi togliendo forza a lui. Tu chi saresti? 🛡️"
+      },
+      "hashtag": [
+        "cardgame",
+        "carte",
+        "villain"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.4,
+      "voce": {
+        "nome": "it-IT-DiegoNeural",
+        "stile": "epica"
+      }
+    },
+    {
+      "id": "tt_chi_scende",
+      "formato": "TikTok: interattivo",
+      "tema": "villain",
+      "titolo": {
+        "it": "Chi scende?",
+        "en": "Chi scende?"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "vignetta",
+          "id": "s_cripte"
+        },
+        "b": {
+          "tipo": "vignetta",
+          "id": "s_incappucciati"
+        },
+        "c": {
+          "tipo": "vignetta",
+          "id": "s_custode"
+        },
+        "d": {
+          "tipo": "vignetta",
+          "id": "s_velo_caduta"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.1,
+          "testo": {
+            "it": "*LE CRIPTE*",
+            "en": "*LE CRIPTE*"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "b",
+          "da": 0,
+          "durata": 1.3,
+          "testo": {
+            "it": "uno solo può scendere",
+            "en": "uno solo può scendere"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "c",
+          "da": 0,
+          "durata": 1.4,
+          "testo": {
+            "it": "torna Eroe… o Villain",
+            "en": "torna Eroe… o Villain"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "d",
+          "da": 0,
+          "durata": 1.3,
+          "testo": {
+            "it": "CHI MANDI? 👇",
+            "en": "CHI MANDI? 👇"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "CHI DIVENTERÀ VILLAIN?",
+          "en": "CHI DIVENTERÀ VILLAIN?"
+        }
+      },
+      "durata_fine": 1.6,
+      "didascalia": {
+        "it": "Uno solo può scendere nelle Cripte di Ataca. Torna Eroe o torna Villain. Chi mandi? 👇",
+        "en": "Uno solo può scendere nelle Cripte di Ataca. Torna Eroe o torna Villain. Chi mandi? 👇"
+      },
+      "hashtag": [
+        "domanda",
+        "lore",
+        "villain"
+      ],
+      "aggancio": "risucchio",
+      "durata_min": 1.2
+    },
+    {
+      "id": "tt_carta_rete",
+      "formato": "TikTok: rivelazione carta",
+      "tema": "villain",
+      "titolo": {
+        "it": "Metà o tutto?",
+        "en": "Metà o tutto?"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "carta",
+          "carta": "guardianadiconfine_3"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.3,
+          "testo": {
+            "it": "METÀ O *TUTTO*?",
+            "en": "METÀ O *TUTTO*?"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "a",
+          "da": 1.3,
+          "durata": 1.1,
+          "testo": {
+            "it": "stessa carta",
+            "en": "stessa carta"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "a",
+          "da": 2.4,
+          "durata": 1.4,
+          "testo": {
+            "it": "da Eroe dividi il colpo",
+            "en": "da Eroe dividi il colpo"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "a",
+          "da": 3.8,
+          "durata": 1.5,
+          "testo": {
+            "it": "da Villain lo prende *tutto lui*",
+            "en": "da Villain lo prende *tutto lui*"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "a",
+          "da": 5.3,
+          "durata": 1.0,
+          "testo": {
+            "it": "TU?",
+            "en": "TU?"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "CHI DIVENTERÀ VILLAIN?",
+          "en": "CHI DIVENTERÀ VILLAIN?"
+        }
+      },
+      "durata_fine": 1.8,
+      "didascalia": {
+        "it": "Rete di Sicurezza: da Eroe dividi il danno con un alleato, da Villain glielo passi tutto. Tu cosa faresti? 👇",
+        "en": "Rete di Sicurezza: da Eroe dividi il danno con un alleato, da Villain glielo passi tutto. Tu cosa faresti? 👇"
+      },
+      "hashtag": [
+        "cardgame",
+        "carte",
+        "villain"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.2
+    },
+    {
+      "id": "tt_schermi",
+      "formato": "TikTok: mistero",
+      "tema": "villain",
+      "titolo": {
+        "it": "Gli schermi",
+        "en": "Gli schermi"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "vignetta",
+          "id": "s_schermi"
+        },
+        "b": {
+          "tipo": "vignetta",
+          "id": "s_metropoli"
+        },
+        "c": {
+          "tipo": "vignetta",
+          "id": "s_strappo"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.3,
+          "testo": {
+            "it": "GUARDA *LA DATA*",
+            "en": "GUARDA *LA DATA*"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "b",
+          "da": 0,
+          "durata": 1.4,
+          "testo": {
+            "it": "tutti gli schermi di Ataca",
+            "en": "tutti gli schermi di Ataca"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "c",
+          "da": 0,
+          "durata": 1.5,
+          "testo": {
+            "it": "mostrano *lo stesso giorno*",
+            "en": "mostrano *lo stesso giorno*"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Ogni sera un nuovo segreto di Ataca",
+          "en": "Ogni sera un nuovo segreto di Ataca"
+        },
+        "invito": {
+          "it": "SEGUI LA PAGINA",
+          "en": "SEGUI LA PAGINA"
+        }
+      },
+      "durata_fine": 1.6,
+      "didascalia": {
+        "it": "Di notte tutti gli schermi di Ataca mostrano la stessa data. Cosa succede quel giorno? 👇",
+        "en": "Di notte tutti gli schermi di Ataca mostrano la stessa data. Cosa succede quel giorno? 👇"
+      },
+      "hashtag": [
+        "lore",
+        "mistero",
+        "villain"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.2
+    },
+    {
+      "id": "tt_traditore",
+      "formato": "TikTok: interattivo",
+      "tema": "villain",
+      "titolo": {
+        "it": "Il traditore",
+        "en": "Il traditore"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "vignetta",
+          "id": "s_quartier_generale"
+        },
+        "b": {
+          "tipo": "vignetta",
+          "id": "s_schermi"
+        },
+        "c": {
+          "tipo": "vignetta",
+          "id": "s_custode"
+        },
+        "d": {
+          "tipo": "vignetta",
+          "id": "s_velo_finale"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.1,
+          "testo": {
+            "it": "*UNO MENTE*",
+            "en": "*UNO MENTE*"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "b",
+          "da": 0,
+          "durata": 1.2,
+          "testo": {
+            "it": "3 eroi al tavolo",
+            "en": "3 eroi al tavolo"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "c",
+          "da": 0,
+          "durata": 1.4,
+          "testo": {
+            "it": "uno lavora per il Velo",
+            "en": "uno lavora per il Velo"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "d",
+          "da": 0,
+          "durata": 1.3,
+          "testo": {
+            "it": "1, 2 o 3? 👇",
+            "en": "1, 2 o 3? 👇"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "CHI DIVENTERÀ VILLAIN?",
+          "en": "CHI DIVENTERÀ VILLAIN?"
+        }
+      },
+      "durata_fine": 1.6,
+      "didascalia": {
+        "it": "Tre eroi al tavolo. Uno lavora per il Culto del Velo. Chi mente? 1, 2 o 3 👇",
+        "en": "Tre eroi al tavolo. Uno lavora per il Culto del Velo. Chi mente? 1, 2 o 3 👇"
+      },
+      "hashtag": [
+        "domanda",
+        "lore",
+        "villain"
+      ],
+      "aggancio": "risucchio",
+      "durata_min": 1.2
+    },
+    {
+      "id": "tt_carta_voltafaccia",
+      "formato": "TikTok: rivelazione carta",
+      "tema": "villain",
+      "titolo": {
+        "it": "Te o lui?",
+        "en": "Te o lui?"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "carta",
+          "carta": "duellantespezzato_9"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.2,
+          "testo": {
+            "it": "TE O *LUI*?",
+            "en": "TE O *LUI*?"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "a",
+          "da": 1.2,
+          "durata": 1.2,
+          "testo": {
+            "it": "arriva un'esplosione",
+            "en": "arriva un'esplosione"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "a",
+          "da": 2.4,
+          "durata": 1.5,
+          "testo": {
+            "it": "da Eroe ti prendi la sua parte",
+            "en": "da Eroe ti prendi la sua parte"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "a",
+          "da": 3.9,
+          "durata": 1.5,
+          "testo": {
+            "it": "da Villain gli dai *la tua*",
+            "en": "da Villain gli dai *la tua*"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "a",
+          "da": 5.4,
+          "durata": 1.0,
+          "testo": {
+            "it": "TU?",
+            "en": "TU?"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "CHI DIVENTERÀ VILLAIN?",
+          "en": "CHI DIVENTERÀ VILLAIN?"
+        }
+      },
+      "durata_fine": 1.8,
+      "didascalia": {
+        "it": "Voltafaccia: da Eroe ti prendi anche la parte di un alleato, da Villain gli giri la tua. Tu cosa faresti? 👇",
+        "en": "Voltafaccia: da Eroe ti prendi anche la parte di un alleato, da Villain gli giri la tua. Tu cosa faresti? 👇"
+      },
+      "hashtag": [
+        "cardgame",
+        "carte",
+        "villain"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.2
+    },
+    {
+      "id": "tt_droni_cinetici",
+      "formato": "TikTok: mistero",
+      "tema": "villain",
+      "titolo": {
+        "it": "I droni cinetici",
+        "en": "I droni cinetici"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "vignetta",
+          "id": "s_droni_cinetici"
+        },
+        "b": {
+          "tipo": "vignetta",
+          "id": "s_droni_folla"
+        },
+        "c": {
+          "tipo": "vignetta",
+          "id": "s_alveare"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.1,
+          "testo": {
+            "it": "NON CORRERE",
+            "en": "NON CORRERE"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "b",
+          "da": 0,
+          "durata": 1.6,
+          "testo": {
+            "it": "i droni di ARGO seguono *chi scappa*",
+            "en": "i droni di ARGO seguono *chi scappa*"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "c",
+          "da": 0,
+          "durata": 1.4,
+          "testo": {
+            "it": "e chi resta fermo?",
+            "en": "e chi resta fermo?"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Ogni sera un nuovo segreto di Ataca",
+          "en": "Ogni sera un nuovo segreto di Ataca"
+        },
+        "invito": {
+          "it": "SEGUI LA PAGINA",
+          "en": "SEGUI LA PAGINA"
+        }
+      },
+      "durata_fine": 1.6,
+      "didascalia": {
+        "it": "Ad Ataca i droni di ARGO seguono chi scappa. E chi resta fermo? 👇",
+        "en": "Ad Ataca i droni di ARGO seguono chi scappa. E chi resta fermo? 👇"
+      },
+      "hashtag": [
+        "lore",
+        "mistero",
+        "villain"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.2
+    },
+    {
+      "id": "tt_ultima_notte",
+      "formato": "TikTok: interattivo",
+      "tema": "villain",
+      "titolo": {
+        "it": "Ultima notte",
+        "en": "Ultima notte"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "vignetta",
+          "id": "s_esplosione"
+        },
+        "b": {
+          "tipo": "vignetta",
+          "id": "s_infetti"
+        },
+        "c": {
+          "tipo": "vignetta",
+          "id": "s_alba"
+        },
+        "d": {
+          "tipo": "vignetta",
+          "id": "s_velo_finale"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.1,
+          "testo": {
+            "it": "*ULTIMA NOTTE*",
+            "en": "*ULTIMA NOTTE*"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "b",
+          "da": 0,
+          "durata": 1.2,
+          "testo": {
+            "it": "un posto sicuro",
+            "en": "un posto sicuro"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "c",
+          "da": 0,
+          "durata": 1.3,
+          "testo": {
+            "it": "due persone fuori",
+            "en": "due persone fuori"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "d",
+          "da": 0,
+          "durata": 1.4,
+          "testo": {
+            "it": "CHI FAI ENTRARE? 👇",
+            "en": "CHI FAI ENTRARE? 👇"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "CHI DIVENTERÀ VILLAIN?",
+          "en": "CHI DIVENTERÀ VILLAIN?"
+        }
+      },
+      "durata_fine": 1.6,
+      "didascalia": {
+        "it": "Ultima notte ad Ataca. Un solo posto al sicuro, due persone fuori. Chi fai entrare? 👇",
+        "en": "Ultima notte ad Ataca. Un solo posto al sicuro, due persone fuori. Chi fai entrare? 👇"
+      },
+      "hashtag": [
+        "domanda",
+        "lore",
+        "villain"
+      ],
+      "aggancio": "risucchio",
+      "durata_min": 1.2
+    },
+    {
+      "id": "ig_carta_rete",
+      "formato": "Instagram: rivelazione carta",
+      "tema": "villain",
+      "titolo": {
+        "it": "Metà a te, metà a lui",
+        "en": "Metà a te, metà a lui"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "carta",
+          "carta": "guardianadiconfine_3"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.5,
+          "testo": {
+            "it": "METÀ A TE, *METÀ A LUI*",
+            "en": "METÀ A TE, *METÀ A LUI*"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "a",
+          "da": 1.5,
+          "durata": 1.5,
+          "testo": {
+            "it": "Da Eroe dividi il danno",
+            "en": "Da Eroe dividi il danno"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "a",
+          "da": 3.0,
+          "durata": 1.6,
+          "testo": {
+            "it": "Da Villain lo prende *tutto lui*",
+            "en": "Da Villain lo prende *tutto lui*"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "a",
+          "da": 4.6,
+          "durata": 1.3,
+          "testo": {
+            "it": "Tu quale useresti?",
+            "en": "Tu quale useresti?"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "CHI DIVENTERÀ VILLAIN?",
+          "en": "CHI DIVENTERÀ VILLAIN?"
+        }
+      },
+      "durata_fine": 1.8,
+      "didascalia": {
+        "it": "Rete di Sicurezza: da Eroe dividi il danno con un alleato, da Villain glielo passi tutto. Tu quale useresti? 👇",
+        "en": "Rete di Sicurezza: da Eroe dividi il danno con un alleato, da Villain glielo passi tutto. Tu quale useresti? 👇"
+      },
+      "hashtag": [
+        "cardgame",
+        "carte",
+        "villain"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.2
+    },
+    {
+      "id": "ig_traditore",
+      "formato": "Instagram: interattivo",
+      "tema": "villain",
+      "titolo": {
+        "it": "Il traditore",
+        "en": "Il traditore"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "vignetta",
+          "id": "s_quartier_generale"
+        },
+        "b": {
+          "tipo": "vignetta",
+          "id": "s_schermi"
+        },
+        "c": {
+          "tipo": "vignetta",
+          "id": "s_custode"
+        },
+        "d": {
+          "tipo": "vignetta",
+          "id": "s_velo_finale"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.4,
+          "testo": {
+            "it": "UNO DI LORO *MENTE*",
+            "en": "UNO DI LORO *MENTE*"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "b",
+          "da": 0,
+          "durata": 1.5,
+          "testo": {
+            "it": "tre eroi, un solo piano",
+            "en": "tre eroi, un solo piano"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "c",
+          "da": 0,
+          "durata": 1.5,
+          "testo": {
+            "it": "uno lavora per il Velo",
+            "en": "uno lavora per il Velo"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "d",
+          "da": 0,
+          "durata": 1.3,
+          "testo": {
+            "it": "chi? 1, 2 o 3 👇",
+            "en": "chi? 1, 2 o 3 👇"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "CHI DIVENTERÀ VILLAIN?",
+          "en": "CHI DIVENTERÀ VILLAIN?"
+        }
+      },
+      "durata_fine": 1.6,
+      "didascalia": {
+        "it": "Tre eroi, un solo piano. Uno lavora per il Culto del Velo. Chi mente? 1, 2 o 3 👇",
+        "en": "Tre eroi, un solo piano. Uno lavora per il Culto del Velo. Chi mente? 1, 2 o 3 👇"
+      },
+      "hashtag": [
+        "domanda",
+        "lore",
+        "villain"
+      ],
+      "aggancio": "risucchio",
+      "durata_min": 1.2
+    },
+    {
+      "id": "ig_schermi",
+      "formato": "Instagram: lore autonomo",
+      "tema": "villain",
+      "titolo": {
+        "it": "Gli schermi",
+        "en": "Gli schermi"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "vignetta",
+          "id": "s_schermi"
+        },
+        "b": {
+          "tipo": "vignetta",
+          "id": "s_metropoli"
+        },
+        "c": {
+          "tipo": "vignetta",
+          "id": "s_strappo"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.4,
+          "testo": {
+            "it": "GUARDA *LA DATA*",
+            "en": "GUARDA *LA DATA*"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "b",
+          "da": 0,
+          "durata": 1.9,
+          "testo": {
+            "it": "ogni schermo di Ataca mostra lo stesso giorno",
+            "en": "ogni schermo di Ataca mostra lo stesso giorno"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "c",
+          "da": 0,
+          "durata": 1.4,
+          "testo": {
+            "it": "e manca *poco*",
+            "en": "e manca *poco*"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Ogni sera un nuovo segreto di Ataca",
+          "en": "Ogni sera un nuovo segreto di Ataca"
+        },
+        "invito": {
+          "it": "SEGUI LA PAGINA",
+          "en": "SEGUI LA PAGINA"
+        }
+      },
+      "durata_fine": 1.6,
+      "didascalia": {
+        "it": "Di notte tutti gli schermi di Ataca mostrano la stessa data. E manca poco. 📺",
+        "en": "Di notte tutti gli schermi di Ataca mostrano la stessa data. E manca poco. 📺"
+      },
+      "hashtag": [
+        "lore",
+        "mistero",
+        "villain"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.2
+    },
+    {
+      "id": "ig_carta_cinica",
+      "formato": "Instagram: rivelazione carta",
+      "tema": "villain",
+      "titolo": {
+        "it": "Insieme o da solo?",
+        "en": "Insieme o da solo?"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "carta",
+          "carta": "duellantespezzato_12"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.4,
+          "testo": {
+            "it": "INSIEME O *DA SOLO*?",
+            "en": "INSIEME O *DA SOLO*?"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "a",
+          "da": 1.4,
+          "durata": 1.6,
+          "testo": {
+            "it": "Da Eroe rafforzi anche un alleato",
+            "en": "Da Eroe rafforzi anche un alleato"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "a",
+          "da": 3.0,
+          "durata": 1.6,
+          "testo": {
+            "it": "Da Villain *gli togli* la forza",
+            "en": "Da Villain *gli togli* la forza"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "a",
+          "da": 4.6,
+          "durata": 1.3,
+          "testo": {
+            "it": "Tu chi saresti?",
+            "en": "Tu chi saresti?"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "CHI DIVENTERÀ VILLAIN?",
+          "en": "CHI DIVENTERÀ VILLAIN?"
+        }
+      },
+      "durata_fine": 1.8,
+      "didascalia": {
+        "it": "Guardia Cinica: da Eroe proteggi anche un alleato, da Villain ti rafforzi togliendo forza a lui. Tu chi saresti? 🛡️",
+        "en": "Guardia Cinica: da Eroe proteggi anche un alleato, da Villain ti rafforzi togliendo forza a lui. Tu chi saresti? 🛡️"
+      },
+      "hashtag": [
+        "cardgame",
+        "carte",
+        "villain"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.2
+    },
+    {
+      "id": "ig_ultima_notte",
+      "formato": "Instagram: interattivo",
+      "tema": "villain",
+      "titolo": {
+        "it": "Ultima notte",
+        "en": "Ultima notte"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "vignetta",
+          "id": "s_esplosione"
+        },
+        "b": {
+          "tipo": "vignetta",
+          "id": "s_infetti"
+        },
+        "c": {
+          "tipo": "vignetta",
+          "id": "s_alba"
+        },
+        "d": {
+          "tipo": "vignetta",
+          "id": "s_velo_finale"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.2,
+          "testo": {
+            "it": "*ULTIMA NOTTE*",
+            "en": "*ULTIMA NOTTE*"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "b",
+          "da": 0,
+          "durata": 1.4,
+          "testo": {
+            "it": "un solo posto al sicuro",
+            "en": "un solo posto al sicuro"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "c",
+          "da": 0,
+          "durata": 1.3,
+          "testo": {
+            "it": "due persone fuori",
+            "en": "due persone fuori"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "d",
+          "da": 0,
+          "durata": 1.4,
+          "testo": {
+            "it": "chi fai entrare? 👇",
+            "en": "chi fai entrare? 👇"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "CHI DIVENTERÀ VILLAIN?",
+          "en": "CHI DIVENTERÀ VILLAIN?"
+        }
+      },
+      "durata_fine": 1.6,
+      "didascalia": {
+        "it": "Ultima notte ad Ataca. Un solo posto al sicuro, due persone fuori. Chi fai entrare? 👇",
+        "en": "Ultima notte ad Ataca. Un solo posto al sicuro, due persone fuori. Chi fai entrare? 👇"
+      },
+      "hashtag": [
+        "domanda",
+        "lore",
+        "villain"
+      ],
+      "aggancio": "risucchio",
+      "durata_min": 1.2
+    },
+    {
+      "id": "ig_carta_voltafaccia",
+      "formato": "Instagram: rivelazione carta",
+      "tema": "villain",
+      "titolo": {
+        "it": "Te o lui?",
+        "en": "Te o lui?"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "carta",
+          "carta": "duellantespezzato_9"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.3,
+          "testo": {
+            "it": "TE O *LUI*?",
+            "en": "TE O *LUI*?"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "a",
+          "da": 1.3,
+          "durata": 1.6,
+          "testo": {
+            "it": "Da Eroe ti prendi la sua parte",
+            "en": "Da Eroe ti prendi la sua parte"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "a",
+          "da": 2.9,
+          "durata": 1.5,
+          "testo": {
+            "it": "Da Villain gli giri *la tua*",
+            "en": "Da Villain gli giri *la tua*"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "a",
+          "da": 4.4,
+          "durata": 1.3,
+          "testo": {
+            "it": "Tu cosa faresti?",
+            "en": "Tu cosa faresti?"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "CHI DIVENTERÀ VILLAIN?",
+          "en": "CHI DIVENTERÀ VILLAIN?"
+        }
+      },
+      "durata_fine": 1.8,
+      "didascalia": {
+        "it": "Voltafaccia: da Eroe ti prendi anche la parte di un alleato, da Villain gli giri la tua. Tu cosa faresti? 👇",
+        "en": "Voltafaccia: da Eroe ti prendi anche la parte di un alleato, da Villain gli giri la tua. Tu cosa faresti? 👇"
+      },
+      "hashtag": [
+        "cardgame",
+        "carte",
+        "villain"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.2
+    },
+    {
+      "id": "ig_droni",
+      "formato": "Instagram: lore autonomo",
+      "tema": "villain",
+      "titolo": {
+        "it": "I droni cinetici",
+        "en": "I droni cinetici"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "vignetta",
+          "id": "s_droni_cinetici"
+        },
+        "b": {
+          "tipo": "vignetta",
+          "id": "s_droni_folla"
+        },
+        "c": {
+          "tipo": "vignetta",
+          "id": "s_alveare"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.2,
+          "testo": {
+            "it": "NON CORRERE",
+            "en": "NON CORRERE"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "b",
+          "da": 0,
+          "durata": 1.7,
+          "testo": {
+            "it": "i droni di ARGO seguono *chi scappa*",
+            "en": "i droni di ARGO seguono *chi scappa*"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "c",
+          "da": 0,
+          "durata": 1.4,
+          "testo": {
+            "it": "e chi resta fermo?",
+            "en": "e chi resta fermo?"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Ogni sera un nuovo segreto di Ataca",
+          "en": "Ogni sera un nuovo segreto di Ataca"
+        },
+        "invito": {
+          "it": "SEGUI LA PAGINA",
+          "en": "SEGUI LA PAGINA"
+        }
+      },
+      "durata_fine": 1.6,
+      "didascalia": {
+        "it": "Ad Ataca i droni di ARGO seguono chi scappa. E chi resta fermo? 🤖",
+        "en": "Ad Ataca i droni di ARGO seguono chi scappa. E chi resta fermo? 🤖"
+      },
+      "hashtag": [
+        "lore",
+        "mistero",
+        "villain"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.2
     }
   ]
 }

@@ -288,6 +288,76 @@
     "tiktok": "tt_ultimo_voto",
     "instagram": "ig_carta_defibrillatore"
    }
+  },
+  {
+   "data": "2026-12-07",
+   "copione": "pg_aegis",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "pg_aegis",
+    "tiktok": "tt_chi_scende",
+    "instagram": "ig_carta_rete"
+   }
+  },
+  {
+   "data": "2026-12-08",
+   "copione": "yt_carta_rete",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_rete",
+    "tiktok": "tt_carta_rete",
+    "instagram": "ig_traditore"
+   }
+  },
+  {
+   "data": "2026-12-09",
+   "copione": "yt_archivio_12",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_archivio_12",
+    "tiktok": "tt_schermi",
+    "instagram": "ig_schermi"
+   }
+  },
+  {
+   "data": "2026-12-10",
+   "copione": "pg_guardia",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "pg_guardia",
+    "tiktok": "tt_traditore",
+    "instagram": "ig_carta_cinica"
+   }
+  },
+  {
+   "data": "2026-12-11",
+   "copione": "yt_carta_voltafaccia",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_voltafaccia",
+    "tiktok": "tt_carta_voltafaccia",
+    "instagram": "ig_ultima_notte"
+   }
+  },
+  {
+   "data": "2026-12-12",
+   "copione": "yt_archivio_13",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_archivio_13",
+    "tiktok": "tt_droni_cinetici",
+    "instagram": "ig_carta_voltafaccia"
+   }
+  },
+  {
+   "data": "2026-12-13",
+   "copione": "yt_carta_cinica",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_cinica",
+    "tiktok": "tt_ultima_notte",
+    "instagram": "ig_droni"
+   }
   }
  ],
  "vecchia_scaletta_gameplay": [
