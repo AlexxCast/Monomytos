@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-06_ig_carta_defibrillatore.mp4",
   "creato": "2026-12-06T15:53:13.898Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-06T16:53:13.897Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-06T16:53:13.897Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:47669156062-tiktok",

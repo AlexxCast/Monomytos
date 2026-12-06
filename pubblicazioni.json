@@ -1,5 +1,21 @@
 [
  {
+  "id": "ig_carta_defibrillatore",
+  "lingua": "it",
+  "data": "2026-12-06T16:53:33.378Z",
+  "prova": false,
+  "didascalia_instagram": "Protocollo Defibrillazione: da Eroe rianimi un alleato, da Villain lo rianimi e gli rubi una carta. Tu chi saresti? ⚡\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-06_ig_carta_defibrillatore.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/47669156062"
+ },
+ {
   "id": "tt_ultimo_voto",
   "lingua": "it",
   "data": "2026-12-06T16:51:42.226Z",
