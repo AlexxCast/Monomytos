@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:47669156062-youtube",
+  "titolo": "yt_carta_provocazione",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-06_yt_carta_provocazione.mp4",
+  "creato": "2026-12-06T15:49:41.426Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-06T16:49:41.425Z"
+ },
+ {
   "id": "video:47538196063-instagram",
   "titolo": "ig_falesia",
   "piattaforme": [
@@ -1215,34 +1228,6 @@
    "tiktok": {
     "esito": "ok",
     "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
-   }
-  }
- },
- {
-  "id": "video:43471971092-youtube",
-  "titolo": "eroe_o_villain",
-  "piattaforme": [
-   "youtube",
-   "bluesky",
-   "telegram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-13_eroe_o_villain.mp4",
-  "creato": "2026-11-13T17:23:31.477Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-13T17:23:31.477Z",
-  "esito": {
-   "youtube": {
-    "esito": "ok",
-    "link": "https://youtube.com/shorts/n_zKYfyaokg",
-    "stato": "public"
-   },
-   "bluesky": {
-    "esito": "ok",
-    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n27iseq2nr2k"
-   },
-   "telegram": {
-    "esito": "ok",
-    "id": 11
    }
   }
  }
