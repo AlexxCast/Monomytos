@@ -1,5 +1,21 @@
 [
  {
+  "id": "tt_ultimo_voto",
+  "lingua": "it",
+  "data": "2026-12-06T16:51:42.226Z",
+  "prova": false,
+  "didascalia_instagram": "Ataca sta cadendo. Puoi salvare la città o la persona che ami. Non entrambe. Commenta CITTÀ o AMORE 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "tiktok": {
+    "esito": "ok",
+    "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-06_tt_ultimo_voto.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/47669156062"
+ },
+ {
   "id": "yt_carta_provocazione",
   "lingua": "it",
   "data": "2026-12-06T16:49:58.822Z",
