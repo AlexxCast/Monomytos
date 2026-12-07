@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-07_ig_carta_rete.mp4",
   "creato": "2026-12-07T17:25:25.529Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-07T17:25:25.528Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-07T17:25:25.528Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:47877632663-tiktok",

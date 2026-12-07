@@ -1,5 +1,21 @@
 [
  {
+  "id": "ig_carta_rete",
+  "lingua": "it",
+  "data": "2026-12-07T17:25:27.178Z",
+  "prova": false,
+  "didascalia_instagram": "Rete di Sicurezza: da Eroe dividi il danno con un alleato, da Villain glielo passi tutto. Tu quale useresti? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-07_ig_carta_rete.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/47877632663"
+ },
+ {
   "id": "tt_chi_scende",
   "lingua": "it",
   "data": "2026-12-07T17:23:57.769Z",
