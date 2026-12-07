@@ -9,8 +9,24 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-07_pg_aegis.mp4",
   "creato": "2026-12-07T17:34:35.070Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-07T17:34:35.069Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-07T17:34:35.069Z",
+  "esito": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/R0nQ3eF7Rlw",
+    "stato": "private",
+    "esce_alle": "2026-12-08T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n43umbgjt32x"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 32
+   }
+  }
  },
  {
   "id": "video:47877632663-instagram",

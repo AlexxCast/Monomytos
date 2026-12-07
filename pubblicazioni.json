@@ -1,5 +1,31 @@
 [
  {
+  "id": "pg_aegis",
+  "lingua": "it",
+  "data": "2026-12-07T17:34:36.580Z",
+  "prova": false,
+  "didascalia_instagram": "Vi presento Aegis d'Acciaio: il primo eroe di Monomythos disegnato a mano da me (rifinito con AI in questa fase). Resterà eroe o diventerà Villain? 👉 Segui la pagina per il prossimo personaggio\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/R0nQ3eF7Rlw",
+    "stato": "private",
+    "esce_alle": "2026-12-08T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n43umbgjt32x"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 32
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-07_pg_aegis.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/47877632663"
+ },
+ {
   "id": "ig_carta_rete",
   "lingua": "it",
   "data": "2026-12-07T17:25:27.178Z",
