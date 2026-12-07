@@ -1,5 +1,21 @@
 [
  {
+  "id": "tt_chi_scende",
+  "lingua": "it",
+  "data": "2026-12-07T17:23:57.769Z",
+  "prova": false,
+  "didascalia_instagram": "Uno solo può scendere nelle Cripte di Ataca. Torna Eroe o torna Villain. Chi mandi? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "tiktok": {
+    "esito": "ok",
+    "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-07_tt_chi_scende.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/47877632663"
+ },
+ {
   "id": "ig_carta_defibrillatore",
   "lingua": "it",
   "data": "2026-12-06T16:53:33.378Z",
