@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:47877632663-youtube",
+  "titolo": "pg_aegis",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-07_pg_aegis.mp4",
+  "creato": "2026-12-07T17:34:35.070Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-12-07T17:34:35.069Z"
+ },
+ {
   "id": "video:47877632663-instagram",
   "titolo": "ig_carta_rete",
   "piattaforme": [
@@ -1216,23 +1229,6 @@
    "telegram": {
     "esito": "ok",
     "id": 13
-   }
-  }
- },
- {
-  "id": "video:43620682160-instagram",
-  "titolo": "ig_ultimo_eroe_3",
-  "piattaforme": [
-   "instagram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-14_ig_ultimo_eroe_3.mp4",
-  "creato": "2026-11-14T17:26:29.704Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-14T17:26:29.703Z",
-  "esito": {
-   "instagram": {
-    "esito": "saltata",
-    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
    }
   }
  }
