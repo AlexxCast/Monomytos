@@ -9,8 +9,24 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-08_yt_carta_rete.mp4",
   "creato": "2026-12-08T17:22:00.632Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-08T17:22:00.632Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-08T17:22:00.632Z",
+  "esito": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/U4v1CW14Mjc",
+    "stato": "private",
+    "esce_alle": "2026-12-08T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n46eepaten2r"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 33
+   }
+  }
  },
  {
   "id": "video:47877632663-youtube",

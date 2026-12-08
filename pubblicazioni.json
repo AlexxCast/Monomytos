@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_carta_rete",
+  "lingua": "it",
+  "data": "2026-12-08T17:22:02.165Z",
+  "prova": false,
+  "didascalia_instagram": "Rete di Sicurezza: da Eroe dividi il danno con un alleato, da Villain glielo passi tutto. In Monomythos ogni carta ha due facce. Tu quale useresti? 🕸️\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/U4v1CW14Mjc",
+    "stato": "private",
+    "esce_alle": "2026-12-08T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n46eepaten2r"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 33
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-08_yt_carta_rete.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/48117134651"
+ },
+ {
   "id": "pg_aegis",
   "lingua": "it",
   "data": "2026-12-07T17:34:36.580Z",
