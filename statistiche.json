@@ -1,23 +1,33 @@
 {
- "aggiornato": "2026-12-07T08:23:57.309Z",
+ "aggiornato": "2026-12-08T02:10:23.867Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 5,
-    "views": 4865,
+    "views": 5022,
     "video": 28,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "R0nQ3eF7Rlw",
+     "titolo": "Aegis d'Acciaio #Shorts",
+     "data": "2026-12-07T17:34:36Z",
+     "link": "https://youtube.com/shorts/R0nQ3eF7Rlw",
+     "privato": true,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "xTIIAjSBPew",
      "titolo": "Chi attirano i nemici? #Shorts",
      "data": "2026-12-06T18:00:17Z",
      "link": "https://youtube.com/shorts/xTIIAjSBPew",
      "privato": false,
-     "views": 64,
+     "views": 61,
      "likes": 1,
      "commenti": 0
     },
@@ -47,7 +57,7 @@
      "data": "2026-12-04T12:00:27Z",
      "link": "https://youtube.com/shorts/ntmUhZeeV94",
      "privato": false,
-     "views": 75,
+     "views": 79,
      "likes": 2,
      "commenti": 0
     },
@@ -247,24 +257,14 @@
      "data": "2026-11-10T01:30:26Z",
      "link": "https://youtube.com/shorts/VUv6e3yQHEE",
      "privato": false,
-     "views": 1163,
+     "views": 1167,
      "likes": 15,
-     "commenti": 0
-    },
-    {
-     "id": "0juY5piIJzM",
-     "titolo": "Non guardarla #Shorts",
-     "data": "2026-11-08T17:22:46Z",
-     "link": "https://youtube.com/shorts/0juY5piIJzM",
-     "privato": false,
-     "views": 38,
-     "likes": 1,
      "commenti": 0
     }
    ],
    "totali": {
-    "views": 4986,
-    "likes": 70,
+    "views": 4953,
+    "likes": 69,
     "commenti": 0,
     "condivisioni": 0
    }
@@ -274,9 +274,9 @@
    "account": {
     "nome": "Monomythos",
     "follower": 6,
-    "likes": 107,
+    "likes": 108,
     "video": 18,
-    "link": "https://vm.tiktok.com/ZN8Q2aMSn/"
+    "link": "https://vm.tiktok.com/ZN8Qay1YU/"
    },
    "video": [
     {
@@ -304,7 +304,7 @@
      "titolo": "Vi presento Aegis d'Acciaio: il primo eroe di Monomythos disegnato a mano da me (rifinito con AI in questa fase). Resterà eroe o diventerà Villain? 👉 Segui la pagina per il prossimo personaggio 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-24T22:41:07.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7711871726354730279?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 706,
+     "views": 707,
      "likes": 7,
      "commenti": 0,
      "condivisioni": 0
@@ -414,7 +414,7 @@
      "titolo": "Ad Ataca è comparsa la Stella della Follia. Chi la fissa troppo a lungo passa dalla parte del Velo. Tu ce la faresti a non guardarla? 👁️ 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-08T17:27:38.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7705853589348044065?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 244,
+     "views": 245,
      "likes": 10,
      "commenti": 0,
      "condivisioni": 0
@@ -444,15 +444,15 @@
      "titolo": "Ad Ataca le luci si spengono e nel cielo compare la Stella della Follia. Chi la fissa troppo cambia lato. Tu da che parte stai? Modalità Storia, Capitolo 1: L'Eclissi Sintetica. 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. Link in bio 👆 #monomythos #cardgame #indiegame #giochidicarte #gamedev ",
      "data": "2026-11-05T19:15:11.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7704768058522438944?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 598,
-     "likes": 5,
+     "views": 599,
+     "likes": 6,
      "commenti": 0,
      "condivisioni": 0
     }
    ],
    "totali": {
-    "views": 8086,
-    "likes": 107,
+    "views": 8089,
+    "likes": 108,
     "commenti": 1,
     "condivisioni": 1
    }
@@ -466,10 +466,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 1,
-    "video": 28,
+    "video": 29,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n43umbgjt32x",
+     "titolo": "Vi presento Aegis d'Acciaio: il primo eroe di Monomythos disegnato a mano da me (rifinito ",
+     "data": "2026-12-07T17:34:49.450Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n43umbgjt32x",
+     "views": 0,
+     "likes": 2,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n3zbnk55gp24",
      "titolo": "Provocazione: da Eroe attiri il nemico su di te, da Villain lo mandi contro un alleato. Tu",
@@ -763,9 +773,9 @@
    ],
    "totali": {
     "views": 0,
-    "likes": 54,
+    "likes": 56,
     "commenti": 0,
-    "condivisioni": 30
+    "condivisioni": 31
    }
   },
   "telegram": {
