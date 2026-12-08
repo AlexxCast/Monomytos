@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-08_ig_traditore.mp4",
   "creato": "2026-12-08T17:25:33.021Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-08T17:25:33.020Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-08T17:25:33.020Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:48117134651-tiktok",
