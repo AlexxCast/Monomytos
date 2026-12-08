@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:48117134651-youtube",
+  "titolo": "yt_carta_rete",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-08_yt_carta_rete.mp4",
+  "creato": "2026-12-08T17:22:00.632Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-12-08T17:22:00.632Z"
+ },
+ {
   "id": "video:47877632663-youtube",
   "titolo": "pg_aegis",
   "piattaforme": [
@@ -1217,34 +1230,6 @@
    "tiktok": {
     "esito": "ok",
     "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
-   }
-  }
- },
- {
-  "id": "video:43740688257-youtube",
-  "titolo": "yt_eclissi",
-  "piattaforme": [
-   "youtube",
-   "bluesky",
-   "telegram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-15_yt_eclissi.mp4",
-  "creato": "2026-11-15T17:23:26.203Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-15T17:23:26.202Z",
-  "esito": {
-   "youtube": {
-    "esito": "ok",
-    "link": "https://youtube.com/shorts/nfipBqluwac",
-    "stato": "public"
-   },
-   "bluesky": {
-    "esito": "ok",
-    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2ejq4royz2t"
-   },
-   "telegram": {
-    "esito": "ok",
-    "id": 13
    }
   }
  }
