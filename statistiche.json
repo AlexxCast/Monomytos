@@ -1,23 +1,33 @@
 {
- "aggiornato": "2026-12-08T02:10:23.867Z",
+ "aggiornato": "2026-12-08T18:38:26.328Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 5,
-    "views": 5022,
-    "video": 28,
+    "views": 5027,
+    "video": 30,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
     {
+     "id": "U4v1CW14Mjc",
+     "titolo": "Metà a te, metà a lui #Shorts",
+     "data": "2026-12-08T18:00:39Z",
+     "link": "https://youtube.com/shorts/U4v1CW14Mjc",
+     "privato": false,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
+    {
      "id": "R0nQ3eF7Rlw",
      "titolo": "Aegis d'Acciaio #Shorts",
-     "data": "2026-12-07T17:34:36Z",
+     "data": "2026-12-08T12:00:35Z",
      "link": "https://youtube.com/shorts/R0nQ3eF7Rlw",
-     "privato": true,
-     "views": 0,
+     "privato": false,
+     "views": 18,
      "likes": 0,
      "commenti": 0
     },
@@ -250,21 +260,11 @@
      "views": 525,
      "likes": 7,
      "commenti": 0
-    },
-    {
-     "id": "VUv6e3yQHEE",
-     "titolo": "Archivio segreto: l'Arena di Sotto #Shorts",
-     "data": "2026-11-10T01:30:26Z",
-     "link": "https://youtube.com/shorts/VUv6e3yQHEE",
-     "privato": false,
-     "views": 1167,
-     "likes": 15,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 4953,
-    "likes": 69,
+    "views": 3804,
+    "likes": 54,
     "commenti": 0,
     "condivisioni": 0
    }
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 108,
     "video": 18,
-    "link": "https://vm.tiktok.com/ZN8Qay1YU/"
+    "link": "https://vm.tiktok.com/ZN8QpLEm3/"
    },
    "video": [
     {
@@ -304,7 +304,7 @@
      "titolo": "Vi presento Aegis d'Acciaio: il primo eroe di Monomythos disegnato a mano da me (rifinito con AI in questa fase). Resterà eroe o diventerà Villain? 👉 Segui la pagina per il prossimo personaggio 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-24T22:41:07.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7711871726354730279?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 707,
+     "views": 708,
      "likes": 7,
      "commenti": 0,
      "condivisioni": 0
@@ -451,7 +451,7 @@
     }
    ],
    "totali": {
-    "views": 8089,
+    "views": 8090,
     "likes": 108,
     "commenti": 1,
     "condivisioni": 1
@@ -466,10 +466,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 1,
-    "video": 29,
+    "video": 30,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n46eepaten2r",
+     "titolo": "Rete di Sicurezza: da Eroe dividi il danno con un alleato, da Villain glielo passi tutto. ",
+     "data": "2026-12-08T17:22:15.453Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n46eepaten2r",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n43umbgjt32x",
      "titolo": "Vi presento Aegis d'Acciaio: il primo eroe di Monomythos disegnato a mano da me (rifinito ",
@@ -759,21 +769,11 @@
      "likes": 2,
      "commenti": 0,
      "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3mzlpfqkgdb2y",
-     "titolo": "Ad Ataca le luci si spengono e nel cielo compare la Stella della Follia. Chi la fissa trop",
-     "data": "2026-11-05T20:28:42.871Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3mzlpfqkgdb2y",
-     "views": 0,
-     "likes": 4,
-     "commenti": 0,
-     "condivisioni": 1
     }
    ],
    "totali": {
     "views": 0,
-    "likes": 56,
+    "likes": 53,
     "commenti": 0,
     "condivisioni": 31
    }
