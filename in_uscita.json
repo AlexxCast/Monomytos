@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-09_ig_schermi.mp4",
   "creato": "2026-12-09T17:25:47.662Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-09T17:25:47.662Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-09T17:25:47.662Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:48360507522-tiktok",
