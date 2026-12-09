@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_archivio_12",
+  "lingua": "it",
+  "data": "2026-12-09T17:22:57.264Z",
+  "prova": false,
+  "didascalia_instagram": "Archivio segreto #12 — gli schermi di Ataca. Di notte mostrano tutti la stessa data. Nessuno sa cosa succederà quel giorno. 📺\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/CRYI_4NSQo4",
+    "stato": "private",
+    "esce_alle": "2026-12-10T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4auvbaalr2f"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 34
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-09_yt_archivio_12.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/48360507522"
+ },
+ {
   "id": "ig_traditore",
   "lingua": "it",
   "data": "2026-12-08T17:25:35.466Z",
