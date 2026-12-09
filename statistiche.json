@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-08T18:38:26.328Z",
+ "aggiornato": "2026-12-09T11:34:37.296Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 5,
-    "views": 5027,
+    "views": 5127,
     "video": 30,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
@@ -17,7 +17,7 @@
      "data": "2026-12-08T18:00:39Z",
      "link": "https://youtube.com/shorts/U4v1CW14Mjc",
      "privato": false,
-     "views": 0,
+     "views": 80,
      "likes": 0,
      "commenti": 0
     },
@@ -27,7 +27,7 @@
      "data": "2026-12-08T12:00:35Z",
      "link": "https://youtube.com/shorts/R0nQ3eF7Rlw",
      "privato": false,
-     "views": 18,
+     "views": 21,
      "likes": 0,
      "commenti": 0
     },
@@ -263,7 +263,7 @@
     }
    ],
    "totali": {
-    "views": 3804,
+    "views": 3887,
     "likes": 54,
     "commenti": 0,
     "condivisioni": 0
@@ -274,9 +274,9 @@
    "account": {
     "nome": "Monomythos",
     "follower": 6,
-    "likes": 108,
+    "likes": 109,
     "video": 18,
-    "link": "https://vm.tiktok.com/ZN8QpLEm3/"
+    "link": "https://vm.tiktok.com/ZN8QTwwBc/"
    },
    "video": [
     {
@@ -284,7 +284,7 @@
      "titolo": "Il Viadotto di Ataca: chi lo attraversa torna più vecchio. Tu lo faresti? 🌉 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-27T17:34:46.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7712906046943137057?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 706,
+     "views": 707,
      "likes": 5,
      "commenti": 0,
      "condivisioni": 0
@@ -304,8 +304,8 @@
      "titolo": "Vi presento Aegis d'Acciaio: il primo eroe di Monomythos disegnato a mano da me (rifinito con AI in questa fase). Resterà eroe o diventerà Villain? 👉 Segui la pagina per il prossimo personaggio 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-24T22:41:07.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7711871726354730279?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 708,
-     "likes": 7,
+     "views": 709,
+     "likes": 8,
      "commenti": 0,
      "condivisioni": 0
     },
@@ -451,8 +451,8 @@
     }
    ],
    "totali": {
-    "views": 8090,
-    "likes": 108,
+    "views": 8092,
+    "likes": 109,
     "commenti": 1,
     "condivisioni": 1
    }
