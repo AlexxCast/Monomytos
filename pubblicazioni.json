@@ -1,5 +1,31 @@
 [
  {
+  "id": "pg_guardia",
+  "lingua": "it",
+  "data": "2026-12-10T17:21:50.392Z",
+  "prova": false,
+  "didascalia_instagram": "Guardia di Confine: l'ultima linea prima che la città cada. Disegnata a mano da me, rifinita con AI in questa fase. La fermeresti tu? 👉 Segui la pagina per il prossimo personaggio\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/fawKe7DC7Ag",
+    "stato": "private",
+    "esce_alle": "2026-12-10T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4dfc6usyw2p"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 35
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-10_pg_guardia.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/48602805500"
+ },
+ {
   "id": "ig_schermi",
   "lingua": "it",
   "data": "2026-12-09T17:25:49.263Z",
