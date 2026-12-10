@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-10_ig_carta_cinica.mp4",
   "creato": "2026-12-10T17:27:04.300Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-10T17:27:04.299Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-10T17:27:04.299Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:48602805500-tiktok",
