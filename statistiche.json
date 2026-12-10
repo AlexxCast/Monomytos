@@ -1,23 +1,33 @@
 {
- "aggiornato": "2026-12-10T03:12:55.625Z",
+ "aggiornato": "2026-12-10T22:55:08.807Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 5,
-    "views": 5128,
-    "video": 30,
+    "views": 5131,
+    "video": 31,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
     {
+     "id": "fawKe7DC7Ag",
+     "titolo": "Guardia di Confine #Shorts",
+     "data": "2026-12-10T18:00:28Z",
+     "link": "https://youtube.com/shorts/fawKe7DC7Ag",
+     "privato": false,
+     "views": 8,
+     "likes": 0,
+     "commenti": 0
+    },
+    {
      "id": "CRYI_4NSQo4",
      "titolo": "Archivio segreto #12: gli schermi #Shorts",
-     "data": "2026-12-09T17:22:57Z",
+     "data": "2026-12-10T12:00:14Z",
      "link": "https://youtube.com/shorts/CRYI_4NSQo4",
-     "privato": true,
-     "views": 0,
+     "privato": false,
+     "views": 20,
      "likes": 0,
      "commenti": 0
     },
@@ -27,7 +37,7 @@
      "data": "2026-12-08T18:00:39Z",
      "link": "https://youtube.com/shorts/U4v1CW14Mjc",
      "privato": false,
-     "views": 80,
+     "views": 81,
      "likes": 0,
      "commenti": 0
     },
@@ -250,21 +260,11 @@
      "views": 113,
      "likes": 2,
      "commenti": 0
-    },
-    {
-     "id": "fwoUK-2xqao",
-     "titolo": "3 cose che non sai su Ataca #Shorts",
-     "data": "2026-11-12T00:11:17Z",
-     "link": "https://youtube.com/shorts/fwoUK-2xqao",
-     "privato": false,
-     "views": 1129,
-     "likes": 24,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 3364,
-    "likes": 47,
+    "views": 2264,
+    "likes": 23,
     "commenti": 0,
     "condivisioni": 0
    }
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 109,
     "video": 18,
-    "link": "https://vm.tiktok.com/ZN8CFvJkb/"
+    "link": "https://vm.tiktok.com/ZN8C5TPYL/"
    },
    "video": [
     {
@@ -304,7 +304,7 @@
      "titolo": "Vi presento Aegis d'Acciaio: il primo eroe di Monomythos disegnato a mano da me (rifinito con AI in questa fase). Resterà eroe o diventerà Villain? 👉 Segui la pagina per il prossimo personaggio 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-24T22:41:07.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7711871726354730279?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 710,
+     "views": 711,
      "likes": 8,
      "commenti": 0,
      "condivisioni": 0
@@ -451,7 +451,7 @@
     }
    ],
    "totali": {
-    "views": 8097,
+    "views": 8098,
     "likes": 109,
     "commenti": 1,
     "condivisioni": 1
@@ -466,10 +466,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 1,
-    "video": 31,
+    "video": 32,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4dfc6usyw2p",
+     "titolo": "Guardia di Confine: l'ultima linea prima che la città cada. Disegnata a mano da me, rifini",
+     "data": "2026-12-10T17:22:02.842Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4dfc6usyw2p",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4auvbaalr2f",
      "titolo": "Archivio segreto #12 — gli schermi di Ataca. Di notte mostrano tutti la stessa data. Nessu",
@@ -759,21 +769,11 @@
      "likes": 2,
      "commenti": 0,
      "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3mzqg33bhen2n",
-     "titolo": "I droni di Prometeo dovevano proteggere Ataca. Stanotte hanno puntato sulla folla. Perché?",
-     "data": "2026-11-07T17:24:59.773Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3mzqg33bhen2n",
-     "views": 0,
-     "likes": 2,
-     "commenti": 0,
-     "condivisioni": 1
     }
    ],
    "totali": {
     "views": 0,
-    "likes": 52,
+    "likes": 51,
     "commenti": 0,
     "condivisioni": 30
    }
