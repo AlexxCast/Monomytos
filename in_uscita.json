@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:48602805500-instagram",
+  "titolo": "ig_carta_cinica",
+  "piattaforme": [
+   "instagram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-10_ig_carta_cinica.mp4",
+  "creato": "2026-12-10T17:27:04.300Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-12-10T17:27:04.299Z"
+ },
+ {
   "id": "video:48602805500-tiktok",
   "titolo": "tt_traditore",
   "piattaforme": [
@@ -1231,23 +1242,6 @@
    "telegram": {
     "esito": "ok",
     "id": 17
-   }
-  }
- },
- {
-  "id": "video:44136112113-instagram",
-  "titolo": "ig_culto_3",
-  "piattaforme": [
-   "instagram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-17_ig_culto_3.mp4",
-  "creato": "2026-11-17T17:26:27.107Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-17T17:26:27.106Z",
-  "esito": {
-   "instagram": {
-    "esito": "saltata",
-    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
    }
   }
  }
