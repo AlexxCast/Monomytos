@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:48602805500-tiktok",
+  "titolo": "tt_traditore",
+  "piattaforme": [
+   "tiktok"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-10_tt_traditore.mp4",
+  "creato": "2026-12-10T17:24:20.834Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-12-10T17:24:20.834Z"
+ },
+ {
   "id": "video:48602805500-youtube",
   "titolo": "pg_guardia",
   "piattaforme": [
@@ -1231,23 +1242,6 @@
    "instagram": {
     "esito": "saltata",
     "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
-   }
-  }
- },
- {
-  "id": "video:44136112113-tiktok",
-  "titolo": "tt_drone",
-  "piattaforme": [
-   "tiktok"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-17_tt_drone.mp4",
-  "creato": "2026-11-17T17:24:50.585Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-17T17:24:50.585Z",
-  "esito": {
-   "tiktok": {
-    "esito": "ok",
-    "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
    }
   }
  }
