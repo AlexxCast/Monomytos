@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:48835171520-tiktok",
+  "titolo": "tt_carta_voltafaccia",
+  "piattaforme": [
+   "tiktok"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-11_tt_carta_voltafaccia.mp4",
+  "creato": "2026-12-11T17:23:48.167Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-12-11T17:23:48.167Z"
+ },
+ {
   "id": "video:48835171520-youtube",
   "titolo": "yt_carta_voltafaccia",
   "piattaforme": [
@@ -1232,23 +1243,6 @@
    "tiktok": {
     "esito": "ok",
     "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
-   }
-  }
- },
- {
-  "id": "video:44357849264-instagram",
-  "titolo": "ig_argo_1",
-  "piattaforme": [
-   "instagram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-18_ig_argo_1.mp4",
-  "creato": "2026-11-18T17:26:56.650Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-18T17:26:56.650Z",
-  "esito": {
-   "instagram": {
-    "esito": "saltata",
-    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
    }
   }
  }
