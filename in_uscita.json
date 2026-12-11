@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:48835171520-youtube",
+  "titolo": "yt_carta_voltafaccia",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-11_yt_carta_voltafaccia.mp4",
+  "creato": "2026-12-11T17:22:18.170Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-12-11T17:22:18.170Z"
+ },
+ {
   "id": "video:48602805500-instagram",
   "titolo": "ig_carta_cinica",
   "piattaforme": [
@@ -1220,34 +1233,6 @@
    "instagram": {
     "esito": "saltata",
     "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
-   }
-  }
- },
- {
-  "id": "video:44357849264-youtube",
-  "titolo": "yt_araldo",
-  "piattaforme": [
-   "youtube",
-   "bluesky",
-   "telegram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-18_yt_araldo.mp4",
-  "creato": "2026-11-18T17:23:25.765Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-18T17:23:25.765Z",
-  "esito": {
-   "youtube": {
-    "esito": "ok",
-    "link": "https://youtube.com/shorts/m-QT530xyNw",
-    "stato": "public"
-   },
-   "bluesky": {
-    "esito": "ok",
-    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2m34ubxea2v"
-   },
-   "telegram": {
-    "esito": "ok",
-    "id": 17
    }
   }
  }
