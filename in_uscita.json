@@ -9,8 +9,24 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-11_yt_carta_voltafaccia.mp4",
   "creato": "2026-12-11T17:22:18.170Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-11T17:22:18.170Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-11T17:22:18.170Z",
+  "esito": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/nVWWxNzSq1g",
+    "stato": "private",
+    "esce_alle": "2026-12-12T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4fvrxwkju2x"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 36
+   }
+  }
  },
  {
   "id": "video:48602805500-instagram",
