@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:49003129057-tiktok",
+  "titolo": "tt_droni_cinetici",
+  "piattaforme": [
+   "tiktok"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-12_tt_droni_cinetici.mp4",
+  "creato": "2026-12-12T17:23:22.446Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-12-12T17:23:22.445Z"
+ },
+ {
   "id": "video:49003129057-youtube",
   "titolo": "yt_archivio_13",
   "piattaforme": [
@@ -1233,23 +1244,6 @@
    "instagram": {
     "esito": "saltata",
     "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
-   }
-  }
- },
- {
-  "id": "video:44576310476-tiktok",
-  "titolo": "tt_eco",
-  "piattaforme": [
-   "tiktok"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-19_tt_eco.mp4",
-  "creato": "2026-11-19T17:24:59.132Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-19T17:24:59.131Z",
-  "esito": {
-   "tiktok": {
-    "esito": "ok",
-    "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
    }
   }
  }
