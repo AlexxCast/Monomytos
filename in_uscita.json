@@ -24,8 +24,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-12_tt_droni_cinetici.mp4",
   "creato": "2026-12-12T17:23:22.446Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-12T17:23:22.445Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-12T17:23:22.445Z",
+  "esito": {
+   "tiktok": {
+    "esito": "ok",
+    "stato": "PROCESSING_UPLOAD (apri TikTok: il video è nella posta, pubblicalo da lì)"
+   }
+  }
  },
  {
   "id": "video:49003129057-youtube",

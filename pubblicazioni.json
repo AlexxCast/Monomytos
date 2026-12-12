@@ -1,5 +1,21 @@
 [
  {
+  "id": "tt_droni_cinetici",
+  "lingua": "it",
+  "data": "2026-12-12T17:23:23.714Z",
+  "prova": false,
+  "didascalia_instagram": "Ad Ataca i droni di ARGO seguono chi scappa. E chi resta fermo? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "tiktok": {
+    "esito": "ok",
+    "stato": "PROCESSING_UPLOAD (apri TikTok: il video è nella posta, pubblicalo da lì)"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-12_tt_droni_cinetici.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/49003129057"
+ },
+ {
   "id": "ig_carta_voltafaccia",
   "lingua": "it",
   "data": "2026-12-12T17:25:11.131Z",
