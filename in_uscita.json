@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:49003129057-instagram",
+  "titolo": "ig_carta_voltafaccia",
+  "piattaforme": [
+   "instagram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-12_ig_carta_voltafaccia.mp4",
+  "creato": "2026-12-12T17:25:09.757Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-12-12T17:25:09.756Z"
+ },
+ {
   "id": "video:49003129057-tiktok",
   "titolo": "tt_droni_cinetici",
   "piattaforme": [
@@ -1227,23 +1238,6 @@
    "telegram": {
     "esito": "ok",
     "id": 19
-   }
-  }
- },
- {
-  "id": "video:44576310476-instagram",
-  "titolo": "ig_argo_2",
-  "piattaforme": [
-   "instagram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-19_ig_argo_2.mp4",
-  "creato": "2026-11-19T17:26:35.514Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-19T17:26:35.514Z",
-  "esito": {
-   "instagram": {
-    "esito": "saltata",
-    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
    }
   }
  }
