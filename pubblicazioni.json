@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_archivio_13",
+  "lingua": "it",
+  "data": "2026-12-12T17:22:11.229Z",
+  "prova": false,
+  "didascalia_instagram": "Archivio segreto #13 — il Custode delle Cripte. Conta chi scende e chi risale. Il conto non torna mai. 🗝️\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/AV9_4-cPd8o",
+    "stato": "private",
+    "esce_alle": "2026-12-12T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4iganddt62i"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 37
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-12_yt_archivio_13.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/49003129057"
+ },
+ {
   "id": "ig_ultima_notte",
   "lingua": "it",
   "data": "2026-12-11T17:25:25.036Z",
