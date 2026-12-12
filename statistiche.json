@@ -1,23 +1,33 @@
 {
- "aggiornato": "2026-12-11T15:16:00.913Z",
+ "aggiornato": "2026-12-12T09:41:55.030Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 5,
-    "views": 5164,
+    "views": 5173,
     "video": 32,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "nVWWxNzSq1g",
+     "titolo": "Prendi la sua parte? #Shorts",
+     "data": "2026-12-11T17:22:19Z",
+     "link": "https://youtube.com/shorts/nVWWxNzSq1g",
+     "privato": true,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "fawKe7DC7Ag",
      "titolo": "Guardia di Confine #Shorts",
      "data": "2026-12-10T18:00:28Z",
      "link": "https://youtube.com/shorts/fawKe7DC7Ag",
      "privato": false,
-     "views": 13,
+     "views": 22,
      "likes": 0,
      "commenti": 0
     },
@@ -250,21 +260,11 @@
      "views": 69,
      "likes": 2,
      "commenti": 0
-    },
-    {
-     "id": "n_zKYfyaokg",
-     "titolo": "Perché gli eroi di Ataca diventano Villain #Shorts",
-     "data": "2026-11-13T17:23:51Z",
-     "link": "https://youtube.com/shorts/n_zKYfyaokg",
-     "privato": false,
-     "views": 113,
-     "likes": 2,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 2269,
-    "likes": 23,
+    "views": 2165,
+    "likes": 21,
     "commenti": 0,
     "condivisioni": 0
    }
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 109,
     "video": 18,
-    "link": "https://vm.tiktok.com/ZN8Cq157L/"
+    "link": "https://vm.tiktok.com/ZN8CchcNe/"
    },
    "video": [
     {
@@ -466,10 +466,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 1,
-    "video": 32,
+    "video": 33,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4fvrxwkju2x",
+     "titolo": "Voltafaccia: da Eroe ti prendi anche la parte di un alleato, da Villain gli giri la tua. S",
+     "data": "2026-12-11T17:22:32.146Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4fvrxwkju2x",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4dfc6usyw2p",
      "titolo": "Guardia di Confine: l'ultima linea prima che la città cada. Disegnata a mano da me, rifini",
@@ -759,21 +769,11 @@
      "likes": 2,
      "commenti": 0,
      "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3mzswguszvf2n",
-     "titolo": "Ad Ataca è comparsa la Stella della Follia. Chi la fissa troppo a lungo passa dalla parte ",
-     "data": "2026-11-08T17:23:14.978Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3mzswguszvf2n",
-     "views": 0,
-     "likes": 2,
-     "commenti": 0,
-     "condivisioni": 1
     }
    ],
    "totali": {
     "views": 0,
-    "likes": 51,
+    "likes": 50,
     "commenti": 0,
     "condivisioni": 30
    }
