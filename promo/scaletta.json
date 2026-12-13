@@ -358,6 +358,76 @@
     "tiktok": "tt_ultima_notte",
     "instagram": "ig_droni"
    }
+  },
+  {
+   "data": "2026-12-14",
+   "copione": "yt_carta_schermo",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_schermo",
+    "tiktok": "tt_mietitore",
+    "instagram": "ig_carta_schermo"
+   }
+  },
+  {
+   "data": "2026-12-15",
+   "copione": "yt_archivio_14",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_archivio_14",
+    "tiktok": "tt_carta_schermo",
+    "instagram": "ig_ultimo_posto"
+   }
+  },
+  {
+   "data": "2026-12-16",
+   "copione": "yt_carta_emergenza",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_emergenza",
+    "tiktok": "tt_stanza",
+    "instagram": "ig_mietitore"
+   }
+  },
+  {
+   "data": "2026-12-17",
+   "copione": "yt_archivio_15",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_archivio_15",
+    "tiktok": "tt_argo",
+    "instagram": "ig_carta_emergenza"
+   }
+  },
+  {
+   "data": "2026-12-18",
+   "copione": "yt_carta_backup",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_backup",
+    "tiktok": "tt_carta_emergenza",
+    "instagram": "ig_stanza"
+   }
+  },
+  {
+   "data": "2026-12-19",
+   "copione": "yt_archivio_16",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_archivio_16",
+    "tiktok": "tt_ultimo_posto",
+    "instagram": "ig_carta_backup"
+   }
+  },
+  {
+   "data": "2026-12-20",
+   "copione": "yt_carta_rubato_2",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_rubato_2",
+    "tiktok": "tt_alveare_2",
+    "instagram": "ig_argo"
+   }
   }
  ],
  "vecchia_scaletta_gameplay": [
