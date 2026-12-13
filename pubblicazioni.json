@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_carta_cinica",
+  "lingua": "it",
+  "data": "2026-12-13T17:22:00.297Z",
+  "prova": false,
+  "didascalia_instagram": "Guardia Cinica: da Eroe proteggi anche un alleato, da Villain ti rafforzi togliendo forza a lui. Tu chi saresti? 🛡️\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/9lWaXp-KbMg",
+    "stato": "private",
+    "esce_alle": "2026-12-14T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4kwpahf3n2o"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 38
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-13_yt_carta_cinica.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/49139831472"
+ },
+ {
   "id": "tt_droni_cinetici",
   "lingua": "it",
   "data": "2026-12-12T17:23:23.714Z",
