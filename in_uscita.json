@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:49139831472-instagram",
+  "titolo": "ig_droni",
+  "piattaforme": [
+   "instagram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-13_ig_droni.mp4",
+  "creato": "2026-12-13T17:25:17.813Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-12-13T17:25:17.813Z"
+ },
+ {
   "id": "video:49139831472-tiktok",
   "titolo": "tt_ultima_notte",
   "piattaforme": [
@@ -1233,23 +1244,6 @@
    "telegram": {
     "esito": "ok",
     "id": 20
-   }
-  }
- },
- {
-  "id": "video:44782533845-instagram",
-  "titolo": "ig_argo_3",
-  "piattaforme": [
-   "instagram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-20_ig_argo_3.mp4",
-  "creato": "2026-11-20T17:27:40.610Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-20T17:27:40.610Z",
-  "esito": {
-   "instagram": {
-    "esito": "saltata",
-    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
    }
   }
  }
