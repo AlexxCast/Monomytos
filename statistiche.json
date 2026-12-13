@@ -1,23 +1,33 @@
 {
- "aggiornato": "2026-12-13T04:34:39.149Z",
+ "aggiornato": "2026-12-13T21:46:56.700Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 5,
-    "views": 5268,
+    "views": 5269,
     "video": 34,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "9lWaXp-KbMg",
+     "titolo": "Resisti da solo? #Shorts",
+     "data": "2026-12-13T17:22:00Z",
+     "link": "https://youtube.com/shorts/9lWaXp-KbMg",
+     "privato": true,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "AV9_4-cPd8o",
      "titolo": "Archivio segreto #13: il Custode #Shorts",
      "data": "2026-12-12T18:00:18Z",
      "link": "https://youtube.com/shorts/AV9_4-cPd8o",
      "privato": false,
-     "views": 2,
+     "views": 3,
      "likes": 0,
      "commenti": 0
     },
@@ -250,20 +260,10 @@
      "views": 63,
      "likes": 1,
      "commenti": 0
-    },
-    {
-     "id": "nfipBqluwac",
-     "titolo": "La notte dell'Eclissi Sintetica #Shorts",
-     "data": "2026-11-15T17:23:52Z",
-     "link": "https://youtube.com/shorts/nfipBqluwac",
-     "privato": false,
-     "views": 87,
-     "likes": 0,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 2191,
+    "views": 2105,
     "likes": 20,
     "commenti": 0,
     "condivisioni": 0
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 109,
     "video": 18,
-    "link": "https://vm.tiktok.com/ZN8XRapxQ/"
+    "link": "https://vm.tiktok.com/ZN8X62EFm/"
    },
    "video": [
     {
@@ -284,7 +284,7 @@
      "titolo": "Il Viadotto di Ataca: chi lo attraversa torna più vecchio. Tu lo faresti? 🌉 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-27T17:34:46.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7712906046943137057?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 708,
+     "views": 712,
      "likes": 5,
      "commenti": 0,
      "condivisioni": 0
@@ -294,7 +294,7 @@
      "titolo": "Guardia di Confine: l'ultima linea prima che la città cada. Disegnata a mano da me, rifinita con AI in questa fase. La fermeresti tu? 👉 Segui la pagina per il prossimo personaggio 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte  #gamedev",
      "data": "2026-11-26T12:48:17.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7712461143393963303?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 698,
+     "views": 699,
      "likes": 6,
      "commenti": 0,
      "condivisioni": 0
@@ -304,7 +304,7 @@
      "titolo": "Vi presento Aegis d'Acciaio: il primo eroe di Monomythos disegnato a mano da me (rifinito con AI in questa fase). Resterà eroe o diventerà Villain? 👉 Segui la pagina per il prossimo personaggio 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-24T22:41:07.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7711871726354730279?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 711,
+     "views": 712,
      "likes": 8,
      "commenti": 0,
      "condivisioni": 0
@@ -314,7 +314,7 @@
      "titolo": "Ad Ataca prima o poi tutti scelgono. Salvi la città o salvi te stesso? Eroe o Villain? 👇 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-22T18:43:41.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7711068387966864673?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 755,
+     "views": 756,
      "likes": 8,
      "commenti": 0,
      "condivisioni": 0
@@ -324,7 +324,7 @@
      "titolo": "Ieri i droni di Ataca erano mille. Oggi mille e uno. Chi ha costruito l'ultimo? 🐝 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-21T19:06:35.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7710703201363741985?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 384,
+     "views": 385,
      "likes": 2,
      "commenti": 0,
      "condivisioni": 0
@@ -344,7 +344,7 @@
      "titolo": "L'Eco Senza Nome ripete le parole di chi sta per cadere. L'hai mai sentita? 👂 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #mistero #lore #pov #indiegame ",
      "data": "2026-11-19T19:09:25.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7709961756503723296?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 674,
+     "views": 675,
      "likes": 10,
      "commenti": 0,
      "condivisioni": 0
@@ -354,7 +354,7 @@
      "titolo": "Ad Ataca, se un drone si ferma davanti a te, ARGO ti ha appena contato. Tu correresti? 🏃 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #mistero #lore #pov #indiegame ",
      "data": "2026-11-18T09:16:28.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7709437862491557152?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 266,
+     "views": 267,
      "likes": 2,
      "commenti": 0,
      "condivisioni": 1
@@ -364,7 +364,7 @@
      "titolo": "La Stella della Follia non compare su nessuna mappa di Ataca. I droni però la seguono. Secondo te perché? 👁️ 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #mistero #lore #pov #indiegame ",
      "data": "2026-11-14T18:35:53.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7708097693175909664?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 237,
+     "views": 238,
      "likes": 2,
      "commenti": 0,
      "condivisioni": 0
@@ -424,7 +424,7 @@
      "titolo": "I droni di Prometeo dovevano proteggere Ataca. Stanotte hanno puntato sulla folla. Perché? 🤖 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-07T17:45:16.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7705487064615193889?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 941,
+     "views": 943,
      "likes": 19,
      "commenti": 0,
      "condivisioni": 0
@@ -434,7 +434,7 @@
      "titolo": "Ad Ataca è comparsa la Stella della Follia. Chi la fissa cambia lato. Tu resisti? 👁️ 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. Link in bio 👆 #monomythos #cardgame #indiegame #giochidicarte #gamedev ",
      "data": "2026-11-06T18:14:47.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7705123584242371873?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 890,
+     "views": 893,
      "likes": 10,
      "commenti": 1,
      "condivisioni": 0
@@ -444,14 +444,14 @@
      "titolo": "Ad Ataca le luci si spengono e nel cielo compare la Stella della Follia. Chi la fissa troppo cambia lato. Tu da che parte stai? Modalità Storia, Capitolo 1: L'Eclissi Sintetica. 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. Link in bio 👆 #monomythos #cardgame #indiegame #giochidicarte #gamedev ",
      "data": "2026-11-05T19:15:11.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7704768058522438944?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 599,
+     "views": 600,
      "likes": 6,
      "commenti": 0,
      "condivisioni": 0
     }
    ],
    "totali": {
-    "views": 8098,
+    "views": 8115,
     "likes": 109,
     "commenti": 1,
     "condivisioni": 1
@@ -466,10 +466,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 1,
-    "video": 34,
+    "video": 35,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4kwpahf3n2o",
+     "titolo": "Guardia Cinica: da Eroe proteggi anche un alleato, da Villain ti rafforzi togliendo forza ",
+     "data": "2026-12-13T17:22:12.952Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4kwpahf3n2o",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4iganddt62i",
      "titolo": "Archivio segreto #13 — il Custode delle Cripte. Conta chi scende e chi risale. Il conto no",
@@ -759,21 +769,11 @@
      "likes": 3,
      "commenti": 0,
      "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n22nopfdhc2k",
-     "titolo": "La notte in cui tutto è cambiato. Capitolo 1: L'Eclissi Sintetica. 🌑",
-     "data": "2026-11-11T19:07:52.379Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n22nopfdhc2k",
-     "views": 0,
-     "likes": 2,
-     "commenti": 0,
-     "condivisioni": 1
     }
    ],
    "totali": {
     "views": 0,
-    "likes": 49,
+    "likes": 48,
     "commenti": 0,
     "condivisioni": 30
    }
