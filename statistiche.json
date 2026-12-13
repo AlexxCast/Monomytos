@@ -1,24 +1,34 @@
 {
- "aggiornato": "2026-12-12T09:41:55.030Z",
+ "aggiornato": "2026-12-13T04:34:39.149Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 5,
-    "views": 5173,
-    "video": 32,
+    "views": 5268,
+    "video": 34,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
     {
+     "id": "AV9_4-cPd8o",
+     "titolo": "Archivio segreto #13: il Custode #Shorts",
+     "data": "2026-12-12T18:00:18Z",
+     "link": "https://youtube.com/shorts/AV9_4-cPd8o",
+     "privato": false,
+     "views": 2,
+     "likes": 0,
+     "commenti": 0
+    },
+    {
      "id": "nVWWxNzSq1g",
      "titolo": "Prendi la sua parte? #Shorts",
-     "data": "2026-12-11T17:22:19Z",
+     "data": "2026-12-12T12:00:39Z",
      "link": "https://youtube.com/shorts/nVWWxNzSq1g",
-     "privato": true,
-     "views": 0,
-     "likes": 0,
+     "privato": false,
+     "views": 93,
+     "likes": 1,
      "commenti": 0
     },
     {
@@ -250,21 +260,11 @@
      "views": 87,
      "likes": 0,
      "commenti": 0
-    },
-    {
-     "id": "zsZfDtuiL3o",
-     "titolo": "Chi è davvero Prometeo? #Shorts",
-     "data": "2026-11-14T17:23:38Z",
-     "link": "https://youtube.com/shorts/zsZfDtuiL3o",
-     "privato": false,
-     "views": 69,
-     "likes": 2,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 2165,
-    "likes": 21,
+    "views": 2191,
+    "likes": 20,
     "commenti": 0,
     "condivisioni": 0
    }
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 109,
     "video": 18,
-    "link": "https://vm.tiktok.com/ZN8CchcNe/"
+    "link": "https://vm.tiktok.com/ZN8XRapxQ/"
    },
    "video": [
     {
@@ -466,10 +466,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 1,
-    "video": 33,
+    "video": 34,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4iganddt62i",
+     "titolo": "Archivio segreto #13 — il Custode delle Cripte. Conta chi scende e chi risale. Il conto no",
+     "data": "2026-12-12T17:22:23.655Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4iganddt62i",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4fvrxwkju2x",
      "titolo": "Voltafaccia: da Eroe ti prendi anche la parte di un alleato, da Villain gli giri la tua. S",
@@ -759,21 +769,11 @@
      "likes": 2,
      "commenti": 0,
      "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3mzwc7yjgkc2z",
-     "titolo": "Archivio segreto #1 — L'Arena di Sotto. Una vecchia cisterna sotto la città, trasformata i",
-     "data": "2026-11-10T01:32:08.083Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3mzwc7yjgkc2z",
-     "views": 0,
-     "likes": 2,
-     "commenti": 0,
-     "condivisioni": 1
     }
    ],
    "totali": {
     "views": 0,
-    "likes": 50,
+    "likes": 49,
     "commenti": 0,
     "condivisioni": 30
    }
