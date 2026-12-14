@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:49346452568-youtube",
+  "titolo": "yt_carta_schermo",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-14_yt_carta_schermo.mp4",
+  "creato": "2026-12-14T17:22:32.579Z",
+  "stato": "in_pubblicazione",
+  "esce_alle": "2026-12-14T17:22:32.579Z"
+ },
+ {
   "id": "video:49139831472-instagram",
   "titolo": "ig_droni",
   "piattaforme": [
@@ -1221,35 +1234,6 @@
    "tiktok": {
     "esito": "ok",
     "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
-   }
-  }
- },
- {
-  "id": "video:44929582740-youtube",
-  "titolo": "yt_archivio_5",
-  "piattaforme": [
-   "youtube",
-   "bluesky",
-   "telegram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-21_yt_archivio_5.mp4",
-  "creato": "2026-11-21T17:22:49.720Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-21T17:22:49.720Z",
-  "esito": {
-   "youtube": {
-    "esito": "ok",
-    "link": "https://youtube.com/shorts/4Jq37m7oacE",
-    "stato": "private",
-    "esce_alle": "2026-11-22T12:00:00Z"
-   },
-   "bluesky": {
-    "esito": "ok",
-    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2tmilab2d2a"
-   },
-   "telegram": {
-    "esito": "ok",
-    "id": 20
    }
   }
  }
