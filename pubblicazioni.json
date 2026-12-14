@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_carta_schermo",
+  "lingua": "it",
+  "data": "2026-12-14T17:22:34.189Z",
+  "prova": false,
+  "didascalia_instagram": "Schermo di Carne: da Eroe ti metti davanti a un alleato, da Villain lo costringi a prendersi il colpo. In Monomythos ogni carta ha due facce. Tu quale useresti? 🩸\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/Mi_qI45rJAY",
+    "stato": "private",
+    "esce_alle": "2026-12-14T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4nh76htcu2o"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 39
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-14_yt_carta_schermo.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/49346452568"
+ },
+ {
   "id": "ig_droni",
   "lingua": "it",
   "data": "2026-12-13T17:25:19.053Z",

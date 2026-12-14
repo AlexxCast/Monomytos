@@ -9,8 +9,24 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-14_yt_carta_schermo.mp4",
   "creato": "2026-12-14T17:22:32.579Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-14T17:22:32.579Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-14T17:22:32.579Z",
+  "esito": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/Mi_qI45rJAY",
+    "stato": "private",
+    "esce_alle": "2026-12-14T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4nh76htcu2o"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 39
+   }
+  }
  },
  {
   "id": "video:49139831472-instagram",
