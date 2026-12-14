@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T21:46:56.700Z",
+ "aggiornato": "2026-12-14T14:19:58.092Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
@@ -7,17 +7,17 @@
     "nome": "Monomythos Card Game",
     "follower": 5,
     "views": 5269,
-    "video": 34,
+    "video": 35,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
     {
      "id": "9lWaXp-KbMg",
      "titolo": "Resisti da solo? #Shorts",
-     "data": "2026-12-13T17:22:00Z",
+     "data": "2026-12-14T12:00:37Z",
      "link": "https://youtube.com/shorts/9lWaXp-KbMg",
-     "privato": true,
-     "views": 0,
+     "privato": false,
+     "views": 12,
      "likes": 0,
      "commenti": 0
     },
@@ -37,7 +37,7 @@
      "data": "2026-12-12T12:00:39Z",
      "link": "https://youtube.com/shorts/nVWWxNzSq1g",
      "privato": false,
-     "views": 93,
+     "views": 94,
      "likes": 1,
      "commenti": 0
     },
@@ -263,7 +263,7 @@
     }
    ],
    "totali": {
-    "views": 2105,
+    "views": 2118,
     "likes": 20,
     "commenti": 0,
     "condivisioni": 0
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 109,
     "video": 18,
-    "link": "https://vm.tiktok.com/ZN8X62EFm/"
+    "link": "https://vm.tiktok.com/ZN8XfuAQ9/"
    },
    "video": [
     {
@@ -465,7 +465,7 @@
    "stato": "ok",
    "account": {
     "nome": "monomythos.bsky.social",
-    "follower": 1,
+    "follower": 2,
     "video": 35,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
