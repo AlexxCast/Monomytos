@@ -13278,6 +13278,100 @@
         "nome": "it-IT-DiegoNeural",
         "stile": "epica"
       }
+    },
+    {
+      "id": "tt_diario_1",
+      "formato": "TikTok: diario sviluppatore",
+      "tema": "eroe",
+      "titolo": {
+        "it": "Diario #1: Aegis d'Acciaio",
+        "en": "Diario #1: Aegis d'Acciaio"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "immagine",
+          "file": "promo/diario/schizzo_aegis.webp",
+          "zoom": 0.12,
+          "centro_y": 0.55
+        },
+        "b": {
+          "tipo": "immagine",
+          "file": "assets/cards/gen/h_aegisdacciaio.webp",
+          "zoom": 0.15,
+          "centro_y": 0.45
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 2.0,
+          "testo": {
+            "it": "STO CREANDO UN GIOCO DI CARTE *DA SOLO*",
+            "en": "STO CREANDO UN GIOCO DI CARTE *DA SOLO*"
+          },
+          "stile": "grande",
+          "pos": "alto"
+        },
+        {
+          "ripresa": "a",
+          "da": 2.0,
+          "durata": 1.8,
+          "testo": {
+            "it": "Diario #1: lo *schizzo* a mano",
+            "en": "Diario #1: lo *schizzo* a mano"
+          },
+          "stile": "grande",
+          "pos": "alto"
+        },
+        {
+          "ripresa": "b",
+          "da": 0,
+          "durata": 1.7,
+          "testo": {
+            "it": "…e diventa *carta*",
+            "en": "…e diventa *carta*"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        },
+        {
+          "ripresa": "b",
+          "da": 1.7,
+          "durata": 1.9,
+          "testo": {
+            "it": "Aegis d'Acciaio. Eroe… *per ora*",
+            "en": "Aegis d'Acciaio. Eroe… *per ora*"
+          },
+          "stile": "grande"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Disegnato a mano da Alessio · rifinitura con AI (fase iniziale)",
+          "en": "Disegnato a mano da Alessio · rifinitura con AI (fase iniziale)"
+        },
+        "invito": {
+          "it": "SEGUI IL DIARIO",
+          "en": "SEGUI IL DIARIO"
+        }
+      },
+      "durata_fine": 2.0,
+      "didascalia": {
+        "it": "Sto creando un gioco di carte da solo. Diario #1: dallo schizzo a mano alla carta di Aegis d'Acciaio. Il prossimo personaggio lo vuoi Eroe o Villain? 👇",
+        "en": "Sto creando un gioco di carte da solo. Diario #1: dallo schizzo a mano alla carta di Aegis d'Acciaio. Il prossimo personaggio lo vuoi Eroe o Villain? 👇"
+      },
+      "hashtag": [
+        "gamedev",
+        "indiedev",
+        "cardgame",
+        "drawing",
+        "monomythos"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.4
     }
   ]
 }
