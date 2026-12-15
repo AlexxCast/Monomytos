@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-15_tt_carta_schermo.mp4",
   "creato": "2026-12-15T17:23:44.921Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-15T17:23:44.920Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-15T17:23:44.920Z",
+  "esito": {
+   "tiktok": {
+    "esito": "ok",
+    "stato": "PROCESSING_UPLOAD (apri TikTok: il video è nella posta, pubblicalo da lì)"
+   }
+  }
  },
  {
   "id": "video:49601151479-youtube",

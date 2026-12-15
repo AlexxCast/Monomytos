@@ -1,5 +1,21 @@
 [
  {
+  "id": "tt_carta_schermo",
+  "lingua": "it",
+  "data": "2026-12-15T17:23:46.495Z",
+  "prova": false,
+  "didascalia_instagram": "Schermo di Carne: da Eroe ti metti davanti a un alleato, da Villain lo spingi davanti a te. Tu cosa faresti? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "tiktok": {
+    "esito": "ok",
+    "stato": "PROCESSING_UPLOAD (apri TikTok: il video è nella posta, pubblicalo da lì)"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-15_tt_carta_schermo.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/49601151479"
+ },
+ {
   "id": "yt_carta_gancio",
   "lingua": "it",
   "data": "2026-12-15T17:22:20.172Z",
