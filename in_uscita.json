@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-15_ig_ultimo_posto.mp4",
   "creato": "2026-12-15T17:25:54.704Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-15T17:25:54.703Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-15T17:25:54.703Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:49601151479-tiktok",
