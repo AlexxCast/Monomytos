@@ -9,8 +9,24 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-15_yt_carta_gancio.mp4",
   "creato": "2026-12-15T17:22:18.557Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-15T17:22:18.556Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-15T17:22:18.556Z",
+  "esito": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/LrbAW7h1YQ8",
+    "stato": "private",
+    "esce_alle": "2026-12-16T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4pxnqs2g22e"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 40
+   }
+  }
  },
  {
   "id": "video:49346452568-instagram",

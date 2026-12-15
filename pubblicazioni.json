@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_carta_gancio",
+  "lingua": "it",
+  "data": "2026-12-15T17:22:20.172Z",
+  "prova": false,
+  "didascalia_instagram": "Gancio Balistico: da Eroe liberi un alleato, da Villain lo lasci Sfiancato. Stessa carta, due scelte. Tu quale useresti? 🪝\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/LrbAW7h1YQ8",
+    "stato": "private",
+    "esce_alle": "2026-12-16T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4pxnqs2g22e"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 40
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-15_yt_carta_gancio.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/49601151479"
+ },
+ {
   "id": "tt_mietitore",
   "lingua": "it",
   "data": "2026-12-14T17:24:36.622Z",
