@@ -1,23 +1,33 @@
 {
- "aggiornato": "2026-12-14T14:19:58.092Z",
+ "aggiornato": "2026-12-15T14:00:22.954Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 5,
-    "views": 5269,
-    "video": 35,
+    "views": 5339,
+    "video": 36,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "Mi_qI45rJAY",
+     "titolo": "Scudo o carne da macello? #Shorts",
+     "data": "2026-12-14T18:00:26Z",
+     "link": "https://youtube.com/shorts/Mi_qI45rJAY",
+     "privato": false,
+     "views": 37,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "9lWaXp-KbMg",
      "titolo": "Resisti da solo? #Shorts",
      "data": "2026-12-14T12:00:37Z",
      "link": "https://youtube.com/shorts/9lWaXp-KbMg",
      "privato": false,
-     "views": 12,
+     "views": 32,
      "likes": 0,
      "commenti": 0
     },
@@ -250,21 +260,11 @@
      "views": 80,
      "likes": 0,
      "commenti": 0
-    },
-    {
-     "id": "H9D8BxuohZA",
-     "titolo": "Archivio segreto #2: la Torre di Prometeo #Shorts",
-     "data": "2026-11-16T17:23:52Z",
-     "link": "https://youtube.com/shorts/H9D8BxuohZA",
-     "privato": false,
-     "views": 63,
-     "likes": 1,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 2118,
-    "likes": 20,
+    "views": 2112,
+    "likes": 19,
     "commenti": 0,
     "condivisioni": 0
    }
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 109,
     "video": 18,
-    "link": "https://vm.tiktok.com/ZN8XfuAQ9/"
+    "link": "https://vm.tiktok.com/ZN8Xsxpk9/"
    },
    "video": [
     {
@@ -466,10 +466,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 2,
-    "video": 35,
+    "video": 36,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4nh76htcu2o",
+     "titolo": "Schermo di Carne: da Eroe ti metti davanti a un alleato, da Villain lo costringi a prender",
+     "data": "2026-12-14T17:22:47.043Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4nh76htcu2o",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4kwpahf3n2o",
      "titolo": "Guardia Cinica: da Eroe proteggi anche un alleato, da Villain ti rafforzi togliendo forza ",
@@ -759,21 +769,11 @@
      "likes": 2,
      "commenti": 0,
      "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n236mtwi6p2a",
-     "titolo": "3 segreti della città di Ataca, il mondo di Monomythos. 🌑",
-     "data": "2026-11-12T00:11:03.379Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n236mtwi6p2a",
-     "views": 0,
-     "likes": 3,
-     "commenti": 0,
-     "condivisioni": 1
     }
    ],
    "totali": {
     "views": 0,
-    "likes": 48,
+    "likes": 46,
     "commenti": 0,
     "condivisioni": 30
    }
