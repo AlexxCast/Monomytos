@@ -1,5 +1,21 @@
 [
  {
+  "id": "tt_stanza",
+  "lingua": "it",
+  "data": "2026-12-16T17:24:00.810Z",
+  "prova": false,
+  "didascalia_instagram": "Al quartier generale di Ataca c'è una stanza senza porte. Dentro c'è un Eroe o un Villain? Commenta 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "tiktok": {
+    "esito": "ok",
+    "stato": "PROCESSING_UPLOAD (apri TikTok: il video è nella posta, pubblicalo da lì)"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-16_tt_stanza.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/49857874444"
+ },
+ {
   "id": "ig_mietitore",
   "lingua": "it",
   "data": "2026-12-16T17:25:20.068Z",
