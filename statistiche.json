@@ -1,23 +1,33 @@
 {
- "aggiornato": "2026-12-16T08:39:16.028Z",
+ "aggiornato": "2026-12-16T21:09:06.017Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
-    "follower": 5,
+    "follower": 6,
     "views": 5338,
-    "video": 36,
+    "video": 38,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
     {
+     "id": "X3rCQrA6Ffc",
+     "titolo": "Salvarlo costa caro #Shorts",
+     "data": "2026-12-16T18:00:11Z",
+     "link": "https://youtube.com/shorts/X3rCQrA6Ffc",
+     "privato": false,
+     "views": 51,
+     "likes": 0,
+     "commenti": 0
+    },
+    {
      "id": "LrbAW7h1YQ8",
      "titolo": "Lo liberi o lo blocchi? #Shorts",
-     "data": "2026-12-15T17:22:20Z",
+     "data": "2026-12-16T12:00:17Z",
      "link": "https://youtube.com/shorts/LrbAW7h1YQ8",
-     "privato": true,
-     "views": 0,
+     "privato": false,
+     "views": 17,
      "likes": 0,
      "commenti": 0
     },
@@ -250,21 +260,11 @@
      "views": 89,
      "likes": 1,
      "commenti": 0
-    },
-    {
-     "id": "m-QT530xyNw",
-     "titolo": "Chi è l'Araldo? #Shorts",
-     "data": "2026-11-18T17:23:49Z",
-     "link": "https://youtube.com/shorts/m-QT530xyNw",
-     "privato": false,
-     "views": 92,
-     "likes": 3,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 2031,
-    "likes": 19,
+    "views": 2007,
+    "likes": 16,
     "commenti": 0,
     "condivisioni": 0
    }
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 112,
     "video": 19,
-    "link": "https://vm.tiktok.com/ZN8XK6quU/"
+    "link": "https://vm.tiktok.com/ZN84jJvdS/"
    },
    "video": [
     {
@@ -476,10 +476,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 2,
-    "video": 37,
+    "video": 38,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4si547zul26",
+     "titolo": "Protocollo di Emergenza: da Eroe rianimi un alleato o fermi il colpo, da Villain lo rianim",
+     "data": "2026-12-16T17:22:49.745Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4si547zul26",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4pxnqs2g22e",
      "titolo": "Gancio Balistico: da Eroe liberi un alleato, da Villain lo lasci Sfiancato. Stessa carta, ",
@@ -769,21 +779,11 @@
      "likes": 2,
      "commenti": 0,
      "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n2bzapo73f27",
-     "titolo": "Prometeo ha creato ARGO per proteggere Ataca. Ma ARGO ha imparato da solo… e ora protegge ",
-     "data": "2026-11-14T17:23:25.743Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2bzapo73f27",
-     "views": 0,
-     "likes": 2,
-     "commenti": 0,
-     "condivisioni": 1
     }
    ],
    "totali": {
     "views": 0,
-    "likes": 45,
+    "likes": 44,
     "commenti": 0,
     "condivisioni": 30
    }
