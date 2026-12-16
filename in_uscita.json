@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-16_ig_mietitore.mp4",
   "creato": "2026-12-16T17:25:18.342Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-16T17:25:18.341Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-16T17:25:18.341Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:49857874444-tiktok",
