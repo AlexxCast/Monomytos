@@ -1,23 +1,33 @@
 {
- "aggiornato": "2026-12-15T14:00:22.954Z",
+ "aggiornato": "2026-12-16T08:39:16.028Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 5,
-    "views": 5339,
+    "views": 5338,
     "video": 36,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "LrbAW7h1YQ8",
+     "titolo": "Lo liberi o lo blocchi? #Shorts",
+     "data": "2026-12-15T17:22:20Z",
+     "link": "https://youtube.com/shorts/LrbAW7h1YQ8",
+     "privato": true,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "Mi_qI45rJAY",
      "titolo": "Scudo o carne da macello? #Shorts",
      "data": "2026-12-14T18:00:26Z",
      "link": "https://youtube.com/shorts/Mi_qI45rJAY",
      "privato": false,
-     "views": 37,
+     "views": 36,
      "likes": 0,
      "commenti": 0
     },
@@ -250,20 +260,10 @@
      "views": 92,
      "likes": 3,
      "commenti": 0
-    },
-    {
-     "id": "3Uzub-4osj8",
-     "titolo": "Archivio segreto #3: il Culto del Velo #Shorts",
-     "data": "2026-11-17T17:23:34Z",
-     "link": "https://youtube.com/shorts/3Uzub-4osj8",
-     "privato": false,
-     "views": 80,
-     "likes": 0,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 2112,
+    "views": 2031,
     "likes": 19,
     "commenti": 0,
     "condivisioni": 0
@@ -274,11 +274,21 @@
    "account": {
     "nome": "Monomythos",
     "follower": 6,
-    "likes": 109,
-    "video": 18,
-    "link": "https://vm.tiktok.com/ZN8Xsxpk9/"
+    "likes": 112,
+    "video": 19,
+    "link": "https://vm.tiktok.com/ZN8XK6quU/"
    },
    "video": [
+    {
+     "id": "7719532572388150550",
+     "titolo": "Ecco la didascalia di «fonderia» da incollare in TikTok Studio: ``` La Fonderia di Ataca è chiusa da anni. Ma i forni sono caldi. Chi li accende? 👇 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev ``` Mentre la incolli, la prova su Instagram continua nell'altra finestra: lì non toccare niente.",
+     "data": "2026-12-15T14:09:07.000Z",
+     "link": "https://www.tiktok.com/@monomythosgame/video/7719532572388150550?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
+     "views": 242,
+     "likes": 3,
+     "commenti": 0,
+     "condivisioni": 0
+    },
     {
      "id": "7712906046943137057",
      "titolo": "Il Viadotto di Ataca: chi lo attraversa torna più vecchio. Tu lo faresti? 🌉 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
@@ -304,7 +314,7 @@
      "titolo": "Vi presento Aegis d'Acciaio: il primo eroe di Monomythos disegnato a mano da me (rifinito con AI in questa fase). Resterà eroe o diventerà Villain? 👉 Segui la pagina per il prossimo personaggio 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-24T22:41:07.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7711871726354730279?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 712,
+     "views": 714,
      "likes": 8,
      "commenti": 0,
      "condivisioni": 0
@@ -344,7 +354,7 @@
      "titolo": "L'Eco Senza Nome ripete le parole di chi sta per cadere. L'hai mai sentita? 👂 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #mistero #lore #pov #indiegame ",
      "data": "2026-11-19T19:09:25.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7709961756503723296?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 675,
+     "views": 676,
      "likes": 10,
      "commenti": 0,
      "condivisioni": 0
@@ -451,8 +461,8 @@
     }
    ],
    "totali": {
-    "views": 8115,
-    "likes": 109,
+    "views": 8360,
+    "likes": 112,
     "commenti": 1,
     "condivisioni": 1
    }
@@ -466,10 +476,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 2,
-    "video": 36,
+    "video": 37,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4pxnqs2g22e",
+     "titolo": "Gancio Balistico: da Eroe liberi un alleato, da Villain lo lasci Sfiancato. Stessa carta, ",
+     "data": "2026-12-15T17:22:35.147Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4pxnqs2g22e",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4nh76htcu2o",
      "titolo": "Schermo di Carne: da Eroe ti metti davanti a un alleato, da Villain lo costringi a prender",
@@ -759,21 +779,11 @@
      "likes": 2,
      "commenti": 0,
      "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n27iseq2nr2k",
-     "titolo": "In Monomythos il Velo di Tenebra si nutre della paura. Un eroe che ne assorbe troppa cambi",
-     "data": "2026-11-13T17:23:44.981Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n27iseq2nr2k",
-     "views": 0,
-     "likes": 2,
-     "commenti": 0,
-     "condivisioni": 1
     }
    ],
    "totali": {
     "views": 0,
-    "likes": 46,
+    "likes": 45,
     "commenti": 0,
     "condivisioni": 30
    }
