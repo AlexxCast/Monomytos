@@ -9,8 +9,24 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-16_yt_carta_emergenza.mp4",
   "creato": "2026-12-16T17:22:35.767Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-16T17:22:35.766Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-16T17:22:35.766Z",
+  "esito": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/X3rCQrA6Ffc",
+    "stato": "private",
+    "esce_alle": "2026-12-16T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4si547zul26"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 41
+   }
+  }
  },
  {
   "id": "video:49601151479-instagram",

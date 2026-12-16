@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_carta_emergenza",
+  "lingua": "it",
+  "data": "2026-12-16T17:22:37.209Z",
+  "prova": false,
+  "didascalia_instagram": "Protocollo di Emergenza: da Eroe rianimi un alleato o fermi il colpo, da Villain lo rianimi e intanto gli rubi una carta. Tu quale useresti? 🚨\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/X3rCQrA6Ffc",
+    "stato": "private",
+    "esce_alle": "2026-12-16T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4si547zul26"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 41
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-16_yt_carta_emergenza.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/49857874444"
+ },
+ {
   "id": "ig_ultimo_posto",
   "lingua": "it",
   "data": "2026-12-15T17:26:00.179Z",
