@@ -1,16 +1,26 @@
 {
- "aggiornato": "2026-12-17T13:16:24.466Z",
+ "aggiornato": "2026-12-17T22:10:18.324Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 6,
-    "views": 5412,
+    "views": 5413,
     "video": 38,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "A9raU4Zn6P8",
+     "titolo": "Guarire o diventare più forte? #Shorts",
+     "data": "2026-12-17T14:29:49Z",
+     "link": "https://youtube.com/shorts/A9raU4Zn6P8",
+     "privato": true,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "X3rCQrA6Ffc",
      "titolo": "Salvarlo costa caro #Shorts",
@@ -57,7 +67,7 @@
      "data": "2026-12-12T18:00:18Z",
      "link": "https://youtube.com/shorts/AV9_4-cPd8o",
      "privato": false,
-     "views": 3,
+     "views": 4,
      "likes": 0,
      "commenti": 0
     },
@@ -250,21 +260,11 @@
      "views": 9,
      "likes": 1,
      "commenti": 0
-    },
-    {
-     "id": "GfO3gebVo9Y",
-     "titolo": "Archivio segreto #4: i droni cinetici #Shorts",
-     "data": "2026-11-19T17:23:47Z",
-     "link": "https://youtube.com/shorts/GfO3gebVo9Y",
-     "privato": false,
-     "views": 89,
-     "likes": 1,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 2014,
-    "likes": 16,
+    "views": 1926,
+    "likes": 15,
     "commenti": 0,
     "condivisioni": 0
    }
@@ -274,11 +274,21 @@
    "account": {
     "nome": "Monomythos",
     "follower": 6,
-    "likes": 112,
-    "video": 19,
-    "link": "https://vm.tiktok.com/ZN84AT7VF/"
+    "likes": 113,
+    "video": 20,
+    "link": "https://vm.tiktok.com/ZN84mE4Qr/"
    },
    "video": [
+    {
+     "id": "7720285685596310806",
+     "titolo": "ARGO conta gli abitanti di Ataca. Ogni notte il numero scende. Tu che numero sei? 👇 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedevmonomythos",
+     "data": "2026-12-17T14:51:30.000Z",
+     "link": "https://www.tiktok.com/@monomythosgame/video/7720285685596310806?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 0
+    },
     {
      "id": "7719532572388150550",
      "titolo": "Ecco la didascalia di «fonderia» da incollare in TikTok Studio: ``` La Fonderia di Ataca è chiusa da anni. Ma i forni sono caldi. Chi li accende? 👇 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev ``` Mentre la incolli, la prova su Instagram continua nell'altra finestra: lì non toccare niente.",
@@ -304,7 +314,7 @@
      "titolo": "Guardia di Confine: l'ultima linea prima che la città cada. Disegnata a mano da me, rifinita con AI in questa fase. La fermeresti tu? 👉 Segui la pagina per il prossimo personaggio 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte  #gamedev",
      "data": "2026-11-26T12:48:17.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7712461143393963303?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 699,
+     "views": 700,
      "likes": 6,
      "commenti": 0,
      "condivisioni": 0
@@ -461,8 +471,8 @@
     }
    ],
    "totali": {
-    "views": 8361,
-    "likes": 112,
+    "views": 8362,
+    "likes": 113,
     "commenti": 1,
     "condivisioni": 1
    }
@@ -476,10 +486,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 2,
-    "video": 38,
+    "video": 39,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4uox2jddh2t",
+     "titolo": "Codice del Viandante: da Eroe ti curi e togli un Trauma, da Villain guadagni punti Villain",
+     "data": "2026-12-17T14:30:02.556Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4uox2jddh2t",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4si547zul26",
      "titolo": "Protocollo di Emergenza: da Eroe rianimi un alleato o fermi il colpo, da Villain lo rianim",
@@ -769,21 +789,11 @@
      "likes": 2,
      "commenti": 0,
      "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n2ejq4royz2t",
-     "titolo": "La notte dell'Eclissi Sintetica Ataca si spense in un secondo. Poi in cielo apparve la Ste",
-     "data": "2026-11-15T17:23:41.954Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2ejq4royz2t",
-     "views": 0,
-     "likes": 2,
-     "commenti": 0,
-     "condivisioni": 1
     }
    ],
    "totali": {
     "views": 0,
-    "likes": 44,
+    "likes": 43,
     "commenti": 0,
     "condivisioni": 30
    }
