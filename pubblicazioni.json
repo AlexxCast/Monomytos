@@ -1,5 +1,21 @@
 [
  {
+  "id": "tt_argo",
+  "lingua": "it",
+  "data": "2026-12-17T14:31:30.935Z",
+  "prova": false,
+  "didascalia_instagram": "ARGO conta gli abitanti di Ataca. Ogni notte il numero scende. Tu che numero sei? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "tiktok": {
+    "esito": "ok",
+    "stato": "PROCESSING_UPLOAD (apri TikTok: il video è nella posta, pubblicalo da lì)"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-17_tt_argo.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/50063845054"
+ },
+ {
   "id": "ig_carta_emergenza",
   "lingua": "it",
   "data": "2026-12-17T14:32:42.441Z",
