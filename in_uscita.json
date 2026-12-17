@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:50063845054-youtube",
+  "titolo": "yt_carta_viandante",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-17_yt_carta_viandante.mp4",
+  "creato": "2026-12-17T13:29:29.205Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-17T14:29:29.205Z"
+ },
+ {
   "id": "video:49857874444-instagram",
   "titolo": "ig_mietitore",
   "piattaforme": [
@@ -1221,35 +1234,6 @@
    "tiktok": {
     "esito": "ok",
     "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
-   }
-  }
- },
- {
-  "id": "video:45447709704-youtube",
-  "titolo": "yt_carta_scudo",
-  "piattaforme": [
-   "youtube",
-   "bluesky",
-   "telegram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-24_yt_carta_scudo.mp4",
-  "creato": "2026-11-24T17:23:04.528Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-24T17:23:04.527Z",
-  "esito": {
-   "youtube": {
-    "esito": "ok",
-    "link": "https://youtube.com/shorts/7jYtAypMoyw",
-    "stato": "private",
-    "esce_alle": "2026-11-25T12:00:00Z"
-   },
-   "bluesky": {
-    "esito": "ok",
-    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n335vphhx42k"
-   },
-   "telegram": {
-    "esito": "ok",
-    "id": 23
    }
   }
  }
