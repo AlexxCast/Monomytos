@@ -31,8 +31,24 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-17_yt_carta_viandante.mp4",
   "creato": "2026-12-17T13:29:29.205Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-17T14:29:29.205Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-17T14:29:29.205Z",
+  "esito": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/A9raU4Zn6P8",
+    "stato": "private",
+    "esce_alle": "2026-12-18T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4uox2jddh2t"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 42
+   }
+  }
  },
  {
   "id": "video:49857874444-instagram",
