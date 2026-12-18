@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:50300358413-tiktok",
+  "titolo": "tt_carta_emergenza",
+  "piattaforme": [
+   "tiktok"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-18_tt_carta_emergenza.mp4",
+  "creato": "2026-12-18T13:02:53.646Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-18T14:02:53.645Z"
+ },
+ {
   "id": "video:50300358413-youtube",
   "titolo": "yt_carta_backup",
   "piattaforme": [
@@ -1217,35 +1228,6 @@
    "instagram": {
     "esito": "saltata",
     "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
-   }
-  }
- },
- {
-  "id": "video:45663929442-youtube",
-  "titolo": "yt_archivio_7",
-  "piattaforme": [
-   "youtube",
-   "bluesky",
-   "telegram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-25_yt_archivio_7.mp4",
-  "creato": "2026-11-25T17:25:26.813Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-25T17:25:26.813Z",
-  "esito": {
-   "youtube": {
-    "esito": "ok",
-    "link": "https://youtube.com/shorts/O_gNvcGaJyc",
-    "stato": "private",
-    "esce_alle": "2026-11-25T18:00:00Z"
-   },
-   "bluesky": {
-    "esito": "ok",
-    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n35oiurny52b"
-   },
-   "telegram": {
-    "esito": "ok",
-    "id": 24
    }
   }
  }
