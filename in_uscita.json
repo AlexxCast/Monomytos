@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:50300358413-instagram",
+  "titolo": "ig_stanza",
+  "piattaforme": [
+   "instagram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-18_ig_stanza.mp4",
+  "creato": "2026-12-18T13:04:45.187Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-18T14:04:45.186Z"
+ },
+ {
   "id": "video:50300358413-tiktok",
   "titolo": "tt_carta_emergenza",
   "piattaforme": [
@@ -1211,23 +1222,6 @@
    "telegram": {
     "esito": "ok",
     "id": 25
-   }
-  }
- },
- {
-  "id": "video:45663929442-instagram",
-  "titolo": "pg_guardia",
-  "piattaforme": [
-   "instagram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-25_pg_guardia.mp4",
-  "creato": "2026-11-25T17:26:49.026Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-25T17:26:49.026Z",
-  "esito": {
-   "instagram": {
-    "esito": "saltata",
-    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
    }
   }
  }
