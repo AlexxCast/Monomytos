@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T12:54:03.592Z",
+ "aggiornato": "2026-12-18T22:04:50.032Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
@@ -7,18 +7,28 @@
     "nome": "Monomythos Card Game",
     "follower": 6,
     "views": 5414,
-    "video": 39,
+    "video": 40,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "E3ZDPDlcVSY",
+     "titolo": "Un backup di te #Shorts",
+     "data": "2026-12-18T18:00:04Z",
+     "link": "https://youtube.com/shorts/E3ZDPDlcVSY",
+     "privato": false,
+     "views": 56,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "A9raU4Zn6P8",
      "titolo": "Guarire o diventare più forte? #Shorts",
      "data": "2026-12-18T12:00:10Z",
      "link": "https://youtube.com/shorts/A9raU4Zn6P8",
      "privato": false,
-     "views": 0,
-     "likes": 0,
+     "views": 197,
+     "likes": 2,
      "commenti": 0
     },
     {
@@ -250,21 +260,11 @@
      "views": 39,
      "likes": 0,
      "commenti": 0
-    },
-    {
-     "id": "5ydrABMT-bI",
-     "titolo": "3 cose sulla Trinità del Velo #Shorts",
-     "data": "2026-11-21T00:00:06Z",
-     "link": "https://youtube.com/shorts/5ydrABMT-bI",
-     "privato": false,
-     "views": 9,
-     "likes": 1,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 1926,
-    "likes": 15,
+    "views": 2170,
+    "likes": 16,
     "commenti": 0,
     "condivisioni": 0
    }
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 113,
     "video": 20,
-    "link": "https://vm.tiktok.com/ZN84VpLj1/"
+    "link": "https://vm.tiktok.com/ZN84n6QGq/"
    },
    "video": [
     {
@@ -294,7 +294,7 @@
      "titolo": "Ecco la didascalia di «fonderia» da incollare in TikTok Studio: ``` La Fonderia di Ataca è chiusa da anni. Ma i forni sono caldi. Chi li accende? 👇 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev ``` Mentre la incolli, la prova su Instagram continua nell'altra finestra: lì non toccare niente.",
      "data": "2026-12-15T14:09:07.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7719532572388150550?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 242,
+     "views": 243,
      "likes": 3,
      "commenti": 0,
      "condivisioni": 0
@@ -471,7 +471,7 @@
     }
    ],
    "totali": {
-    "views": 8362,
+    "views": 8363,
     "likes": 113,
     "commenti": 1,
     "condivisioni": 1
@@ -486,10 +486,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 2,
-    "video": 39,
+    "video": 40,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4x5unxpjk2e",
+     "titolo": "Backup su Cloud: da Eroe rianimi un alleato, da Villain lo rianimi e gli rubi una carta. T",
+     "data": "2026-12-18T14:02:27.951Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4x5unxpjk2e",
+     "views": 0,
+     "likes": 2,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4uox2jddh2t",
      "titolo": "Codice del Viandante: da Eroe ti curi e togli un Trauma, da Villain guadagni punti Villain",
@@ -779,16 +789,6 @@
      "likes": 3,
      "commenti": 0,
      "condivisioni": 2
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n2h275otjm2k",
-     "titolo": "Archivio segreto #2 — la Torre di Prometeo. Non ha porte: entri solo se ARGO ti chiama. 🗼",
-     "data": "2026-11-16T17:23:45.847Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2h275otjm2k",
-     "views": 0,
-     "likes": 2,
-     "commenti": 0,
-     "condivisioni": 1
     }
    ],
    "totali": {
