@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_carta_backup",
+  "lingua": "it",
+  "data": "2026-12-18T14:02:07.560Z",
+  "prova": false,
+  "didascalia_instagram": "Backup su Cloud: da Eroe rianimi un alleato, da Villain lo rianimi e gli rubi una carta. Ti fideresti di chi ti salva? ☁️\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/E3ZDPDlcVSY",
+    "stato": "private",
+    "esce_alle": "2026-12-18T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4x5unxpjk2e"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 43
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-18_yt_carta_backup.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/50300358413"
+ },
+ {
   "id": "tt_argo",
   "lingua": "it",
   "data": "2026-12-17T14:31:30.935Z",
