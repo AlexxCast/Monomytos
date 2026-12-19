@@ -31,8 +31,24 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-19_yt_carta_scudo_2.mp4",
   "creato": "2026-12-19T12:32:09.711Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-19T13:32:09.710Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-19T13:32:09.710Z",
+  "esito": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/HGCYHIVPbX0",
+    "stato": "private",
+    "esce_alle": "2026-12-20T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4zmogsvl62r"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 44
+   }
+  }
  },
  {
   "id": "video:50300358413-instagram",

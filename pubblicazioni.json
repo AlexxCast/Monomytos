@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_carta_scudo_2",
+  "lingua": "it",
+  "data": "2026-12-19T13:32:30.928Z",
+  "prova": false,
+  "didascalia_instagram": "Scudo Infrangibile: da Eroe prendi il colpo al posto di un alleato, da Villain lo afferri e lo usi come scudo. Tu chi saresti? 🛡️\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/HGCYHIVPbX0",
+    "stato": "private",
+    "esce_alle": "2026-12-20T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4zmogsvl62r"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 44
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-19_yt_carta_scudo_2.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/50487618005"
+ },
+ {
   "id": "tt_carta_emergenza",
   "lingua": "it",
   "data": "2026-12-18T14:03:10.931Z",
