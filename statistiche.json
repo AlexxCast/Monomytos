@@ -1,16 +1,26 @@
 {
- "aggiornato": "2026-12-19T12:20:46.860Z",
+ "aggiornato": "2026-12-19T21:25:09.912Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 6,
-    "views": 5621,
+    "views": 5697,
     "video": 40,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "HGCYHIVPbX0",
+     "titolo": "Ti proteggo… o mi proteggi tu #Shorts",
+     "data": "2026-12-19T13:32:31Z",
+     "link": "https://youtube.com/shorts/HGCYHIVPbX0",
+     "privato": true,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "E3ZDPDlcVSY",
      "titolo": "Un backup di te #Shorts",
@@ -27,7 +37,7 @@
      "data": "2026-12-18T12:00:10Z",
      "link": "https://youtube.com/shorts/A9raU4Zn6P8",
      "privato": false,
-     "views": 223,
+     "views": 221,
      "likes": 2,
      "commenti": 0
     },
@@ -250,20 +260,10 @@
      "views": 28,
      "likes": 0,
      "commenti": 0
-    },
-    {
-     "id": "4Jq37m7oacE",
-     "titolo": "Archivio segreto #5: l'Eco Senza Nome #Shorts",
-     "data": "2026-11-22T12:00:06Z",
-     "link": "https://youtube.com/shorts/4Jq37m7oacE",
-     "privato": false,
-     "views": 39,
-     "likes": 0,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 2200,
+    "views": 2159,
     "likes": 16,
     "commenti": 0,
     "condivisioni": 0
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 113,
     "video": 20,
-    "link": "https://vm.tiktok.com/ZN84wv5hu/"
+    "link": "https://vm.tiktok.com/ZN8VeLu7S/"
    },
    "video": [
     {
@@ -486,10 +486,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 2,
-    "video": 40,
+    "video": 41,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4zmogsvl62r",
+     "titolo": "Scudo Infrangibile: da Eroe prendi il colpo al posto di un alleato, da Villain lo afferri ",
+     "data": "2026-12-19T13:32:44.252Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4zmogsvl62r",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4x5unxpjk2e",
      "titolo": "Backup su Cloud: da Eroe rianimi un alleato, da Villain lo rianimi e gli rubi una carta. T",
@@ -779,23 +789,13 @@
      "likes": 3,
      "commenti": 0,
      "condivisioni": 2
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n2jknluehw22",
-     "titolo": "Archivio segreto #3 — il Culto del Velo. Nessun capo, solo una voce nei sogni. 🕯️",
-     "data": "2026-11-17T17:23:29.751Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2jknluehw22",
-     "views": 0,
-     "likes": 3,
-     "commenti": 0,
-     "condivisioni": 2
     }
    ],
    "totali": {
     "views": 0,
-    "likes": 43,
+    "likes": 41,
     "commenti": 0,
-    "condivisioni": 30
+    "condivisioni": 29
    }
   },
   "telegram": {
