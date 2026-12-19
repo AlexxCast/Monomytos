@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-19_ig_carta_backup.mp4",
   "creato": "2026-12-19T12:35:22.678Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-19T13:35:22.677Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-19T13:35:22.677Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:50487618005-tiktok",
