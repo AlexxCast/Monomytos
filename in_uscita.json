@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:50487618005-tiktok",
+  "titolo": "tt_ultimo_posto",
+  "piattaforme": [
+   "tiktok"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-19_tt_ultimo_posto.mp4",
+  "creato": "2026-12-19T12:34:25.835Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-19T13:34:25.835Z"
+ },
+ {
   "id": "video:50487618005-youtube",
   "titolo": "yt_carta_scudo_2",
   "piattaforme": [
@@ -1217,23 +1228,6 @@
    "instagram": {
     "esito": "saltata",
     "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
-   }
-  }
- },
- {
-  "id": "video:45866960398-tiktok",
-  "titolo": "tt_votate",
-  "piattaforme": [
-   "tiktok"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-26_tt_votate.mp4",
-  "creato": "2026-11-26T17:23:59.586Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-26T17:23:59.585Z",
-  "esito": {
-   "tiktok": {
-    "esito": "ok",
-    "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
    }
   }
  }
