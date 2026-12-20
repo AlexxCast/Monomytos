@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:50626066051-instagram",
+  "titolo": "ig_argo",
+  "piattaforme": [
+   "instagram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-20_ig_argo.mp4",
+  "creato": "2026-12-20T12:42:10.996Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-20T13:42:10.995Z"
+ },
+ {
   "id": "video:50626066051-tiktok",
   "titolo": "tt_alveare_2",
   "piattaforme": [
@@ -1211,23 +1222,6 @@
    "telegram": {
     "esito": "ok",
     "id": 27
-   }
-  }
- },
- {
-  "id": "video:46041189729-instagram",
-  "titolo": "ig_salveresti",
-  "piattaforme": [
-   "instagram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-27_ig_salveresti.mp4",
-  "creato": "2026-11-27T17:26:02.865Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-27T17:26:02.865Z",
-  "esito": {
-   "instagram": {
-    "esito": "saltata",
-    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
    }
   }
  }
