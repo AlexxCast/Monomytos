@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_carta_rubato_2",
+  "lingua": "it",
+  "data": "2026-12-20T13:38:51.616Z",
+  "prova": false,
+  "didascalia_instagram": "Scatto Rubato: da Eroe paghi con la tua vita, da Villain fai pagare un alleato. Tu chi saresti? ⚡\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/ND46Sh2LaQ8",
+    "stato": "private",
+    "esce_alle": "2026-12-20T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n545iojda62p"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 45
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-20_yt_carta_rubato_2.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/50626066051"
+ },
+ {
   "id": "yt_gioco_traditore",
   "lingua": "it",
   "data": "2026-12-20T09:16:40.386Z",

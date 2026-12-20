@@ -31,8 +31,24 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-20_yt_carta_rubato_2.mp4",
   "creato": "2026-12-20T12:38:34.209Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-20T13:38:34.208Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-20T13:38:34.208Z",
+  "esito": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/ND46Sh2LaQ8",
+    "stato": "private",
+    "esce_alle": "2026-12-20T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n545iojda62p"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 45
+   }
+  }
  },
  {
   "id": "video:50487618005-instagram",
