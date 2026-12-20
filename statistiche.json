@@ -1,22 +1,22 @@
 {
- "aggiornato": "2026-12-20T05:10:41.230Z",
+ "aggiornato": "2026-12-20T12:27:44.693Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 6,
-    "views": 5697,
-    "video": 40,
+    "views": 5695,
+    "video": 41,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
     {
      "id": "HGCYHIVPbX0",
      "titolo": "Ti proteggo… o mi proteggi tu #Shorts",
-     "data": "2026-12-19T13:32:31Z",
+     "data": "2026-12-20T12:00:27Z",
      "link": "https://youtube.com/shorts/HGCYHIVPbX0",
-     "privato": true,
+     "privato": false,
      "views": 0,
      "likes": 0,
      "commenti": 0
@@ -27,7 +27,7 @@
      "data": "2026-12-18T18:00:04Z",
      "link": "https://youtube.com/shorts/E3ZDPDlcVSY",
      "privato": false,
-     "views": 60,
+     "views": 61,
      "likes": 0,
      "commenti": 0
     },
@@ -263,7 +263,7 @@
     }
    ],
    "totali": {
-    "views": 2159,
+    "views": 2160,
     "likes": 16,
     "commenti": 0,
     "condivisioni": 0
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 113,
     "video": 20,
-    "link": "https://vm.tiktok.com/ZN8Vdgwph/"
+    "link": "https://vm.tiktok.com/ZN8VNaSvU/"
    },
    "video": [
     {
