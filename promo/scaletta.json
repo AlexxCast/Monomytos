@@ -428,6 +428,76 @@
     "tiktok": "tt_alveare_2",
     "instagram": "ig_argo"
    }
+  },
+  {
+   "data": "2026-12-21",
+   "copione": "yt_gioco_traditore",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_gioco_traditore",
+    "tiktok": "tt_diario_1",
+    "instagram": "tt_diario_1"
+   }
+  },
+  {
+   "data": "2026-12-22",
+   "copione": "yt_carta_voltafaccia",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_voltafaccia",
+    "tiktok": "tt_scegli_lato",
+    "instagram": "tt_scegli_lato"
+   }
+  },
+  {
+   "data": "2026-12-23",
+   "copione": "yt_gioco_ultimo_punto",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_gioco_ultimo_punto",
+    "tiktok": "tt_carta_schermo",
+    "instagram": "tt_carta_schermo"
+   }
+  },
+  {
+   "data": "2026-12-24",
+   "copione": "yt_carta_rete",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_rete",
+    "tiktok": "tt_chi_tradisce_2",
+    "instagram": "tt_chi_tradisce_2"
+   }
+  },
+  {
+   "data": "2026-12-25",
+   "copione": "yt_gioco_parata",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_gioco_parata",
+    "tiktok": "tt_ultima_scelta",
+    "instagram": "tt_ultima_scelta"
+   }
+  },
+  {
+   "data": "2026-12-26",
+   "copione": "yt_carta_visione",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_visione",
+    "tiktok": "tt_mietitore",
+    "instagram": "tt_mietitore"
+   }
+  },
+  {
+   "data": "2026-12-27",
+   "copione": "yt_gioco_traditore_2",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_gioco_traditore_2",
+    "tiktok": "tt_traditore",
+    "instagram": "tt_traditore"
+   }
   }
  ],
  "vecchia_scaletta_gameplay": [

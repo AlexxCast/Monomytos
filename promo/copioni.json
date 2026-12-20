@@ -13278,6 +13278,890 @@
         "nome": "it-IT-DiegoNeural",
         "stile": "epica"
       }
+    },
+    {
+      "id": "tt_diario_1",
+      "formato": "TikTok: diario sviluppatore",
+      "tema": "eroe",
+      "titolo": {
+        "it": "Diario #1: Aegis d'Acciaio",
+        "en": "Diario #1: Aegis d'Acciaio"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "immagine",
+          "file": "promo/diario/schizzo_aegis.webp",
+          "zoom": 0.12,
+          "centro_y": 0.55
+        },
+        "b": {
+          "tipo": "immagine",
+          "file": "assets/cards/gen/h_aegisdacciaio.webp",
+          "zoom": 0.15,
+          "centro_y": 0.45
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 2.0,
+          "testo": {
+            "it": "STO CREANDO UN GIOCO DI CARTE *DA SOLO*",
+            "en": "STO CREANDO UN GIOCO DI CARTE *DA SOLO*"
+          },
+          "stile": "grande",
+          "pos": "alto"
+        },
+        {
+          "ripresa": "a",
+          "da": 2.0,
+          "durata": 1.8,
+          "testo": {
+            "it": "Diario #1: lo *schizzo* a mano",
+            "en": "Diario #1: lo *schizzo* a mano"
+          },
+          "stile": "grande",
+          "pos": "alto"
+        },
+        {
+          "ripresa": "b",
+          "da": 0,
+          "durata": 1.7,
+          "testo": {
+            "it": "…e diventa *carta*",
+            "en": "…e diventa *carta*"
+          },
+          "stile": "grande",
+          "transizione": "dissolvenza"
+        },
+        {
+          "ripresa": "b",
+          "da": 1.7,
+          "durata": 1.9,
+          "testo": {
+            "it": "Aegis d'Acciaio. Eroe… *per ora*",
+            "en": "Aegis d'Acciaio. Eroe… *per ora*"
+          },
+          "stile": "grande"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Disegnato a mano da Alessio · rifinitura con AI (fase iniziale)",
+          "en": "Disegnato a mano da Alessio · rifinitura con AI (fase iniziale)"
+        },
+        "invito": {
+          "it": "SEGUI IL DIARIO",
+          "en": "SEGUI IL DIARIO"
+        }
+      },
+      "durata_fine": 2.0,
+      "didascalia": {
+        "it": "Sto creando un gioco di carte da solo. Diario #1: dallo schizzo a mano alla carta di Aegis d'Acciaio. Il prossimo personaggio lo vuoi Eroe o Villain? 👇",
+        "en": "Sto creando un gioco di carte da solo. Diario #1: dallo schizzo a mano alla carta di Aegis d'Acciaio. Il prossimo personaggio lo vuoi Eroe o Villain? 👇"
+      },
+      "hashtag": [
+        "gamedev",
+        "indiedev",
+        "cardgame",
+        "drawing",
+        "monomythos"
+      ],
+      "aggancio": "colpo",
+      "durata_min": 1.4
+    },
+    {
+      "id": "yt_gioco_traditore",
+      "formato": "YouTube: partita vera con voce",
+      "titolo": {
+        "it": "Il mio eroe è diventato Villain",
+        "en": "Il mio eroe è diventato Villain"
+      },
+      "riprese": {
+        "p": {
+          "tipo": "partita",
+          "eroi": 3,
+          "intro": false,
+          "momento": "trauma_alto_io",
+          "durata": 16,
+          "azioni": [
+            {
+              "t": 6.1,
+              "fai": "villain_io"
+            }
+          ],
+          "difesa": "nascosta"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "p",
+          "da": "card_played#1-0.3",
+          "riserva": 1.4,
+          "durata": 2.6,
+          "testo": {
+            "it": "Gioco in squadra…",
+            "en": "Gioco in squadra…"
+          },
+          "sotto": {
+            "it": "Finché il Trauma non ti spezza",
+            "en": "Until the Trauma breaks you"
+          },
+          "etichette": [
+            {
+              "su": "eroe",
+              "testo": {
+                "it": "Il tuo eroe",
+                "en": "Your hero"
+              }
+            },
+            {
+              "su": "alleati",
+              "testo": {
+                "it": "I compagni",
+                "en": "Your team"
+              }
+            }
+          ]
+        },
+        {
+          "ripresa": "p",
+          "da": "card_played#3-0.3",
+          "riserva": 4.7,
+          "durata": 2.0,
+          "transizione": "dissolvenza",
+          "testo": {
+            "it": "…proteggo tutti…",
+            "en": "…proteggo tutti…"
+          },
+          "etichette": [
+            {
+              "su": "trauma",
+              "testo": {
+                "it": "Il tuo Trauma",
+                "en": "Your Trauma"
+              }
+            }
+          ]
+        },
+        {
+          "ripresa": "p",
+          "da": "player_corrupted+0.05",
+          "riserva": 6.15,
+          "durata": 2.2,
+          "transizione": "dissolvenza",
+          "testo": {
+            "it": "…POI QUESTO.",
+            "en": "…POI QUESTO."
+          },
+          "stile": "grande",
+          "pos": "alto",
+          "sotto": {
+            "it": "Il Trauma ti ha spezzato",
+            "en": "The Trauma broke you"
+          }
+        },
+        {
+          "ripresa": "p",
+          "da": "card_played#4-0.1",
+          "riserva": 8.3,
+          "durata": 3.0,
+          "transizione": "dissolvenza",
+          "testo": {
+            "it": "Ora attacco *loro*.",
+            "en": "Ora attacco *loro*."
+          },
+          "etichette": [
+            {
+              "su": "alleati",
+              "testo": {
+                "it": "I tuoi ex compagni",
+                "en": "Your former team"
+              }
+            }
+          ]
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "GIOCA GRATIS",
+          "en": "GIOCA GRATIS"
+        }
+      },
+      "didascalia": {
+        "it": "In Monomythos se accumuli troppo Trauma diventi il Villain e giochi contro la tua squadra. Ti è mai successo con gli amici? 👇",
+        "en": "In Monomythos se accumuli troppo Trauma diventi il Villain e giochi contro la tua squadra. Ti è mai successo con gli amici? 👇"
+      },
+      "hashtag": [
+        "cardgame",
+        "villain",
+        "plottwist"
+      ],
+      "tema": "villain",
+      "voce": {
+        "nome": "it-IT-DiegoNeural",
+        "stile": "epica"
+      },
+      "durata_min": 1.6
+    },
+    {
+      "id": "yt_gioco_ultimo_punto",
+      "formato": "YouTube: partita vera con voce",
+      "titolo": {
+        "it": "Un punto alla vittoria",
+        "en": "Un punto alla vittoria"
+      },
+      "riprese": {
+        "p": {
+          "tipo": "partita",
+          "eroi": 3,
+          "intro": false,
+          "momento": "vittoria_vicina",
+          "durata": 16,
+          "azioni": [
+            {
+              "t": 7.5,
+              "fai": "vinci"
+            }
+          ]
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "p",
+          "da": 0,
+          "durata": 2.6,
+          "testo": {
+            "it": "ULTIMO ATTO.",
+            "en": "ULTIMO ATTO."
+          },
+          "stile": "grande",
+          "pos": "alto",
+          "sotto": {
+            "it": "Si vince solo insieme",
+            "en": "You only win together"
+          },
+          "etichette": [
+            {
+              "su": "minaccia",
+              "testo": {
+                "it": "La Minaccia",
+                "en": "The Threat"
+              }
+            }
+          ]
+        },
+        {
+          "ripresa": "p",
+          "da": 2.6,
+          "durata": 2.4,
+          "transizione": "dissolvenza",
+          "testo": {
+            "it": "Ci manca *1 punto*",
+            "en": "Ci manca *1 punto*"
+          },
+          "etichette": [
+            {
+              "su": "barre",
+              "testo": {
+                "it": "Riempi una barra e vinci",
+                "en": "Fill a bar to win"
+              }
+            }
+          ]
+        },
+        {
+          "ripresa": "p",
+          "da": "game_over-2.4",
+          "riserva": 5.1,
+          "durata": 2.4,
+          "transizione": "dissolvenza",
+          "testo": {
+            "it": "Gioco l'ultima carta…",
+            "en": "Gioco l'ultima carta…"
+          },
+          "etichette": [
+            {
+              "su": "mano",
+              "testo": {
+                "it": "Le tue carte",
+                "en": "Your cards"
+              }
+            }
+          ]
+        },
+        {
+          "ripresa": "p",
+          "da": "game_over-0.2",
+          "riserva": 7.3,
+          "durata": 2.2,
+          "transizione": "dissolvenza",
+          "testo": {
+            "it": "VITTORIA",
+            "en": "VITTORIA"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "p",
+          "da": "game_over+0.9",
+          "riserva": 8.4,
+          "durata": 2.2,
+          "transizione": "dissolvenza",
+          "testo": {
+            "it": "Solo *insieme*",
+            "en": "Solo *insieme*"
+          }
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "GIOCA GRATIS",
+          "en": "GIOCA GRATIS"
+        }
+      },
+      "didascalia": {
+        "it": "Ultimo atto, manca un punto. Tu quale carta avresti giocato? 👇",
+        "en": "Ultimo atto, manca un punto. Tu quale carta avresti giocato? 👇"
+      },
+      "hashtag": [
+        "cardgame",
+        "clutch",
+        "strategia"
+      ],
+      "voce": {
+        "nome": "it-IT-DiegoNeural",
+        "stile": "epica"
+      },
+      "durata_min": 1.6
+    },
+    {
+      "id": "yt_gioco_parata",
+      "formato": "YouTube: partita vera con voce",
+      "titolo": {
+        "it": "Come si para un attacco",
+        "en": "Come si para un attacco"
+      },
+      "riprese": {
+        "p": {
+          "tipo": "partita",
+          "eroi": 3,
+          "intro": false,
+          "durata": 14
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "p",
+          "da": "defense_window_opened-0.6",
+          "riserva": 3,
+          "durata": 1.1,
+          "testo": {
+            "it": "Mi attaccano.",
+            "en": "Mi attaccano."
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "p",
+          "da": "defense_window_opened+0.15",
+          "riserva": 3.7,
+          "durata": 1.4,
+          "transizione": "zoom",
+          "testo": {
+            "it": "*Scarto* carte…",
+            "en": "*Scarto* carte…"
+          }
+        },
+        {
+          "ripresa": "p",
+          "da": "damage_taken-0.2",
+          "riserva": 5,
+          "durata": 1.5,
+          "transizione": "flash",
+          "scossa": true,
+          "testo": {
+            "it": "…e assorbo i *danni*",
+            "en": "…e assorbo i *danni*"
+          }
+        },
+        {
+          "ripresa": "p",
+          "da": "round_started#1+0.2",
+          "riserva": 7,
+          "durata": 1.6,
+          "transizione": "scorri",
+          "testo": {
+            "it": "Ma ora ho *meno carte*",
+            "en": "Ma ora ho *meno carte*"
+          },
+          "sotto": {
+            "it": "rischio o sicurezza?",
+            "en": "risk or safety?"
+          }
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "GIOCA GRATIS",
+          "en": "GIOCA GRATIS"
+        }
+      },
+      "didascalia": {
+        "it": "La Parata in Monomythos: più carte scarti, meno danni prendi. Ma il turno dopo? Tu quante ne scarteresti? 👇",
+        "en": "La Parata in Monomythos: più carte scarti, meno danni prendi. Ma il turno dopo? Tu quante ne scarteresti? 👇"
+      },
+      "hashtag": [
+        "cardgame",
+        "strategia",
+        "gamedesign"
+      ],
+      "voce": {
+        "nome": "it-IT-DiegoNeural",
+        "stile": "epica"
+      },
+      "durata_min": 1.6
+    },
+    {
+      "id": "yt_gioco_traditore_2",
+      "formato": "YouTube: partita vera con voce",
+      "titolo": {
+        "it": "Quando il Trauma ti spezza",
+        "en": "Quando il Trauma ti spezza"
+      },
+      "riprese": {
+        "p": {
+          "tipo": "partita",
+          "eroi": 3,
+          "intro": false,
+          "momento": "trauma_alto_io",
+          "durata": 16,
+          "azioni": [
+            {
+              "t": 6.1,
+              "fai": "villain_io"
+            }
+          ],
+          "difesa": "nascosta"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "p",
+          "da": "card_played#1-0.3",
+          "riserva": 1.4,
+          "durata": 2.6,
+          "testo": {
+            "it": "Tutto tranquillo…",
+            "en": "Tutto tranquillo…"
+          },
+          "sotto": {
+            "it": "Finché il Trauma non ti spezza",
+            "en": "Until the Trauma breaks you"
+          },
+          "etichette": [
+            {
+              "su": "eroe",
+              "testo": {
+                "it": "Il tuo eroe",
+                "en": "Your hero"
+              }
+            },
+            {
+              "su": "alleati",
+              "testo": {
+                "it": "I compagni",
+                "en": "Your team"
+              }
+            }
+          ]
+        },
+        {
+          "ripresa": "p",
+          "da": "card_played#3-0.3",
+          "riserva": 4.7,
+          "durata": 2.0,
+          "transizione": "dissolvenza",
+          "testo": {
+            "it": "…il Trauma sale…",
+            "en": "…il Trauma sale…"
+          },
+          "etichette": [
+            {
+              "su": "trauma",
+              "testo": {
+                "it": "Il tuo Trauma",
+                "en": "Your Trauma"
+              }
+            }
+          ]
+        },
+        {
+          "ripresa": "p",
+          "da": "player_corrupted+0.05",
+          "riserva": 6.15,
+          "durata": 2.2,
+          "transizione": "dissolvenza",
+          "testo": {
+            "it": "…E MI SPEZZA.",
+            "en": "…E MI SPEZZA."
+          },
+          "stile": "grande",
+          "pos": "alto",
+          "sotto": {
+            "it": "Il Trauma ti ha spezzato",
+            "en": "The Trauma broke you"
+          }
+        },
+        {
+          "ripresa": "p",
+          "da": "card_played#4-0.1",
+          "riserva": 8.3,
+          "durata": 3.0,
+          "transizione": "dissolvenza",
+          "testo": {
+            "it": "Ora sono *il Villain*",
+            "en": "Ora sono *il Villain*"
+          },
+          "etichette": [
+            {
+              "su": "alleati",
+              "testo": {
+                "it": "I tuoi ex compagni",
+                "en": "Your former team"
+              }
+            }
+          ]
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "GIOCA GRATIS",
+          "en": "GIOCA GRATIS"
+        }
+      },
+      "didascalia": {
+        "it": "Il Trauma sale piano piano, poi ti spezza e diventi il Villain della tua squadra. Resisteresti? 👇",
+        "en": "Il Trauma sale piano piano, poi ti spezza e diventi il Villain della tua squadra. Resisteresti? 👇"
+      },
+      "hashtag": [
+        "cardgame",
+        "villain",
+        "coop"
+      ],
+      "tema": "villain",
+      "voce": {
+        "nome": "it-IT-DiegoNeural",
+        "stile": "epica"
+      },
+      "durata_min": 1.6
+    },
+    {
+      "id": "tt_scegli_lato",
+      "formato": "TikTok: interattivo",
+      "tema": "villain",
+      "titolo": {
+        "it": "Eroe o Villain?",
+        "en": "Eroe o Villain?"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "vignetta",
+          "id": "s_piazza"
+        },
+        "b": {
+          "tipo": "vignetta",
+          "id": "s_rituale"
+        },
+        "c": {
+          "tipo": "vignetta",
+          "id": "s_custode"
+        },
+        "d": {
+          "tipo": "vignetta",
+          "id": "s_velo_finale"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.2,
+          "testo": {
+            "it": "*EROE O VILLAIN?*",
+            "en": "*EROE O VILLAIN?*"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "b",
+          "da": 0,
+          "durata": 1.2,
+          "testo": {
+            "it": "salvi la città",
+            "en": "salvi la città"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "c",
+          "da": 0,
+          "durata": 1.3,
+          "testo": {
+            "it": "o la prendi tu",
+            "en": "o la prendi tu"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "d",
+          "da": 0,
+          "durata": 1.3,
+          "testo": {
+            "it": "SCRIVI E o V 👇",
+            "en": "SCRIVI E o V 👇"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "CHI DIVENTERÀ VILLAIN?",
+          "en": "CHI DIVENTERÀ VILLAIN?"
+        }
+      },
+      "durata_fine": 1.6,
+      "didascalia": {
+        "it": "Ad Ataca puoi salvare la città o prenderla tu. Eroe o Villain? Scrivi E o V 👇",
+        "en": "Ad Ataca puoi salvare la città o prenderla tu. Eroe o Villain? Scrivi E o V 👇"
+      },
+      "hashtag": [
+        "domanda",
+        "lore",
+        "villain"
+      ],
+      "aggancio": "risucchio",
+      "durata_min": 1.2
+    },
+    {
+      "id": "tt_chi_tradisce_2",
+      "formato": "TikTok: interattivo",
+      "tema": "villain",
+      "titolo": {
+        "it": "Chi tradisce?",
+        "en": "Chi tradisce?"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "vignetta",
+          "id": "s_quartier_generale"
+        },
+        "b": {
+          "tipo": "vignetta",
+          "id": "s_incappucciati"
+        },
+        "c": {
+          "tipo": "vignetta",
+          "id": "s_custode"
+        },
+        "d": {
+          "tipo": "vignetta",
+          "id": "s_velo_caduta"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.1,
+          "testo": {
+            "it": "*UNO TRADISCE*",
+            "en": "*UNO TRADISCE*"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "b",
+          "da": 0,
+          "durata": 1.2,
+          "testo": {
+            "it": "4 eroi, un tavolo",
+            "en": "4 eroi, un tavolo"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "c",
+          "da": 0,
+          "durata": 1.4,
+          "testo": {
+            "it": "uno è già Villain",
+            "en": "uno è già Villain"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "d",
+          "da": 0,
+          "durata": 1.3,
+          "testo": {
+            "it": "1, 2, 3 o 4? 👇",
+            "en": "1, 2, 3 o 4? 👇"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "CHI DIVENTERÀ VILLAIN?",
+          "en": "CHI DIVENTERÀ VILLAIN?"
+        }
+      },
+      "durata_fine": 1.6,
+      "didascalia": {
+        "it": "Quattro eroi allo stesso tavolo. Uno è già Villain. Chi? 1, 2, 3 o 4 👇",
+        "en": "Quattro eroi allo stesso tavolo. Uno è già Villain. Chi? 1, 2, 3 o 4 👇"
+      },
+      "hashtag": [
+        "domanda",
+        "lore",
+        "villain"
+      ],
+      "aggancio": "risucchio",
+      "durata_min": 1.2
+    },
+    {
+      "id": "tt_ultima_scelta",
+      "formato": "TikTok: interattivo",
+      "tema": "villain",
+      "titolo": {
+        "it": "L'ultima scelta",
+        "en": "L'ultima scelta"
+      },
+      "musica": "storia_tensione.mp3",
+      "musica_da": 20,
+      "riprese": {
+        "a": {
+          "tipo": "vignetta",
+          "id": "s_esplosione"
+        },
+        "b": {
+          "tipo": "vignetta",
+          "id": "s_alba"
+        },
+        "c": {
+          "tipo": "vignetta",
+          "id": "s_statua"
+        },
+        "d": {
+          "tipo": "vignetta",
+          "id": "s_velo_finale"
+        }
+      },
+      "inquadrature": [
+        {
+          "ripresa": "a",
+          "da": 0,
+          "durata": 1.2,
+          "testo": {
+            "it": "*L'ULTIMA SCELTA*",
+            "en": "*L'ULTIMA SCELTA*"
+          },
+          "stile": "grande"
+        },
+        {
+          "ripresa": "b",
+          "da": 0,
+          "durata": 1.2,
+          "testo": {
+            "it": "fermi la Stella",
+            "en": "fermi la Stella"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "c",
+          "da": 0,
+          "durata": 1.3,
+          "testo": {
+            "it": "ma perdi un amico",
+            "en": "ma perdi un amico"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        },
+        {
+          "ripresa": "d",
+          "da": 0,
+          "durata": 1.2,
+          "testo": {
+            "it": "LO FARESTI? 👇",
+            "en": "LO FARESTI? 👇"
+          },
+          "stile": "grande",
+          "transizione": "flash"
+        }
+      ],
+      "chiusura": {
+        "sopra": {
+          "it": "Monomythos · gioco di carte gratis · link in bio",
+          "en": "Monomythos · gioco di carte gratis · link in bio"
+        },
+        "invito": {
+          "it": "CHI DIVENTERÀ VILLAIN?",
+          "en": "CHI DIVENTERÀ VILLAIN?"
+        }
+      },
+      "durata_fine": 1.6,
+      "didascalia": {
+        "it": "Puoi fermare la Stella della Follia, ma perdi un amico. Lo faresti? 👇",
+        "en": "Puoi fermare la Stella della Follia, ma perdi un amico. Lo faresti? 👇"
+      },
+      "hashtag": [
+        "domanda",
+        "lore",
+        "villain"
+      ],
+      "aggancio": "risucchio",
+      "durata_min": 1.2
     }
   ]
 }
