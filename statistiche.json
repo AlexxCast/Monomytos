@@ -1,23 +1,33 @@
 {
- "aggiornato": "2026-12-20T12:27:44.693Z",
+ "aggiornato": "2026-12-20T21:42:22.280Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 6,
-    "views": 5695,
-    "video": 41,
+    "views": 5696,
+    "video": 42,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "ND46Sh2LaQ8",
+     "titolo": "Paghi tu o paga lui? (2) #Shorts",
+     "data": "2026-12-20T18:00:27Z",
+     "link": "https://youtube.com/shorts/ND46Sh2LaQ8",
+     "privato": false,
+     "views": 41,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "HGCYHIVPbX0",
      "titolo": "Ti proteggo… o mi proteggi tu #Shorts",
      "data": "2026-12-20T12:00:27Z",
      "link": "https://youtube.com/shorts/HGCYHIVPbX0",
      "privato": false,
-     "views": 0,
+     "views": 43,
      "likes": 0,
      "commenti": 0
     },
@@ -250,20 +260,10 @@
      "views": 9,
      "likes": 0,
      "commenti": 0
-    },
-    {
-     "id": "gliJqAATZZw",
-     "titolo": "Cosa c'è nell'Alveare? #Shorts",
-     "data": "2026-11-22T18:00:29Z",
-     "link": "https://youtube.com/shorts/gliJqAATZZw",
-     "privato": false,
-     "views": 28,
-     "likes": 0,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 2160,
+    "views": 2216,
     "likes": 16,
     "commenti": 0,
     "condivisioni": 0
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 113,
     "video": 20,
-    "link": "https://vm.tiktok.com/ZN8VNaSvU/"
+    "link": "https://vm.tiktok.com/ZN8VjC3mN/"
    },
    "video": [
     {
@@ -485,11 +485,21 @@
    "stato": "ok",
    "account": {
     "nome": "monomythos.bsky.social",
-    "follower": 2,
-    "video": 41,
+    "follower": 3,
+    "video": 42,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n545iojda62p",
+     "titolo": "Scatto Rubato: da Eroe paghi con la tua vita, da Villain fai pagare un alleato. Tu chi sar",
+     "data": "2026-12-20T13:39:04.243Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n545iojda62p",
+     "views": 0,
+     "likes": 2,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n4zmogsvl62r",
      "titolo": "Scudo Infrangibile: da Eroe prendi il colpo al posto di un alleato, da Villain lo afferri ",
@@ -779,23 +789,13 @@
      "likes": 2,
      "commenti": 0,
      "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n2jknluehw22",
-     "titolo": "Archivio segreto #3 — il Culto del Velo. Nessun capo, solo una voce nei sogni. 🕯️",
-     "data": "2026-11-17T17:23:29.751Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2jknluehw22",
-     "views": 0,
-     "likes": 3,
-     "commenti": 0,
-     "condivisioni": 2
     }
    ],
    "totali": {
     "views": 0,
-    "likes": 41,
+    "likes": 40,
     "commenti": 0,
-    "condivisioni": 29
+    "condivisioni": 28
    }
   },
   "telegram": {
