@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-20_ig_argo.mp4",
   "creato": "2026-12-20T12:42:10.996Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-20T13:42:10.995Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-20T13:42:10.995Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:50626066051-tiktok",
