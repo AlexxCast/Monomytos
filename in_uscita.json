@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:50837991983-tiktok",
+  "titolo": "tt_diario_1",
+  "piattaforme": [
+   "tiktok"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-21_tt_diario_1.mp4",
+  "creato": "2026-12-21T15:49:45.395Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-21T16:49:45.394Z"
+ },
+ {
   "id": "video:50837991983-youtube",
   "titolo": "yt_gioco_traditore",
   "piattaforme": [
@@ -1217,23 +1228,6 @@
    "instagram": {
     "esito": "saltata",
     "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
-   }
-  }
- },
- {
-  "id": "video:46289104102-tiktok",
-  "titolo": "tt_tradiresti",
-  "piattaforme": [
-   "tiktok"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-29_tt_tradiresti.mp4",
-  "creato": "2026-11-29T17:24:17.662Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-29T17:24:17.662Z",
-  "esito": {
-   "tiktok": {
-    "esito": "ok",
-    "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
    }
   }
  }
