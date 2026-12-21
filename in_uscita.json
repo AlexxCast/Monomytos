@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:50837991983-youtube",
+  "titolo": "yt_gioco_traditore",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-21_yt_gioco_traditore.mp4",
+  "creato": "2026-12-21T15:48:42.573Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-21T16:48:42.573Z"
+ },
+ {
   "id": "video:50626066051-instagram",
   "titolo": "ig_argo",
   "piattaforme": [
@@ -1221,35 +1234,6 @@
    "tiktok": {
     "esito": "ok",
     "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
-   }
-  }
- },
- {
-  "id": "video:46289104102-youtube",
-  "titolo": "yt_alba",
-  "piattaforme": [
-   "youtube",
-   "bluesky",
-   "telegram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-11-29_yt_alba.mp4",
-  "creato": "2026-11-29T17:22:37.258Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-11-29T17:22:37.258Z",
-  "esito": {
-   "youtube": {
-    "esito": "ok",
-    "link": "https://youtube.com/shorts/4qBRKQ-X3Jc",
-    "stato": "private",
-    "esce_alle": "2026-11-30T12:00:00Z"
-   },
-   "bluesky": {
-    "esito": "ok",
-    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3hq7k2sop2z"
-   },
-   "telegram": {
-    "esito": "ok",
-    "id": 27
    }
   }
  }
