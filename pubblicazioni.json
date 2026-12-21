@@ -2,6 +2,22 @@
  {
   "id": "tt_diario_1",
   "lingua": "it",
+  "data": "2026-12-21T16:51:57.234Z",
+  "prova": false,
+  "didascalia_instagram": "Sto creando un gioco di carte da solo. Diario #1: dallo schizzo a mano alla carta di Aegis d'Acciaio. Il prossimo personaggio lo vuoi Eroe o Villain? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-21_tt_diario_1.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/50837991983"
+ },
+ {
+  "id": "tt_diario_1",
+  "lingua": "it",
   "data": "2026-12-21T16:50:03.818Z",
   "prova": false,
   "didascalia_instagram": "Sto creando un gioco di carte da solo. Diario #1: dallo schizzo a mano alla carta di Aegis d'Acciaio. Il prossimo personaggio lo vuoi Eroe o Villain? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
