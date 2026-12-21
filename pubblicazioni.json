@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_gioco_traditore",
+  "lingua": "it",
+  "data": "2026-12-21T16:49:05.109Z",
+  "prova": false,
+  "didascalia_instagram": "In Monomythos se accumuli troppo Trauma diventi il Villain e giochi contro la tua squadra. Ti è mai successo con gli amici? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/Qfc1mv-Zpmg",
+    "stato": "private",
+    "esce_alle": "2026-12-22T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n56ylqviee2n"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 46
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-21_yt_gioco_traditore.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/50837991983"
+ },
+ {
   "id": "ig_argo",
   "lingua": "it",
   "data": "2026-12-20T13:42:31.432Z",
