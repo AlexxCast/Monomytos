@@ -18,8 +18,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-21_tt_diario_1.mp4",
   "creato": "2026-12-21T15:49:45.395Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-21T16:49:45.394Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-21T16:49:45.394Z",
+  "esito": {
+   "tiktok": {
+    "esito": "ok",
+    "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
+   }
+  }
  },
  {
   "id": "video:50837991983-youtube",
