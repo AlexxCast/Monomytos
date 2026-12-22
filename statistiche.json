@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T14:11:35.544Z",
+ "aggiornato": "2026-12-22T23:12:58.806Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
@@ -7,17 +7,27 @@
     "nome": "Monomythos Card Game",
     "follower": 6,
     "views": 5779,
-    "video": 43,
+    "video": 44,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "sydv2ajFCI8",
+     "titolo": "Prendi la sua parte? #Shorts",
+     "data": "2026-12-22T18:00:31Z",
+     "link": "https://youtube.com/shorts/sydv2ajFCI8",
+     "privato": false,
+     "views": 48,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "Qfc1mv-Zpmg",
      "titolo": "Squadra o tradimento? #Shorts",
      "data": "2026-12-22T12:00:18Z",
      "link": "https://youtube.com/shorts/Qfc1mv-Zpmg",
      "privato": false,
-     "views": 0,
+     "views": 27,
      "likes": 0,
      "commenti": 0
     },
@@ -250,21 +260,11 @@
      "views": 150,
      "likes": 6,
      "commenti": 0
-    },
-    {
-     "id": "7jYtAypMoyw",
-     "titolo": "La carta che cambia faccia #Shorts",
-     "data": "2026-11-25T12:00:08Z",
-     "link": "https://youtube.com/shorts/7jYtAypMoyw",
-     "privato": false,
-     "views": 714,
-     "likes": 4,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 2206,
-    "likes": 16,
+    "views": 1567,
+    "likes": 12,
     "commenti": 0,
     "condivisioni": 0
    }
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 113,
     "video": 20,
-    "link": "https://vm.tiktok.com/ZN8VbJP71/"
+    "link": "https://vm.tiktok.com/ZN8Vnd3MS/"
    },
    "video": [
     {
@@ -486,10 +486,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 3,
-    "video": 43,
+    "video": 44,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n5beayvx2r2l",
+     "titolo": "Voltafaccia: da Eroe ti prendi anche la parte di un alleato, da Villain gli giri la tua. S",
+     "data": "2026-12-22T15:23:21.445Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5beayvx2r2l",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n56ylqviee2n",
      "titolo": "In Monomythos se accumuli troppo Trauma diventi il Villain e giochi contro la tua squadra.",
@@ -779,21 +789,11 @@
      "likes": 2,
      "commenti": 0,
      "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n2olls2idz2t",
-     "titolo": "Archivio segreto #4 — i droni cinetici. Dall'Eclissi non proteggono: contano. 🤖",
-     "data": "2026-11-19T17:23:41.563Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2olls2idz2t",
-     "views": 0,
-     "likes": 2,
-     "commenti": 0,
-     "condivisioni": 1
     }
    ],
    "totali": {
     "views": 0,
-    "likes": 39,
+    "likes": 38,
     "commenti": 0,
     "condivisioni": 28
    }
