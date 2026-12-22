@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T15:35:45.760Z",
+ "aggiornato": "2026-12-22T00:42:34.312Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
@@ -11,6 +11,16 @@
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "Qfc1mv-Zpmg",
+     "titolo": "Squadra o tradimento? #Shorts",
+     "data": "2026-12-21T16:49:05Z",
+     "link": "https://youtube.com/shorts/Qfc1mv-Zpmg",
+     "privato": true,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "ND46Sh2LaQ8",
      "titolo": "Paghi tu o paga lui? (2) #Shorts",
@@ -27,7 +37,7 @@
      "data": "2026-12-20T12:00:27Z",
      "link": "https://youtube.com/shorts/HGCYHIVPbX0",
      "privato": false,
-     "views": 43,
+     "views": 41,
      "likes": 0,
      "commenti": 0
     },
@@ -47,7 +57,7 @@
      "data": "2026-12-18T12:00:10Z",
      "link": "https://youtube.com/shorts/A9raU4Zn6P8",
      "privato": false,
-     "views": 221,
+     "views": 222,
      "likes": 2,
      "commenti": 0
     },
@@ -250,20 +260,10 @@
      "views": 714,
      "likes": 4,
      "commenti": 0
-    },
-    {
-     "id": "OJVoc1Z5D9c",
-     "titolo": "Archivio segreto #6: la Cisterna #Shorts",
-     "data": "2026-11-24T00:00:25Z",
-     "link": "https://youtube.com/shorts/OJVoc1Z5D9c",
-     "privato": false,
-     "views": 9,
-     "likes": 0,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 2216,
+    "views": 2206,
     "likes": 16,
     "commenti": 0,
     "condivisioni": 0
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 113,
     "video": 20,
-    "link": "https://vm.tiktok.com/ZN8VypUoh/"
+    "link": "https://vm.tiktok.com/ZN8VuYsmW/"
    },
    "video": [
     {
@@ -304,7 +304,7 @@
      "titolo": "Il Viadotto di Ataca: chi lo attraversa torna più vecchio. Tu lo faresti? 🌉 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-27T17:34:46.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7712906046943137057?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 712,
+     "views": 713,
      "likes": 5,
      "commenti": 0,
      "condivisioni": 0
@@ -334,7 +334,7 @@
      "titolo": "Ad Ataca prima o poi tutti scelgono. Salvi la città o salvi te stesso? Eroe o Villain? 👇 👉 Segui la pagina per il prossimo segreto di Ataca 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-22T18:43:41.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7711068387966864673?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 756,
+     "views": 757,
      "likes": 8,
      "commenti": 0,
      "condivisioni": 0
@@ -434,7 +434,7 @@
      "titolo": "Ad Ataca è comparsa la Stella della Follia. Chi la fissa troppo a lungo passa dalla parte del Velo. Tu ce la faresti a non guardarla? 👁️ 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. #monomythos #cardgame #indiegame #giochidicarte #gamedev",
      "data": "2026-11-08T17:27:38.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7705853589348044065?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 245,
+     "views": 246,
      "likes": 10,
      "commenti": 0,
      "condivisioni": 0
@@ -454,7 +454,7 @@
      "titolo": "Ad Ataca è comparsa la Stella della Follia. Chi la fissa cambia lato. Tu resisti? 👁️ 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. Link in bio 👆 #monomythos #cardgame #indiegame #giochidicarte #gamedev ",
      "data": "2026-11-06T18:14:47.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7705123584242371873?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 893,
+     "views": 894,
      "likes": 10,
      "commenti": 1,
      "condivisioni": 0
@@ -471,7 +471,7 @@
     }
    ],
    "totali": {
-    "views": 8363,
+    "views": 8367,
     "likes": 113,
     "commenti": 1,
     "condivisioni": 1
@@ -486,10 +486,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 3,
-    "video": 42,
+    "video": 43,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n56ylqviee2n",
+     "titolo": "In Monomythos se accumuli troppo Trauma diventi il Villain e giochi contro la tua squadra.",
+     "data": "2026-12-21T16:49:17.749Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n56ylqviee2n",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n545iojda62p",
      "titolo": "Scatto Rubato: da Eroe paghi con la tua vita, da Villain fai pagare un alleato. Tu chi sar",
@@ -779,21 +789,11 @@
      "likes": 2,
      "commenti": 0,
      "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n2m34ubxea2v",
-     "titolo": "L'Araldo arriva prima di ogni catastrofe di Ataca. Non combatte: annuncia. 📯",
-     "data": "2026-11-18T17:23:41.348Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2m34ubxea2v",
-     "views": 0,
-     "likes": 2,
-     "commenti": 0,
-     "condivisioni": 1
     }
    ],
    "totali": {
     "views": 0,
-    "likes": 40,
+    "likes": 39,
     "commenti": 0,
     "condivisioni": 28
    }
