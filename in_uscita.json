@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:51080846268-youtube",
+  "titolo": "yt_carta_voltafaccia",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-22_yt_carta_voltafaccia.mp4",
+  "creato": "2026-12-22T14:22:46.883Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-22T15:22:46.883Z"
+ },
+ {
   "id": "video:50837991983-instagram",
   "titolo": "tt_diario_1",
   "piattaforme": [
@@ -1221,35 +1234,6 @@
    "tiktok": {
     "esito": "ok",
     "stato": "PROCESSING_UPLOAD (apri TikTok: il video è nella posta, pubblicalo da lì)"
-   }
-  }
- },
- {
-  "id": "video:46947284117-youtube",
-  "titolo": "yt_carta_scudo_vivente",
-  "piattaforme": [
-   "youtube",
-   "bluesky",
-   "telegram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-02_yt_carta_scudo_vivente.mp4",
-  "creato": "2026-12-02T19:07:34.326Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-12-02T19:07:34.326Z",
-  "esito": {
-   "youtube": {
-    "esito": "ok",
-    "link": "https://youtube.com/shorts/pJ5vbEBPpuw",
-    "stato": "private",
-    "esce_alle": "2026-12-03T18:00:00Z"
-   },
-   "bluesky": {
-    "esito": "ok",
-    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3phhxqam22p"
-   },
-   "telegram": {
-    "esito": "ok",
-    "id": 28
    }
   }
  }
