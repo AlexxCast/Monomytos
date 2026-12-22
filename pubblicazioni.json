@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_carta_voltafaccia",
+  "lingua": "it",
+  "data": "2026-12-22T15:23:08.321Z",
+  "prova": false,
+  "didascalia_instagram": "Voltafaccia: da Eroe ti prendi anche la parte di un alleato, da Villain gli giri la tua. Stessa carta, due scelte. Tu cosa faresti? 🔄\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/sydv2ajFCI8",
+    "stato": "private",
+    "esce_alle": "2026-12-22T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5beayvx2r2l"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 47
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-22_yt_carta_voltafaccia.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/51080846268"
+ },
+ {
   "id": "tt_diario_1",
   "lingua": "it",
   "data": "2026-12-21T16:51:57.234Z",
