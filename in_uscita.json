@@ -18,8 +18,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-23_tt_carta_schermo.mp4",
   "creato": "2026-12-23T14:06:02.766Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-23T15:06:02.766Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-23T15:06:02.766Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:51350578921-youtube",
