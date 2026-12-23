@@ -31,8 +31,24 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-23_yt_gioco_ultimo_punto.mp4",
   "creato": "2026-12-23T14:03:10.762Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-23T15:03:10.762Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-23T15:03:10.762Z",
+  "esito": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/OrP2CVW496c",
+    "stato": "private",
+    "esce_alle": "2026-12-24T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5dtmsishe2o"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 48
+   }
+  }
  },
  {
   "id": "video:51080846268-instagram",
