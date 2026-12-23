@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:51350578921-youtube",
+  "titolo": "yt_gioco_ultimo_punto",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-23_yt_gioco_ultimo_punto.mp4",
+  "creato": "2026-12-23T14:03:10.762Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-23T15:03:10.762Z"
+ },
+ {
   "id": "video:51080846268-instagram",
   "titolo": "tt_scegli_lato",
   "piattaforme": [
@@ -1221,35 +1234,6 @@
    "instagram": {
     "esito": "saltata",
     "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
-   }
-  }
- },
- {
-  "id": "video:47161344682-youtube",
-  "titolo": "yt_archivio_10",
-  "piattaforme": [
-   "youtube",
-   "bluesky",
-   "telegram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-03_yt_archivio_10.mp4",
-  "creato": "2026-12-03T17:22:45.820Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-12-03T17:22:45.819Z",
-  "esito": {
-   "youtube": {
-    "esito": "ok",
-    "link": "https://youtube.com/shorts/ntmUhZeeV94",
-    "stato": "private",
-    "esce_alle": "2026-12-04T12:00:00Z"
-   },
-   "bluesky": {
-    "esito": "ok",
-    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3rs3fth3m2k"
-   },
-   "telegram": {
-    "esito": "ok",
-    "id": 29
    }
   }
  }
