@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:51600794929-instagram",
+  "titolo": "tt_chi_tradisce_2",
+  "piattaforme": [
+   "instagram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-24_tt_chi_tradisce_2.mp4",
+  "creato": "2026-12-24T14:10:15.477Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-24T15:10:15.476Z"
+ },
+ {
   "id": "video:51600794929-tiktok",
   "titolo": "tt_chi_tradisce_2",
   "piattaforme": [
@@ -1217,23 +1228,6 @@
    "telegram": {
     "esito": "ok",
     "id": 31
-   }
-  }
- },
- {
-  "id": "video:47360630284-instagram",
-  "titolo": "ig_carta_passo",
-  "piattaforme": [
-   "instagram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-04_ig_carta_passo.mp4",
-  "creato": "2026-12-04T15:08:42.644Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-12-04T16:08:42.643Z",
-  "esito": {
-   "instagram": {
-    "esito": "saltata",
-    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
    }
   }
  }
