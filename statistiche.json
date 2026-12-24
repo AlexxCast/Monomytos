@@ -1,22 +1,22 @@
 {
- "aggiornato": "2026-12-24T06:15:18.033Z",
+ "aggiornato": "2026-12-24T14:00:13.396Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 6,
-    "views": 5856,
-    "video": 44,
+    "views": 5855,
+    "video": 45,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
     {
      "id": "OrP2CVW496c",
      "titolo": "Vinci o perdi tutto? #Shorts",
-     "data": "2026-12-23T15:03:30Z",
+     "data": "2026-12-24T12:00:20Z",
      "link": "https://youtube.com/shorts/OrP2CVW496c",
-     "privato": true,
+     "privato": false,
      "views": 0,
      "likes": 0,
      "commenti": 0
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 113,
     "video": 20,
-    "link": "https://vm.tiktok.com/ZN8q8wVfW/"
+    "link": "https://vm.tiktok.com/ZN8q6NL7x/"
    },
    "video": [
     {
@@ -799,8 +799,19 @@
    }
   },
   "telegram": {
-   "stato": "errore",
-   "nota": "fetch failed"
+   "stato": "ok",
+   "account": {
+    "nome": "Monomythosgame",
+    "follower": 2,
+    "link": "https://t.me/Monomythosgame"
+   },
+   "video": [],
+   "totali": {
+    "views": 0,
+    "likes": 0,
+    "commenti": 0,
+    "condivisioni": 0
+   }
   }
  }
 }
