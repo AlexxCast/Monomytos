@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T14:00:13.396Z",
+ "aggiornato": "2026-12-24T23:00:18.921Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
@@ -12,12 +12,22 @@
    },
    "video": [
     {
+     "id": "IvniLQfPlDo",
+     "titolo": "Metà a te, metà a lui #Shorts",
+     "data": "2026-12-24T18:00:25Z",
+     "link": "https://youtube.com/shorts/IvniLQfPlDo",
+     "privato": false,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
+    {
      "id": "OrP2CVW496c",
      "titolo": "Vinci o perdi tutto? #Shorts",
      "data": "2026-12-24T12:00:20Z",
      "link": "https://youtube.com/shorts/OrP2CVW496c",
      "privato": false,
-     "views": 0,
+     "views": 30,
      "likes": 0,
      "commenti": 0
     },
@@ -217,7 +227,7 @@
      "data": "2026-12-04T12:00:27Z",
      "link": "https://youtube.com/shorts/ntmUhZeeV94",
      "privato": false,
-     "views": 79,
+     "views": 80,
      "likes": 2,
      "commenti": 0
     },
@@ -250,20 +260,10 @@
      "views": 84,
      "likes": 0,
      "commenti": 0
-    },
-    {
-     "id": "YKXHe_0JyaY",
-     "titolo": "Perché nessuno attraversa il Viadotto #Shorts",
-     "data": "2026-11-27T00:00:38Z",
-     "link": "https://youtube.com/shorts/YKXHe_0JyaY",
-     "privato": false,
-     "views": 83,
-     "likes": 0,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 1417,
+    "views": 1365,
     "likes": 6,
     "commenti": 0,
     "condivisioni": 0
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 113,
     "video": 20,
-    "link": "https://vm.tiktok.com/ZN8q6NL7x/"
+    "link": "https://vm.tiktok.com/ZN8qkCLqM/"
    },
    "video": [
     {
@@ -486,10 +486,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 3,
-    "video": 45,
+    "video": 46,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n5gec3vhuo2c",
+     "titolo": "Rete di Sicurezza: da Eroe dividi il danno con un alleato, da Villain glielo passi tutto. ",
+     "data": "2026-12-24T15:07:16.953Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5gec3vhuo2c",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n5dtmsishe2o",
      "titolo": "Ultimo atto, manca un punto. Tu quale carta avresti giocato? 👇",
@@ -775,16 +785,6 @@
      "titolo": "L'Alveare di ARGO costruisce droni. Ogni notte ne esce uno in più del previsto. 🐝",
      "data": "2026-11-22T17:22:59.645Z",
      "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2w4xcrbls2s",
-     "views": 0,
-     "likes": 1,
-     "commenti": 0,
-     "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n2tmilab2d2a",
-     "titolo": "Archivio segreto #5 — l'Eco Senza Nome. Ripete le ultime parole degli eroi caduti. 🌫️",
-     "data": "2026-11-21T17:23:06.249Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2tmilab2d2a",
      "views": 0,
      "likes": 1,
      "commenti": 0,
