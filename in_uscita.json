@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-24_tt_chi_tradisce_2.mp4",
   "creato": "2026-12-24T14:10:15.477Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-24T15:10:15.476Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-24T15:10:15.476Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:51600794929-tiktok",
