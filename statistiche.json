@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T23:04:38.560Z",
+ "aggiornato": "2026-12-24T06:15:18.033Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 113,
     "video": 20,
-    "link": "https://vm.tiktok.com/ZN8qRbMuq/"
+    "link": "https://vm.tiktok.com/ZN8q8wVfW/"
    },
    "video": [
     {
@@ -799,19 +799,8 @@
    }
   },
   "telegram": {
-   "stato": "ok",
-   "account": {
-    "nome": "Monomythosgame",
-    "follower": 2,
-    "link": "https://t.me/Monomythosgame"
-   },
-   "video": [],
-   "totali": {
-    "views": 0,
-    "likes": 0,
-    "commenti": 0,
-    "condivisioni": 0
-   }
+   "stato": "errore",
+   "nota": "fetch failed"
   }
  }
 }
