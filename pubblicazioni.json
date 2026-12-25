@@ -2,6 +2,22 @@
  {
   "id": "tt_ultima_scelta",
   "lingua": "it",
+  "data": "2026-12-25T15:25:33.914Z",
+  "prova": false,
+  "didascalia_instagram": "Puoi fermare la Stella della Follia, ma perdi un amico. Lo faresti? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-25_tt_ultima_scelta.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/51796449682"
+ },
+ {
+  "id": "tt_ultima_scelta",
+  "lingua": "it",
   "data": "2026-12-25T15:05:45.181Z",
   "prova": false,
   "didascalia_instagram": "Puoi fermare la Stella della Follia, ma perdi un amico. Lo faresti? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
