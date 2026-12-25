@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T13:56:55.257Z",
+ "aggiornato": "2026-12-25T22:59:47.532Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
@@ -11,6 +11,16 @@
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "ZPh-fToxeX8",
+     "titolo": "Scarti o resisti? #Shorts",
+     "data": "2026-12-25T15:03:47Z",
+     "link": "https://youtube.com/shorts/ZPh-fToxeX8",
+     "privato": true,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "IvniLQfPlDo",
      "titolo": "Metà a te, metà a lui #Shorts",
@@ -250,20 +260,10 @@
      "views": 51,
      "likes": 0,
      "commenti": 0
-    },
-    {
-     "id": "Dlj3hhVpels",
-     "titolo": "Paghi tu o paga lui? #Shorts",
-     "data": "2026-11-28T12:00:17Z",
-     "link": "https://youtube.com/shorts/Dlj3hhVpels",
-     "privato": false,
-     "views": 84,
-     "likes": 0,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 1365,
+    "views": 1281,
     "likes": 6,
     "commenti": 0,
     "condivisioni": 0
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 113,
     "video": 20,
-    "link": "https://vm.tiktok.com/ZN8qD1Jmu/"
+    "link": "https://vm.tiktok.com/ZN8qfWPYA/"
    },
    "video": [
     {
@@ -486,10 +486,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 3,
-    "video": 46,
+    "video": 47,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n5iulbfdwm2c",
+     "titolo": "La Parata in Monomythos: più carte scarti, meno danni prendi. Ma il turno dopo? Tu quante ",
+     "data": "2026-12-25T15:04:03.944Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5iulbfdwm2c",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n5gec3vhuo2c",
      "titolo": "Rete di Sicurezza: da Eroe dividi il danno con un alleato, da Villain glielo passi tutto. ",
@@ -777,16 +787,6 @@
      "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2ynftsiuu22",
      "views": 0,
      "likes": 3,
-     "commenti": 0,
-     "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n2w4xcrbls2s",
-     "titolo": "L'Alveare di ARGO costruisce droni. Ogni notte ne esce uno in più del previsto. 🐝",
-     "data": "2026-11-22T17:22:59.645Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2w4xcrbls2s",
-     "views": 0,
-     "likes": 1,
      "commenti": 0,
      "condivisioni": 1
     }
