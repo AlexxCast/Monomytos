@@ -31,8 +31,24 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-25_yt_gioco_parata.mp4",
   "creato": "2026-12-25T14:03:26.407Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-25T15:03:26.406Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-25T15:03:26.406Z",
+  "esito": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/ZPh-fToxeX8",
+    "stato": "private",
+    "esce_alle": "2026-12-26T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5iulbfdwm2c"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 50
+   }
+  }
  },
  {
   "id": "video:51600794929-instagram",
