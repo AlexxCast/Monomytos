@@ -2,6 +2,22 @@
  {
   "id": "tt_mietitore",
   "lingua": "it",
+  "data": "2026-12-26T14:32:11.746Z",
+  "prova": false,
+  "didascalia_instagram": "Il Mietitore cammina sotto la pioggia di Ataca. Chi lo vede non arriva all'alba. L'hai visto? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-26_tt_mietitore.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/51954278198"
+ },
+ {
+  "id": "tt_mietitore",
+  "lingua": "it",
   "data": "2026-12-26T14:30:24.413Z",
   "prova": false,
   "didascalia_instagram": "Il Mietitore cammina sotto la pioggia di Ataca. Chi lo vede non arriva all'alba. L'hai visto? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
