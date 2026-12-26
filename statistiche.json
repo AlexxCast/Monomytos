@@ -1,23 +1,33 @@
 {
- "aggiornato": "2026-12-26T13:16:38.447Z",
+ "aggiornato": "2026-12-26T21:56:42.245Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 6,
-    "views": 5886,
-    "video": 47,
+    "views": 5887,
+    "video": 48,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "QcD44GpeuG4",
+     "titolo": "Leggi la sua mano #Shorts",
+     "data": "2026-12-26T18:00:07Z",
+     "link": "https://youtube.com/shorts/QcD44GpeuG4",
+     "privato": false,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "ZPh-fToxeX8",
      "titolo": "Scarti o resisti? #Shorts",
      "data": "2026-12-26T12:00:07Z",
      "link": "https://youtube.com/shorts/ZPh-fToxeX8",
      "privato": false,
-     "views": 3,
+     "views": 25,
      "likes": 0,
      "commenti": 0
     },
@@ -37,7 +47,7 @@
      "data": "2026-12-24T12:00:20Z",
      "link": "https://youtube.com/shorts/OrP2CVW496c",
      "privato": false,
-     "views": 30,
+     "views": 31,
      "likes": 0,
      "commenti": 0
     },
@@ -250,20 +260,10 @@
      "views": 58,
      "likes": 0,
      "commenti": 0
-    },
-    {
-     "id": "4qBRKQ-X3Jc",
-     "titolo": "L'ultima alba di Ataca #Shorts",
-     "data": "2026-11-30T12:00:35Z",
-     "link": "https://youtube.com/shorts/4qBRKQ-X3Jc",
-     "privato": false,
-     "views": 51,
-     "likes": 0,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 1284,
+    "views": 1256,
     "likes": 6,
     "commenti": 0,
     "condivisioni": 0
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 113,
     "video": 20,
-    "link": "https://vm.tiktok.com/ZN8qmL5YT/"
+    "link": "https://vm.tiktok.com/ZN8qx8m8G/"
    },
    "video": [
     {
@@ -486,10 +486,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 3,
-    "video": 47,
+    "video": 48,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n5ld3fdxa726",
+     "titolo": "Visione Proibita: guardi la mano di un alleato. Da Eroe lo aiuti, da Villain scegli tu cos",
+     "data": "2026-12-26T14:28:56.948Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5ld3fdxa726",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n5iulbfdwm2c",
      "titolo": "La Parata in Monomythos: più carte scarti, meno danni prendi. Ma il turno dopo? Tu quante ",
@@ -779,21 +789,11 @@
      "likes": 2,
      "commenti": 0,
      "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n2ynftsiuu22",
-     "titolo": "Archivio segreto #6 — la Cisterna di Ataca. Chi beve la sua acqua nera non dorme più. 💧",
-     "data": "2026-11-23T17:22:46.648Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n2ynftsiuu22",
-     "views": 0,
-     "likes": 3,
-     "commenti": 0,
-     "condivisioni": 1
     }
    ],
    "totali": {
     "views": 0,
-    "likes": 37,
+    "likes": 35,
     "commenti": 0,
     "condivisioni": 28
    }
