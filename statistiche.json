@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T06:01:32.440Z",
+ "aggiornato": "2026-12-26T13:16:38.447Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
@@ -7,17 +7,17 @@
     "nome": "Monomythos Card Game",
     "follower": 6,
     "views": 5886,
-    "video": 46,
+    "video": 47,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
     {
      "id": "ZPh-fToxeX8",
      "titolo": "Scarti o resisti? #Shorts",
-     "data": "2026-12-25T15:03:47Z",
+     "data": "2026-12-26T12:00:07Z",
      "link": "https://youtube.com/shorts/ZPh-fToxeX8",
-     "privato": true,
-     "views": 0,
+     "privato": false,
+     "views": 3,
      "likes": 0,
      "commenti": 0
     },
@@ -263,7 +263,7 @@
     }
    ],
    "totali": {
-    "views": 1281,
+    "views": 1284,
     "likes": 6,
     "commenti": 0,
     "condivisioni": 0
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 113,
     "video": 20,
-    "link": "https://vm.tiktok.com/ZN8qPp5Kt/"
+    "link": "https://vm.tiktok.com/ZN8qmL5YT/"
    },
    "video": [
     {
