@@ -31,8 +31,24 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-26_yt_carta_visione.mp4",
   "creato": "2026-12-26T13:28:23.167Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-26T14:28:23.167Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-26T14:28:23.167Z",
+  "esito": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/QcD44GpeuG4",
+    "stato": "private",
+    "esce_alle": "2026-12-26T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5ld3fdxa726"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 51
+   }
+  }
  },
  {
   "id": "video:51796449682-instagram",
