@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:52116772332-tiktok",
+  "titolo": "tt_traditore",
+  "piattaforme": [
+   "tiktok"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-27_tt_traditore.mp4",
+  "creato": "2026-12-27T13:41:07.630Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-27T14:41:07.630Z"
+ },
+ {
   "id": "video:52116772332-youtube",
   "titolo": "yt_gioco_traditore_2",
   "piattaforme": [
@@ -1235,23 +1246,6 @@
    "telegram": {
     "esito": "ok",
     "id": 32
-   }
-  }
- },
- {
-  "id": "video:47877632663-instagram",
-  "titolo": "ig_carta_rete",
-  "piattaforme": [
-   "instagram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-07_ig_carta_rete.mp4",
-  "creato": "2026-12-07T17:25:25.529Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-12-07T17:25:25.528Z",
-  "esito": {
-   "instagram": {
-    "esito": "saltata",
-    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
    }
   }
  }
