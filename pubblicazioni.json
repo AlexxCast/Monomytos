@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_gioco_traditore_2",
+  "lingua": "it",
+  "data": "2026-12-27T14:39:33.655Z",
+  "prova": false,
+  "didascalia_instagram": "Il Trauma sale piano piano, poi ti spezza e diventi il Villain della tua squadra. Resisteresti? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/AFp6pMmkeRk",
+    "stato": "private",
+    "esce_alle": "2026-12-28T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5nu5oaavm2e"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 52
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-27_yt_gioco_traditore_2.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/52116772332"
+ },
+ {
   "id": "tt_diario_2",
   "lingua": "it",
   "data": "2026-12-27T09:19:43.358Z",
