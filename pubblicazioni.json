@@ -1,5 +1,33 @@
 [
  {
+  "id": "tt_diario_2",
+  "lingua": "it",
+  "data": "2026-12-27T09:19:43.358Z",
+  "prova": true,
+  "didascalia_instagram": "Sto creando un gioco di carte da solo. Diario #2: lo schizzo a mano di Guardia di Confine, fronte e retro, che diventa carta. Scudo arancio o lama: cosa le cambieresti? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "prova",
+    "nota": "chiavi presenti, nessuna pubblicazione (modalità prova)"
+   },
+   "tiktok": {
+    "esito": "prova",
+    "nota": "chiavi presenti, nessuna pubblicazione (modalità prova)"
+   },
+   "bluesky": {
+    "esito": "prova",
+    "nota": "chiavi presenti, nessuna pubblicazione (modalità prova)"
+   },
+   "telegram": {
+    "esito": "prova",
+    "nota": "chiavi presenti, nessuna pubblicazione (modalità prova)"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-27_tt_diario_2.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/52086857983"
+ },
+ {
   "id": "yt_gioco_amici",
   "lingua": "it",
   "data": "2026-12-27T09:18:16.333Z",
