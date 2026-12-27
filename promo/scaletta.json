@@ -498,6 +498,76 @@
     "tiktok": "tt_traditore",
     "instagram": "tt_traditore"
    }
+  },
+  {
+   "data": "2026-12-28",
+   "copione": "yt_gioco_amici",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_gioco_amici",
+    "tiktok": "tt_diario_2",
+    "instagram": "tt_diario_2"
+   }
+  },
+  {
+   "data": "2026-12-29",
+   "copione": "yt_carta_onore",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_onore",
+    "tiktok": "tt_carta_onore",
+    "instagram": "tt_carta_onore"
+   }
+  },
+  {
+   "data": "2026-12-30",
+   "copione": "yt_gioco_tutto",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_gioco_tutto",
+    "tiktok": "tt_chi_salvi",
+    "instagram": "tt_chi_salvi"
+   }
+  },
+  {
+   "data": "2026-12-31",
+   "copione": "yt_carta_specchio",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_specchio",
+    "tiktok": "tt_mezzanotte",
+    "instagram": "tt_mezzanotte"
+   }
+  },
+  {
+   "data": "2027-01-01",
+   "copione": "yt_gioco_villain_3",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_gioco_villain_3",
+    "tiktok": "tt_anno_nuovo",
+    "instagram": "tt_anno_nuovo"
+   }
+  },
+  {
+   "data": "2027-01-02",
+   "copione": "yt_carta_giuramento",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_giuramento",
+    "tiktok": "tt_carta_specchio",
+    "instagram": "tt_carta_specchio"
+   }
+  },
+  {
+   "data": "2027-01-03",
+   "copione": "yt_carta_fonderia",
+   "formato": "per piattaforma",
+   "per_piattaforma": {
+    "youtube": "yt_carta_fonderia",
+    "tiktok": "tt_carta_giuramento",
+    "instagram": "tt_carta_giuramento"
+   }
   }
  ],
  "vecchia_scaletta_gameplay": [
