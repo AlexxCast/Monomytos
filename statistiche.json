@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T06:47:35.249Z",
+ "aggiornato": "2026-12-28T22:34:12.602Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
@@ -7,17 +7,27 @@
     "nome": "Monomythos Card Game",
     "follower": 6,
     "views": 5919,
-    "video": 48,
+    "video": 49,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
     {
-     "id": "AFp6pMmkeRk",
-     "titolo": "Resisti o diventi Villain? #Shorts",
-     "data": "2026-12-27T14:39:33Z",
-     "link": "https://youtube.com/shorts/AFp6pMmkeRk",
+     "id": "TFybDwU3Yt8",
+     "titolo": "Amici o nemici? #Shorts",
+     "data": "2026-12-28T17:59:12Z",
+     "link": "https://youtube.com/shorts/TFybDwU3Yt8",
      "privato": true,
      "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
+    {
+     "id": "AFp6pMmkeRk",
+     "titolo": "Resisti o diventi Villain? #Shorts",
+     "data": "2026-12-28T12:00:04Z",
+     "link": "https://youtube.com/shorts/AFp6pMmkeRk",
+     "privato": false,
+     "views": 18,
      "likes": 0,
      "commenti": 0
     },
@@ -250,21 +260,11 @@
      "views": 84,
      "likes": 0,
      "commenti": 0
-    },
-    {
-     "id": "ntmUhZeeV94",
-     "titolo": "Archivio segreto #10: le Cripte #Shorts",
-     "data": "2026-12-04T12:00:27Z",
-     "link": "https://youtube.com/shorts/ntmUhZeeV94",
-     "privato": false,
-     "views": 80,
-     "likes": 2,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 1205,
-    "likes": 6,
+    "views": 1143,
+    "likes": 4,
     "commenti": 0,
     "condivisioni": 0
    }
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 114,
     "video": 20,
-    "link": "https://vm.tiktok.com/ZN8qgtQH7/"
+    "link": "https://vm.tiktok.com/ZN8qTRHMJ/"
    },
    "video": [
     {
@@ -486,10 +486,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 3,
-    "video": 49,
+    "video": 50,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n5qprlpxr62a",
+     "titolo": "In Monomythos giochi con i tuoi amici contro una Minaccia. Ma se il Trauma sale, uno di vo",
+     "data": "2026-12-28T17:59:25.248Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5qprlpxr62a",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n5nu5oaavm2e",
      "titolo": "Il Trauma sale piano piano, poi ti spezza e diventi il Villain della tua squadra. Resister",
@@ -779,21 +789,11 @@
      "likes": 1,
      "commenti": 0,
      "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n35oiurny52b",
-     "titolo": "Archivio segreto #7 — la statua senza nome di Ataca. Ogni notte guarda chi sta per tradire",
-     "data": "2026-11-25T17:25:40.955Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n35oiurny52b",
-     "views": 0,
-     "likes": 2,
-     "commenti": 0,
-     "condivisioni": 1
     }
    ],
    "totali": {
     "views": 0,
-    "likes": 34,
+    "likes": 33,
     "commenti": 0,
     "condivisioni": 28
    }
