@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:52342078140-instagram",
+  "titolo": "tt_diario_2",
+  "piattaforme": [
+   "instagram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-28_tt_diario_2.mp4",
+  "creato": "2026-12-28T17:02:02.860Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-28T18:02:02.860Z"
+ },
+ {
   "id": "video:52342078140-tiktok",
   "titolo": "tt_diario_2",
   "piattaforme": [
@@ -1217,23 +1228,6 @@
    "telegram": {
     "esito": "ok",
     "id": 34
-   }
-  }
- },
- {
-  "id": "video:48117134651-instagram",
-  "titolo": "ig_traditore",
-  "piattaforme": [
-   "instagram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-08_ig_traditore.mp4",
-  "creato": "2026-12-08T17:25:33.021Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-12-08T17:25:33.020Z",
-  "esito": {
-   "instagram": {
-    "esito": "saltata",
-    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
    }
   }
  }
