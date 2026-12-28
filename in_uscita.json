@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-28_tt_diario_2.mp4",
   "creato": "2026-12-28T17:02:02.860Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-28T18:02:02.860Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-28T18:02:02.860Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:52342078140-tiktok",

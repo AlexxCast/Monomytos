@@ -2,6 +2,22 @@
  {
   "id": "tt_diario_2",
   "lingua": "it",
+  "data": "2026-12-28T18:02:25.570Z",
+  "prova": false,
+  "didascalia_instagram": "Sto creando un gioco di carte da solo. Diario #2: lo schizzo a mano di Guardia di Confine, fronte e retro, che diventa carta. Scudo arancio o lama: cosa le cambieresti? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-28_tt_diario_2.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/52342078140"
+ },
+ {
+  "id": "tt_diario_2",
+  "lingua": "it",
   "data": "2026-12-28T18:00:52.186Z",
   "prova": false,
   "didascalia_instagram": "Sto creando un gioco di carte da solo. Diario #2: lo schizzo a mano di Guardia di Confine, fronte e retro, che diventa carta. Scudo arancio o lama: cosa le cambieresti? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
