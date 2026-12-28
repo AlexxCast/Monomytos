@@ -31,8 +31,24 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-28_yt_gioco_amici.mp4",
   "creato": "2026-12-28T16:58:53.397Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-28T17:58:53.397Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-28T17:58:53.397Z",
+  "esito": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/TFybDwU3Yt8",
+    "stato": "private",
+    "esce_alle": "2026-12-29T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5qprlpxr62a"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 53
+   }
+  }
  },
  {
   "id": "video:52116772332-instagram",

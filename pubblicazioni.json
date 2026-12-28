@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_gioco_amici",
+  "lingua": "it",
+  "data": "2026-12-28T17:59:12.458Z",
+  "prova": false,
+  "didascalia_instagram": "In Monomythos giochi con i tuoi amici contro una Minaccia. Ma se il Trauma sale, uno di voi diventa il Villain. Chi sarebbe nel tuo gruppo? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/TFybDwU3Yt8",
+    "stato": "private",
+    "esce_alle": "2026-12-29T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5qprlpxr62a"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 53
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-28_yt_gioco_amici.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/52342078140"
+ },
+ {
   "id": "tt_traditore",
   "lingua": "it",
   "data": "2026-12-27T14:41:31.441Z",
