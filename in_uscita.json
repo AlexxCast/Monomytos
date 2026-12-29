@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:52549797912-instagram",
+  "titolo": "tt_carta_onore",
+  "piattaforme": [
+   "instagram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-29_tt_carta_onore.mp4",
+  "creato": "2026-12-29T15:18:19.844Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-29T16:18:19.843Z"
+ },
+ {
   "id": "video:52549797912-tiktok",
   "titolo": "tt_carta_onore",
   "piattaforme": [
@@ -1217,23 +1228,6 @@
    "telegram": {
     "esito": "ok",
     "id": 35
-   }
-  }
- },
- {
-  "id": "video:48360507522-instagram",
-  "titolo": "ig_schermi",
-  "piattaforme": [
-   "instagram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-09_ig_schermi.mp4",
-  "creato": "2026-12-09T17:25:47.662Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-12-09T17:25:47.662Z",
-  "esito": {
-   "instagram": {
-    "esito": "saltata",
-    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
    }
   }
  }
