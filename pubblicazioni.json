@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_carta_onore",
+  "lingua": "it",
+  "data": "2026-12-29T16:15:29.832Z",
+  "prova": false,
+  "didascalia_instagram": "Onore Ritrovato: da Eroe ti curi e togli un Trauma, da Villain guadagni punti Villain. Onore o potere? ⚔️\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/1TNqHOSH_Ks",
+    "stato": "private",
+    "esce_alle": "2026-12-30T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5t2h2u2di2n"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 54
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-29_yt_carta_onore.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/52549797912"
+ },
+ {
   "id": "tt_diario_2",
   "lingua": "it",
   "data": "2026-12-28T18:02:25.570Z",
