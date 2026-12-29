@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-29_tt_carta_onore.mp4",
   "creato": "2026-12-29T15:18:19.844Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-29T16:18:19.843Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-29T16:18:19.843Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:52549797912-tiktok",

@@ -2,6 +2,22 @@
  {
   "id": "tt_carta_onore",
   "lingua": "it",
+  "data": "2026-12-29T16:18:38.420Z",
+  "prova": false,
+  "didascalia_instagram": "Onore Ritrovato: da Eroe ti curi, da Villain prendi punti. Onore o potere? Scrivi O o P 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-29_tt_carta_onore.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/52549797912"
+ },
+ {
+  "id": "tt_carta_onore",
+  "lingua": "it",
   "data": "2026-12-29T16:16:58.316Z",
   "prova": false,
   "didascalia_instagram": "Onore Ritrovato: da Eroe ti curi, da Villain prendi punti. Onore o potere? Scrivi O o P 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
