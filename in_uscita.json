@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:52549797912-tiktok",
+  "titolo": "tt_carta_onore",
+  "piattaforme": [
+   "tiktok"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-29_tt_carta_onore.mp4",
+  "creato": "2026-12-29T15:16:34.554Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-29T16:16:34.554Z"
+ },
+ {
   "id": "video:52549797912-youtube",
   "titolo": "yt_carta_onore",
   "piattaforme": [
@@ -1223,23 +1234,6 @@
    "instagram": {
     "esito": "saltata",
     "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
-   }
-  }
- },
- {
-  "id": "video:48360507522-tiktok",
-  "titolo": "tt_schermi",
-  "piattaforme": [
-   "tiktok"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-09_tt_schermi.mp4",
-  "creato": "2026-12-09T17:23:53.386Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-12-09T17:23:53.385Z",
-  "esito": {
-   "tiktok": {
-    "esito": "ok",
-    "stato": "SEND_TO_USER_INBOX (apri TikTok: il video è nella posta, pubblicalo da lì)"
    }
   }
  }
