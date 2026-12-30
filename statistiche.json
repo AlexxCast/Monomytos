@@ -1,16 +1,36 @@
 {
- "aggiornato": "2026-12-30T06:39:09.969Z",
+ "aggiornato": "2026-12-30T19:38:27.021Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 6,
-    "views": 5965,
-    "video": 50,
+    "views": 5970,
+    "video": 52,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "GRvHXKDpUUE",
+     "titolo": "Tutto o niente? #Shorts",
+     "data": "2026-12-30T18:00:34Z",
+     "link": "https://youtube.com/shorts/GRvHXKDpUUE",
+     "privato": false,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
+    {
+     "id": "1TNqHOSH_Ks",
+     "titolo": "Onore o potere? #Shorts",
+     "data": "2026-12-30T12:00:02Z",
+     "link": "https://youtube.com/shorts/1TNqHOSH_Ks",
+     "privato": false,
+     "views": 31,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "TFybDwU3Yt8",
      "titolo": "Amici o nemici? #Shorts",
@@ -18,16 +38,6 @@
      "link": "https://youtube.com/shorts/TFybDwU3Yt8",
      "privato": false,
      "views": 29,
-     "likes": 0,
-     "commenti": 0
-    },
-    {
-     "id": "1TNqHOSH_Ks",
-     "titolo": "Onore o potere? #Shorts",
-     "data": "2026-12-29T16:15:30Z",
-     "link": "https://youtube.com/shorts/1TNqHOSH_Ks",
-     "privato": true,
-     "views": 0,
      "likes": 0,
      "commenti": 0
     },
@@ -250,20 +260,10 @@
      "views": 61,
      "likes": 1,
      "commenti": 0
-    },
-    {
-     "id": "Joka6tlNMqM",
-     "titolo": "Archivio segreto #11: la Falesia #Shorts",
-     "data": "2026-12-06T12:00:14Z",
-     "link": "https://youtube.com/shorts/Joka6tlNMqM",
-     "privato": false,
-     "views": 90,
-     "likes": 0,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 1091,
+    "views": 1032,
     "likes": 4,
     "commenti": 0,
     "condivisioni": 0
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 114,
     "video": 20,
-    "link": "https://vm.tiktok.com/ZN8bMW8Eu/"
+    "link": "https://vm.tiktok.com/YNvWuPJX2/"
    },
    "video": [
     {
@@ -486,10 +486,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 3,
-    "video": 51,
+    "video": 52,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n5vildlphw2l",
+     "titolo": "Ultimo atto, manca un punto e resta una carta. Tu rischiavi tutto o giocavi sicuro? 👇",
+     "data": "2026-12-30T15:33:58.442Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5vildlphw2l",
+     "views": 0,
+     "likes": 0,
+     "commenti": 0,
+     "condivisioni": 0
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n5t2h2u2di2n",
      "titolo": "Onore Ritrovato: da Eroe ti curi e togli un Trauma, da Villain guadagni punti Villain. Ono",
@@ -779,23 +789,13 @@
      "likes": 1,
      "commenti": 0,
      "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n3cpbqjuis2v",
-     "titolo": "Scatto Rubato: da Eroe paghi con la tua vita, da Villain con quella di un alleato. In Mono",
-     "data": "2026-11-27T17:22:53.951Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3cpbqjuis2v",
-     "views": 0,
-     "likes": 1,
-     "commenti": 0,
-     "condivisioni": 1
     }
    ],
    "totali": {
     "views": 0,
-    "likes": 33,
+    "likes": 32,
     "commenti": 0,
-    "condivisioni": 28
+    "condivisioni": 27
    }
   },
   "telegram": {
