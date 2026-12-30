@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:52770685602-tiktok",
+  "titolo": "tt_chi_salvi",
+  "piattaforme": [
+   "tiktok"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-30_tt_chi_salvi.mp4",
+  "creato": "2026-12-30T14:39:17.886Z",
+  "stato": "in_attesa",
+  "esce_alle": "2026-12-30T15:39:17.885Z"
+ },
+ {
   "id": "video:52770685602-instagram",
   "titolo": "tt_chi_salvi",
   "piattaforme": [
@@ -1217,23 +1228,6 @@
    "telegram": {
     "esito": "ok",
     "id": 36
-   }
-  }
- },
- {
-  "id": "video:48602805500-instagram",
-  "titolo": "ig_carta_cinica",
-  "piattaforme": [
-   "instagram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-10_ig_carta_cinica.mp4",
-  "creato": "2026-12-10T17:27:04.300Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-12-10T17:27:04.299Z",
-  "esito": {
-   "instagram": {
-    "esito": "saltata",
-    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
    }
   }
  }
