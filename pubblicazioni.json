@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_gioco_tutto",
+  "lingua": "it",
+  "data": "2026-12-30T15:33:45.162Z",
+  "prova": false,
+  "didascalia_instagram": "Ultimo atto, manca un punto e resta una carta. Tu rischiavi tutto o giocavi sicuro? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/GRvHXKDpUUE",
+    "stato": "private",
+    "esce_alle": "2026-12-30T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5vildlphw2l"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 55
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-30_yt_gioco_tutto.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/52770685602"
+ },
+ {
   "id": "tt_carta_onore",
   "lingua": "it",
   "data": "2026-12-29T16:18:38.420Z",
