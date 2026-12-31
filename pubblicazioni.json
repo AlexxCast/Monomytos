@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_carta_specchio",
+  "lingua": "it",
+  "data": "2026-12-31T15:45:10.506Z",
+  "prova": false,
+  "didascalia_instagram": "Riflesso allo Specchio: da Eroe togli un Trauma e peschi una carta, da Villain guadagni punti Villain. Ti guarderesti o lo romperesti? 🪞\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/qOBFjyDu1c4",
+    "stato": "private",
+    "esce_alle": "2027-01-01T12:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5xzoosbi726"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 56
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-31_yt_carta_specchio.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/52984033019"
+ },
+ {
   "id": "tt_chi_salvi",
   "lingua": "it",
   "data": "2026-12-30T15:39:42.168Z",
