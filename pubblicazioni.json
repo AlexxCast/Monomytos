@@ -2,6 +2,22 @@
  {
   "id": "tt_mezzanotte",
   "lingua": "it",
+  "data": "2026-12-31T15:48:57.570Z",
+  "prova": false,
+  "didascalia_instagram": "Ultima notte dell'anno ad Ataca. Tutti guardano il cielo, ma quella non è una stella. Guardi o scappi? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-31_tt_mezzanotte.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/52984033019"
+ },
+ {
+  "id": "tt_mezzanotte",
+  "lingua": "it",
   "data": "2026-12-31T15:47:18.284Z",
   "prova": false,
   "didascalia_instagram": "Ultima notte dell'anno ad Ataca. Tutti guardano il cielo, ma quella non è una stella. Guardi o scappi? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",

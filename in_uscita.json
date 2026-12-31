@@ -7,8 +7,14 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-31_tt_mezzanotte.mp4",
   "creato": "2026-12-31T14:48:31.302Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2026-12-31T15:48:31.301Z"
+  "stato": "pubblicato",
+  "esce_alle": "2026-12-31T15:48:31.301Z",
+  "esito": {
+   "instagram": {
+    "esito": "saltata",
+    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
+   }
+  }
  },
  {
   "id": "video:52984033019-tiktok",
