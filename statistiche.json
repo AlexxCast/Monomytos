@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-30T19:38:27.021Z",
+ "aggiornato": "2026-12-31T06:34:51.219Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 6,
-    "views": 5970,
+    "views": 6018,
     "video": 52,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
@@ -17,7 +17,7 @@
      "data": "2026-12-30T18:00:34Z",
      "link": "https://youtube.com/shorts/GRvHXKDpUUE",
      "privato": false,
-     "views": 0,
+     "views": 19,
      "likes": 0,
      "commenti": 0
     },
@@ -27,7 +27,7 @@
      "data": "2026-12-30T12:00:02Z",
      "link": "https://youtube.com/shorts/1TNqHOSH_Ks",
      "privato": false,
-     "views": 31,
+     "views": 33,
      "likes": 0,
      "commenti": 0
     },
@@ -263,7 +263,7 @@
     }
    ],
    "totali": {
-    "views": 1032,
+    "views": 1053,
     "likes": 4,
     "commenti": 0,
     "condivisioni": 0
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 114,
     "video": 20,
-    "link": "https://vm.tiktok.com/YNvWuPJX2/"
+    "link": "https://vm.tiktok.com/YNv3YVjVr/"
    },
    "video": [
     {
