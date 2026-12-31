@@ -1,23 +1,33 @@
 {
- "aggiornato": "2026-12-31T06:34:51.219Z",
+ "aggiornato": "2026-12-31T19:55:17.662Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
    "account": {
     "nome": "Monomythos Card Game",
     "follower": 6,
-    "views": 6018,
+    "views": 6021,
     "video": 52,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
+    {
+     "id": "qOBFjyDu1c4",
+     "titolo": "Guardarti o romperlo? #Shorts",
+     "data": "2026-12-31T15:45:10Z",
+     "link": "https://youtube.com/shorts/qOBFjyDu1c4",
+     "privato": true,
+     "views": 0,
+     "likes": 0,
+     "commenti": 0
+    },
     {
      "id": "GRvHXKDpUUE",
      "titolo": "Tutto o niente? #Shorts",
      "data": "2026-12-30T18:00:34Z",
      "link": "https://youtube.com/shorts/GRvHXKDpUUE",
      "privato": false,
-     "views": 19,
+     "views": 17,
      "likes": 0,
      "commenti": 0
     },
@@ -37,7 +47,7 @@
      "data": "2026-12-29T18:00:37Z",
      "link": "https://youtube.com/shorts/TFybDwU3Yt8",
      "privato": false,
-     "views": 29,
+     "views": 30,
      "likes": 0,
      "commenti": 0
     },
@@ -250,21 +260,11 @@
      "views": 23,
      "likes": 0,
      "commenti": 0
-    },
-    {
-     "id": "xTIIAjSBPew",
-     "titolo": "Chi attirano i nemici? #Shorts",
-     "data": "2026-12-06T18:00:17Z",
-     "link": "https://youtube.com/shorts/xTIIAjSBPew",
-     "privato": false,
-     "views": 61,
-     "likes": 1,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 1053,
-    "likes": 4,
+    "views": 991,
+    "likes": 3,
     "commenti": 0,
     "condivisioni": 0
    }
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 114,
     "video": 20,
-    "link": "https://vm.tiktok.com/YNv3YVjVr/"
+    "link": "https://vm.tiktok.com/YN3L62F6t/"
    },
    "video": [
     {
@@ -486,10 +486,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 3,
-    "video": 52,
+    "video": 53,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n5xzoosbi726",
+     "titolo": "Riflesso allo Specchio: da Eroe togli un Trauma e peschi una carta, da Villain guadagni pu",
+     "data": "2026-12-31T15:45:23.348Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n5xzoosbi726",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n5vildlphw2l",
      "titolo": "Ultimo atto, manca un punto e resta una carta. Tu rischiavi tutto o giocavi sicuro? 👇",
@@ -775,16 +785,6 @@
      "titolo": "Scudo Vivente: da Eroe ti metti davanti a un alleato, da Villain lo spingi davanti a te. S",
      "data": "2026-12-02T19:07:49.844Z",
      "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3phhxqam22p",
-     "views": 0,
-     "likes": 1,
-     "commenti": 0,
-     "condivisioni": 1
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n3hq7k2sop2z",
-     "titolo": "L'ultima alba di Ataca: la Stella non tramonta più e il Velo copre il sole. Restano solo g",
-     "data": "2026-11-29T17:22:52.540Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3hq7k2sop2z",
      "views": 0,
      "likes": 1,
      "commenti": 0,
