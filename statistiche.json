@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T07:03:19.783Z",
+ "aggiornato": "2027-01-01T19:56:10.026Z",
  "piattaforme": {
   "youtube": {
    "stato": "ok",
@@ -7,17 +7,27 @@
     "nome": "Monomythos Card Game",
     "follower": 6,
     "views": 6020,
-    "video": 52,
+    "video": 54,
     "link": "https://youtube.com/channel/UC13DCZwGHExAVWoKa0eqikQ"
    },
    "video": [
     {
+     "id": "tKkATaTmXt4",
+     "titolo": "Chi tradisce per primo? #Shorts",
+     "data": "2027-01-01T18:00:14Z",
+     "link": "https://youtube.com/shorts/tKkATaTmXt4",
+     "privato": false,
+     "views": 28,
+     "likes": 0,
+     "commenti": 0
+    },
+    {
      "id": "qOBFjyDu1c4",
      "titolo": "Guardarti o romperlo? #Shorts",
-     "data": "2026-12-31T15:45:10Z",
+     "data": "2027-01-01T12:00:23Z",
      "link": "https://youtube.com/shorts/qOBFjyDu1c4",
-     "privato": true,
-     "views": 0,
+     "privato": false,
+     "views": 23,
      "likes": 0,
      "commenti": 0
     },
@@ -250,20 +260,10 @@
      "views": 81,
      "likes": 0,
      "commenti": 0
-    },
-    {
-     "id": "R0nQ3eF7Rlw",
-     "titolo": "Aegis d'Acciaio #Shorts",
-     "data": "2026-12-08T12:00:35Z",
-     "link": "https://youtube.com/shorts/R0nQ3eF7Rlw",
-     "privato": false,
-     "views": 23,
-     "likes": 0,
-     "commenti": 0
     }
    ],
    "totali": {
-    "views": 991,
+    "views": 1019,
     "likes": 3,
     "commenti": 0,
     "condivisioni": 0
@@ -276,7 +276,7 @@
     "follower": 6,
     "likes": 114,
     "video": 20,
-    "link": "https://vm.tiktok.com/YN3tCvL6c/"
+    "link": "https://vm.tiktok.com/YN3Hw6yHo/"
    },
    "video": [
     {
@@ -424,7 +424,7 @@
      "titolo": "Archivio segreto #1 — L'Arena di Sotto. Una vecchia cisterna sotto la città, trasformata in un mattatoio. Gli infetti ci arrivano da soli, attirati da un istinto di sciame. 🩸 🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori. Link in bio 👆 #monomythos #cardgame #indiegame #giochidicarte ",
      "data": "2026-11-10T06:47:19.000Z",
      "link": "https://www.tiktok.com/@monomythosgame/video/7706430748315651360?utm_campaign=tt4d_open_api&utm_source=sbaw9xik6fltokyb3b",
-     "views": 245,
+     "views": 246,
      "likes": 8,
      "commenti": 0,
      "condivisioni": 0
@@ -471,7 +471,7 @@
     }
    ],
    "totali": {
-    "views": 8382,
+    "views": 8383,
     "likes": 114,
     "commenti": 1,
     "condivisioni": 1
@@ -486,10 +486,20 @@
    "account": {
     "nome": "monomythos.bsky.social",
     "follower": 3,
-    "video": 53,
+    "video": 54,
     "link": "https://bsky.app/profile/monomythos.bsky.social"
    },
    "video": [
+    {
+     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n62lmrdlve26",
+     "titolo": "Il Trauma sale a ogni colpo. Quando ti spezza, diventi il Villain e giochi contro i tuoi a",
+     "data": "2027-01-01T16:11:45.743Z",
+     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n62lmrdlve26",
+     "views": 0,
+     "likes": 1,
+     "commenti": 0,
+     "condivisioni": 1
+    },
     {
      "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n5xzoosbi726",
      "titolo": "Riflesso allo Specchio: da Eroe togli un Trauma e peschi una carta, da Villain guadagni pu",
@@ -779,16 +789,6 @@
      "likes": 0,
      "commenti": 0,
      "condivisioni": 0
-    },
-    {
-     "id": "at://did:plc:vpie3lxyammwhdmmoebibz3i/app.bsky.feed.post/3n3phhxqam22p",
-     "titolo": "Scudo Vivente: da Eroe ti metti davanti a un alleato, da Villain lo spingi davanti a te. S",
-     "data": "2026-12-02T19:07:49.844Z",
-     "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n3phhxqam22p",
-     "views": 0,
-     "likes": 1,
-     "commenti": 0,
-     "condivisioni": 1
     }
    ],
    "totali": {
