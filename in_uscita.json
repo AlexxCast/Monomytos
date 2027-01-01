@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:53156558107-instagram",
+  "titolo": "tt_anno_nuovo",
+  "piattaforme": [
+   "instagram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2027-01-01_tt_anno_nuovo.mp4",
+  "creato": "2027-01-01T15:14:07.498Z",
+  "stato": "in_attesa",
+  "esce_alle": "2027-01-01T16:14:07.497Z"
+ },
+ {
   "id": "video:53156558107-tiktok",
   "titolo": "tt_anno_nuovo",
   "piattaforme": [
@@ -1217,23 +1228,6 @@
    "telegram": {
     "esito": "ok",
     "id": 38
-   }
-  }
- },
- {
-  "id": "video:49003129057-instagram",
-  "titolo": "ig_carta_voltafaccia",
-  "piattaforme": [
-   "instagram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-12_ig_carta_voltafaccia.mp4",
-  "creato": "2026-12-12T17:25:09.757Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-12-12T17:25:09.756Z",
-  "esito": {
-   "instagram": {
-    "esito": "saltata",
-    "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
    }
   }
  }
