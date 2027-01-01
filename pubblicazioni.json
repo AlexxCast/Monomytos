@@ -1,5 +1,31 @@
 [
  {
+  "id": "yt_gioco_villain_3",
+  "lingua": "it",
+  "data": "2027-01-01T16:11:32.796Z",
+  "prova": false,
+  "didascalia_instagram": "Il Trauma sale a ogni colpo. Quando ti spezza, diventi il Villain e giochi contro i tuoi amici. Chi del tuo gruppo cederebbe per primo? 👇\n\n👉 Segui la pagina per il prossimo segreto di Ataca\n\n🎨 Per ora le immagini sono create con l'AI: Monomythos è un progetto indipendente di una sola persona e così ho potuto partire. Più avanti saranno disegnate a mano, da me o da illustratori.\n\n#monomythos #cardgame #indiegame #giochidicarte #gamedev",
+  "piattaforme": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/tKkATaTmXt4",
+    "stato": "private",
+    "esce_alle": "2027-01-01T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n62lmrdlve26"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 57
+   }
+  },
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2027-01-01_yt_gioco_villain_3.mp4",
+  "titolo": "",
+  "run": "https://github.com/AlexxCast/Monomytos/actions/runs/53156558107"
+ },
+ {
   "id": "tt_mezzanotte",
   "lingua": "it",
   "data": "2026-12-31T15:48:57.570Z",

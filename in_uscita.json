@@ -31,8 +31,24 @@
   ],
   "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2027-01-01_yt_gioco_villain_3.mp4",
   "creato": "2027-01-01T15:11:12.465Z",
-  "stato": "in_pubblicazione",
-  "esce_alle": "2027-01-01T16:11:12.465Z"
+  "stato": "pubblicato",
+  "esce_alle": "2027-01-01T16:11:12.465Z",
+  "esito": {
+   "youtube": {
+    "esito": "ok",
+    "link": "https://youtube.com/shorts/tKkATaTmXt4",
+    "stato": "private",
+    "esce_alle": "2027-01-01T18:00:00Z"
+   },
+   "bluesky": {
+    "esito": "ok",
+    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n62lmrdlve26"
+   },
+   "telegram": {
+    "esito": "ok",
+    "id": 57
+   }
+  }
  },
  {
   "id": "video:52984033019-instagram",
