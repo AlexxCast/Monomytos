@@ -1,5 +1,16 @@
 [
  {
+  "id": "video:53156558107-tiktok",
+  "titolo": "tt_anno_nuovo",
+  "piattaforme": [
+   "tiktok"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2027-01-01_tt_anno_nuovo.mp4",
+  "creato": "2027-01-01T15:12:16.547Z",
+  "stato": "in_attesa",
+  "esce_alle": "2027-01-01T16:12:16.547Z"
+ },
+ {
   "id": "video:53156558107-youtube",
   "titolo": "yt_gioco_villain_3",
   "piattaforme": [
@@ -1223,23 +1234,6 @@
    "instagram": {
     "esito": "saltata",
     "nota": "mancano i Secrets: IG_USER_ID, IG_ACCESS_TOKEN"
-   }
-  }
- },
- {
-  "id": "video:49003129057-tiktok",
-  "titolo": "tt_droni_cinetici",
-  "piattaforme": [
-   "tiktok"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-12_tt_droni_cinetici.mp4",
-  "creato": "2026-12-12T17:23:22.446Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-12-12T17:23:22.445Z",
-  "esito": {
-   "tiktok": {
-    "esito": "ok",
-    "stato": "PROCESSING_UPLOAD (apri TikTok: il video è nella posta, pubblicalo da lì)"
    }
   }
  }
