@@ -1,5 +1,18 @@
 [
  {
+  "id": "video:53156558107-youtube",
+  "titolo": "yt_gioco_villain_3",
+  "piattaforme": [
+   "youtube",
+   "bluesky",
+   "telegram"
+  ],
+  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2027-01-01_yt_gioco_villain_3.mp4",
+  "creato": "2027-01-01T15:11:12.465Z",
+  "stato": "in_attesa",
+  "esce_alle": "2027-01-01T16:11:12.465Z"
+ },
+ {
   "id": "video:52984033019-instagram",
   "titolo": "tt_mezzanotte",
   "piattaforme": [
@@ -1227,35 +1240,6 @@
    "tiktok": {
     "esito": "ok",
     "stato": "PROCESSING_UPLOAD (apri TikTok: il video è nella posta, pubblicalo da lì)"
-   }
-  }
- },
- {
-  "id": "video:49003129057-youtube",
-  "titolo": "yt_archivio_13",
-  "piattaforme": [
-   "youtube",
-   "bluesky",
-   "telegram"
-  ],
-  "video": "https://github.com/AlexxCast/Monomytos/releases/download/promo-video/2026-12-12_yt_archivio_13.mp4",
-  "creato": "2026-12-12T17:22:10.029Z",
-  "stato": "pubblicato",
-  "esce_alle": "2026-12-12T17:22:10.029Z",
-  "esito": {
-   "youtube": {
-    "esito": "ok",
-    "link": "https://youtube.com/shorts/AV9_4-cPd8o",
-    "stato": "private",
-    "esce_alle": "2026-12-12T18:00:00Z"
-   },
-   "bluesky": {
-    "esito": "ok",
-    "link": "https://bsky.app/profile/monomythos.bsky.social/post/3n4iganddt62i"
-   },
-   "telegram": {
-    "esito": "ok",
-    "id": 37
    }
   }
  }
